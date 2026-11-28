@@ -10,6 +10,17 @@ import * as Likes from './likes.js';
 import { profileIdFor, toRows, fromRows, likesFromRows, likesDiff } from './cloud-map.js';
 
 const SDK = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/+esm';
+
+// The email link returns as  <page>#access_token=...&refresh_token=...  (or  #error=...&error_description=...).
+// Grab it before the site's #/ router sees it, and take it out of the address bar and history right away.
+// This runs when the module is first evaluated, i.e. before app.js renders anything.
+const linkResult = (() => {
+  const h = globalThis.location?.hash || '';
+  if (!/^#(access_token|error)=|[#&](access_token|error_description)=/.test(h)) return null;
+  const q = new URLSearchParams(h.slice(1));
+  history.replaceState(null, '', location.pathname + location.search + '#/account');
+  return { access_token: q.get('access_token'), refresh_token: q.get('refresh_token'), error: q.get('error_description') || q.get('error') };
+})();
 let sb = null, userId = null, applying = false, serverLikes = { ids: [], sel: [] };
 let queue = Promise.resolve(), likesTimer = 0, prefsTimer = 0;
 
@@ -70,20 +81,12 @@ function pushProfile() {
 // https://<user>.github.io/MarineBuy
 const returnUrl = () => location.origin + location.pathname.replace(/\/$/, '');
 
-// After an email link: remove ?code / ?error from the address bar so it can't be reused or shared.
-function cleanAddress() {
-  const q = new URLSearchParams(location.search);
-  const error = q.get('error_description') || q.get('error');
-  if (q.has('code') || error) history.replaceState(null, '', location.pathname + location.hash);
-  return error;
-}
-
 const later = (timer, fn) => { clearTimeout(timer); return setTimeout(fn, 500); };
 
 const api = {
   async sendCode(email) {
     // Supabase's free mailer sends its default emails, which contain a sign-in link rather than a code.
-    // The link returns here (?code=...) and start() finishes the sign-in. This address must be listed under
+    // The link returns here (#access_token=...) and start() finishes the sign-in. This address must be listed under
     // Authentication -> URL Configuration -> Redirect URLs.
     must(await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true, emailRedirectTo: returnUrl() } }));
   },
@@ -109,16 +112,20 @@ export async function start() {
   let createClient;
   try { ({ createClient } = await import(SDK)); }
   catch { console.warn('[cloud] Could not load the Supabase library; email sign-in is unavailable.'); return false; }
-  // PKCE: the email link comes back with ?code=..., which supabase-js exchanges for a session on load.
-  // (It uses the query string, so it never clashes with the site's #/ routes.)
-  sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'marinebuy:auth', flowType: 'pkce', detectSessionInUrl: true } });
+  // Implicit flow: the email link carries the session itself, so it works in any browser or device
+  // (unlike PKCE, which only works in the browser that asked for the link). We read it ourselves (linkResult).
+  sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'marinebuy:auth', flowType: 'implicit', detectSessionInUrl: false } });
 
   Likes.onChange(() => { if (!applying && cloudActive()) likesTimer = later(likesTimer, pushLikes); });
   Accounts.onSaved(() => { if (!applying && cloudActive()) prefsTimer = later(prefsTimer, pushProfile); });
 
-  const fromLink = new URLSearchParams(location.search).has('code');
-  const { session } = await sb.auth.getSession().then(must).catch(() => ({ session: null }));
-  const linkError = cleanAddress();
+  let session = null, linkError = linkResult?.error || '';
+  if (linkResult?.access_token && linkResult.refresh_token) {
+    // setSession verifies the token with Supabase before trusting it.
+    try { ({ session } = must(await sb.auth.setSession({ access_token: linkResult.access_token, refresh_token: linkResult.refresh_token }))); }
+    catch (err) { linkError = err?.message || 'invalid link'; }
+  }
+  if (!session && !linkError) ({ session } = await sb.auth.getSession().then(must).catch(() => ({ session: null })));
   const p = Accounts.current();
   Accounts.setCloud(api);
   if (session) {
@@ -131,8 +138,9 @@ export async function start() {
       try { await adopt(session.user.email); Accounts.finishEmailSignIn(); }
       catch (err) { console.warn('[cloud] sign-in failed:', err?.message); Accounts.emailSignInFailed('Signed in, but we could not load your account. Refresh to try again.'); }
     }
-  } else if (fromLink || linkError) {
-    Accounts.emailSignInFailed('That sign-in link has expired or was opened in a different browser. Enter your email to get a new one, and open it in this browser.');
+  } else if (linkResult || linkError) {
+    console.warn('[cloud] sign-in link failed:', linkError);
+    Accounts.emailSignInFailed(`That sign-in link didn't work (${String(linkError).slice(0, 120)}). Links work once and expire; enter your email to get a new one.`);
   } else if (p?.cloud) {
     // Session expired or was revoked: don't keep showing a cloud profile as signed in.
     Accounts.signOut();

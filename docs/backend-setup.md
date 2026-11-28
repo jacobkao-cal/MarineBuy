@@ -23,7 +23,7 @@ npx supabase db push
 **Option B, dashboard:** open **SQL Editor**. Paste and run each file in `supabase/migrations/` in name order.
 
 ## 3. Email sign-in: link (default) or code (optional)
-The site handles both. With Supabase's free built-in mailer, templates **cannot be edited** ("Set up custom SMTP to edit templates"). New users then get a "Confirm signup" email and returning users a "Magic Link" email, and both contain a link. Opening that link **in the same browser** returns to the site signed in: the site sends `emailRedirectTo` = the page's own address and uses the PKCE flow (`?code=`). That address must be listed under **Authentication → URL Configuration → Redirect URLs**, for example `http://localhost:3017` and `https://<user>.github.io/MarineBuy`.
+The site handles both. With Supabase's free built-in mailer, templates **cannot be edited** ("Set up custom SMTP to edit templates"). New users then get a "Confirm signup" email and returning users a "Magic Link" email, and both contain a link. Opening that link returns to the site signed in, in any browser: the site sends `emailRedirectTo` = the page's own address, uses the implicit flow (`#access_token=`), and strips the token from the address bar right away. That address must be listed under **Authentication → URL Configuration → Redirect URLs**, for example `http://localhost:3017` and `https://<user>.github.io/MarineBuy`.
 
 Optional, once custom SMTP is set up: switch to 6-digit codes, which work across devices.
 1. Open **Authentication → Emails → Templates → Magic Link**.

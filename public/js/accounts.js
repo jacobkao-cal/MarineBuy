@@ -247,7 +247,7 @@ function emailSignIn() {
   const busy = emailBusy ? ' disabled aria-busy="true"' : '';
   const form = emailStep === 'code'
     ? `<form data-account-otp novalidate>
-        <p><strong>Check your email (${esc(pendingEmail)}).</strong> Open the sign-in link <strong>in this browser</strong> and you'll come back here signed in. If the email shows a code instead, enter it below.</p>
+        <p><strong>Check your email (${esc(pendingEmail)}).</strong> Open the sign-in link and you'll come back here signed in (any browser or device works). If the email shows a code instead, enter it below.</p>
         <label for="otp-code">Code (only if your email has one)</label>
         <div class="auth-input"><input id="otp-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" placeholder="6-digit code" required></div>
         ${alert}
