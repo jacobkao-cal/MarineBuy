@@ -143,6 +143,9 @@ export function adoptCloudProfile({ profileId, email, displayName, onboarding })
   scopeChanged();
   return structuredClone(profile);
 }
+/** Called by cloud.js after an email link signed someone in. */
+export function finishEmailSignIn() { emailStep = ''; pendingEmail = ''; emailMessage = ''; const p = active(); if (p) navigate(landing(p)); }
+export function emailSignInFailed(message) { emailStep = ''; emailMessage = message; if (globalThis.location) { location.hash = '#/account'; renderCurrent(); } }
 /** Delete the signed-in email account on the server (cascades to all its rows), then forget it on this device. */
 export async function deleteCloudAccount() {
   const profile = active();
@@ -244,7 +247,8 @@ function emailSignIn() {
   const busy = emailBusy ? ' disabled aria-busy="true"' : '';
   const form = emailStep === 'code'
     ? `<form data-account-otp novalidate>
-        <label for="otp-code">Enter the code we emailed to ${esc(pendingEmail)}</label>
+        <p><strong>Check your email (${esc(pendingEmail)}).</strong> Open the sign-in link <strong>in this browser</strong> and you'll come back here signed in. If the email shows a code instead, enter it below.</p>
+        <label for="otp-code">Code (only if your email has one)</label>
         <div class="auth-input"><input id="otp-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" placeholder="6-digit code" required></div>
         ${alert}
         <button class="btn p account-submit auth-submit" type="submit"${busy}>Verify and sign in ${ARROW}</button>
@@ -254,9 +258,9 @@ function emailSignIn() {
         <label for="signin-email">Email</label>
         <div class="auth-input">${PERSON}<input id="signin-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" value="${esc(pendingEmail)}" required></div>
         ${alert}
-        <button class="btn p account-submit auth-submit" type="submit"${busy}>Email me a sign-in code ${ARROW}</button>
+        <button class="btn p account-submit auth-submit" type="submit"${busy}>Email me a sign-in link ${ARROW}</button>
       </form>
-      <p class="mu">No password. We email you a one-time code; new emails get a new account. Your profile and Likes then sync across devices.</p>`;
+      <p class="mu">No password. We email you a one-time sign-in link; new emails get a new account. Your profile and Likes then sync across devices.</p>`;
   return `<span class="eyebrow">YOUR MARINEBUY ACCOUNT</span><h1>Sign in with email</h1>${form}<hr class="auth-rule"><p class="picker-label">Or use a profile saved on this device only (no email, no sync):</p>`;
 }
 function signInPage() {
@@ -558,7 +562,7 @@ async function emailSubmit(form) {
       navigate(landing(active()));
     } else {
       await cloud.sendCode(value);
-      emailStep = 'code'; emailMessage = 'Code sent. It expires in a few minutes.';
+      emailStep = 'code'; emailMessage = 'Email sent. The link expires in about an hour.';
     }
   } catch (err) {
     const msg = String(err?.message || '');

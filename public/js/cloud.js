@@ -66,11 +66,26 @@ function pushProfile() {
   });
 }
 
+// Where the email link sends people back: this page without the hash, e.g. http://localhost:3017 or
+// https://<user>.github.io/MarineBuy
+const returnUrl = () => location.origin + location.pathname.replace(/\/$/, '');
+
+// After an email link: remove ?code / ?error from the address bar so it can't be reused or shared.
+function cleanAddress() {
+  const q = new URLSearchParams(location.search);
+  const error = q.get('error_description') || q.get('error');
+  if (q.has('code') || error) history.replaceState(null, '', location.pathname + location.hash);
+  return error;
+}
+
 const later = (timer, fn) => { clearTimeout(timer); return setTimeout(fn, 500); };
 
 const api = {
   async sendCode(email) {
-    must(await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true } }));
+    // Supabase's free mailer sends its default emails, which contain a sign-in link rather than a code.
+    // The link returns here (?code=...) and start() finishes the sign-in. This address must be listed under
+    // Authentication -> URL Configuration -> Redirect URLs.
+    must(await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: true, emailRedirectTo: returnUrl() } }));
   },
   async verifyCode(email, token) {
     const { session } = must(await sb.auth.verifyOtp({ email, token, type: 'email' }));
@@ -94,21 +109,33 @@ export async function start() {
   let createClient;
   try { ({ createClient } = await import(SDK)); }
   catch { console.warn('[cloud] Could not load the Supabase library; email sign-in is unavailable.'); return false; }
-  sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'marinebuy:auth', detectSessionInUrl: false } });
+  // PKCE: the email link comes back with ?code=..., which supabase-js exchanges for a session on load.
+  // (It uses the query string, so it never clashes with the site's #/ routes.)
+  sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: true, storageKey: 'marinebuy:auth', flowType: 'pkce', detectSessionInUrl: true } });
 
   Likes.onChange(() => { if (!applying && cloudActive()) likesTimer = later(likesTimer, pushLikes); });
   Accounts.onSaved(() => { if (!applying && cloudActive()) prefsTimer = later(prefsTimer, pushProfile); });
 
-  const { session } = must(await sb.auth.getSession());
+  const fromLink = new URLSearchParams(location.search).has('code');
+  const { session } = await sb.auth.getSession().then(must).catch(() => ({ session: null }));
+  const linkError = cleanAddress();
   const p = Accounts.current();
+  Accounts.setCloud(api);
   if (session) {
     userId = session.user.id;
-    // Refresh from the server when this browser's active profile is this account (picks up changes from other devices).
-    if (p?.cloud && p.id === profileIdFor(userId)) await adopt(session.user.email).catch(err => console.warn('[cloud] refresh failed:', err?.message));
+    if (p?.cloud && p.id === profileIdFor(userId)) {
+      // Refresh from the server (picks up changes made on other devices).
+      await adopt(session.user.email).catch(err => console.warn('[cloud] refresh failed:', err?.message));
+    } else {
+      // Just arrived from the email link (or a session exists without a local profile): sign in to the account.
+      try { await adopt(session.user.email); Accounts.finishEmailSignIn(); }
+      catch (err) { console.warn('[cloud] sign-in failed:', err?.message); Accounts.emailSignInFailed('Signed in, but we could not load your account. Refresh to try again.'); }
+    }
+  } else if (fromLink || linkError) {
+    Accounts.emailSignInFailed('That sign-in link has expired or was opened in a different browser. Enter your email to get a new one, and open it in this browser.');
   } else if (p?.cloud) {
     // Session expired or was revoked: don't keep showing a cloud profile as signed in.
     Accounts.signOut();
   }
-  Accounts.setCloud(api);
   return true;
 }

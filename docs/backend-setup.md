@@ -22,7 +22,10 @@ npx supabase db push
 
 **Option B, dashboard:** open **SQL Editor**. Paste and run each file in `supabase/migrations/` in name order.
 
-## 3. Send a code instead of a magic link
+## 3. Email sign-in: link (default) or code (optional)
+The site handles both. With Supabase's free built-in mailer, templates **cannot be edited** ("Set up custom SMTP to edit templates"). New users then get a "Confirm signup" email and returning users a "Magic Link" email, and both contain a link. Opening that link **in the same browser** returns to the site signed in: the site sends `emailRedirectTo` = the page's own address and uses the PKCE flow (`?code=`). That address must be listed under **Authentication → URL Configuration → Redirect URLs**, for example `http://localhost:3017` and `https://<user>.github.io/MarineBuy`.
+
+Optional, once custom SMTP is set up: switch to 6-digit codes, which work across devices.
 1. Open **Authentication → Emails → Templates → Magic Link**.
 2. Replace the body with something like:
    ```html
@@ -30,8 +33,9 @@ npx supabase db push
    <p>Enter this code to sign in: <strong>{{ .Token }}</strong></p>
    <p>It expires in a few minutes. If you didn't ask for it, ignore this email.</p>
    ```
-3. Confirm that **Authentication → Sign In / Providers → Email** is enabled.
-4. For local testing, add `http://localhost:3000` under **Authentication → URL Configuration**. Add your GitHub Pages URL there too.
+3. Do the same for the **Confirm signup** template. A brand-new email gets that template on its first sign-in, and if it only contains a link, new users get no code.
+4. Confirm that **Authentication → Sign In / Providers → Email** is enabled.
+5. For local testing, add `http://localhost:3000` under **Authentication → URL Configuration**. Add your GitHub Pages URL there too.
 
 ## 4. Point the site at the project
 Put the URL and anon key in `public/js/config.js`. The anon key is meant to be public: row-level security protects every table. Never put the `service_role` key in the repo.
