@@ -1,6 +1,6 @@
 # Marine Buy: project rules (read before changing anything)
 
-Sailing-jacket research and comparison site. Stack: static front end (public/) + small Express API (server/) + JSON data (data/). No accounts, checkout, used listings or chatbot.
+Sailing-jacket research and comparison site. Stack: static front end (public/) + small Express API (server/) + JSON data (data/). Optional real accounts via Supabase (email one-time code; see docs/backend-plan.md). No checkout yet, no used listings or chatbot.
 
 ## Honesty rules (never break)
 - Never invent sources, quotes, review counts, video IDs, prices, ratings or product claims. If unverified: price reads "Check price at retailer", specs read "Not provided", empty states stay honest.
@@ -16,6 +16,7 @@ Sailing-jacket research and comparison site. Stack: static front end (public/) +
 - public/js/app.js: UI and routing (hash URLs keep filters and comparison). public/css/styles.css: design tokens at the top.
 - public/js/accounts.js: device-local profiles and onboarding; public/js/profile-hub.js: Profile Hub; public/js/gear.js: My gear (user-entered, per profile, browser only). Fit notes in My gear are personal records, never reviews or evidence.
 - public/images/site/: lifestyle artwork only (not product photos); provenance and rights in docs/site-art.md.
+- public/js/cloud.js: Supabase sign-in and sync (off when public/js/config.js is empty); public/js/cloud-map.js: browser <-> database row mapping. supabase/migrations/: schema + row-level security, tested offline by tests/db.test.mjs. Only the anon key may appear in public/; the service_role key never.
 - server/index.js: API. server/validate.js: data checks.
 - data/fit-evidence.json, data/size-charts.json: fit evidence and official size charts (server-side context for the AI assistant).
 - server/assistant.js: retained Gemini endpoint (POST /api/research-chat), SYSTEM_INSTRUCTION, allowlist validation. The public frontend currently uses rules-based guidance only; do not reconnect Gemini without an explicit request and a separately hosted backend. GEMINI_API_KEY stays server-side in .env (never commit, never log, never send to the browser). Keep model output plain text; links only from stored records; only allowlisted UI actions.

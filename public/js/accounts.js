@@ -29,6 +29,9 @@ const emptyData = () => ({
 });
 const freshOnboarding = () => ({ step: 0, complete: false, data: emptyData() });
 let state = { v: VERSION, activeId: null, profiles: [] }, writable = true, createMode = false, onScopeChange = () => {};
+// Real accounts (public/js/cloud.js) register here once Supabase is configured and loaded; null means device-only profiles.
+let cloud = null;
+const savedSubs = new Set();
 
 function storage() { try { return globalThis.localStorage ?? null; } catch { return null; } }
 function readState() {
@@ -45,6 +48,7 @@ function readState() {
         const strings = (value, allowed) => Array.isArray(value) ? [...new Set(value.filter(x => typeof x === 'string' && allowed.includes(x)))] : [];
         return {
           id: p.id, displayName: p.displayName.slice(0, 80), createdAt: typeof p.createdAt === 'string' ? p.createdAt : '',
+          ...(p.cloud === true ? { cloud: true, email: typeof p.email === 'string' ? p.email.slice(0, 254) : '' } : {}),
           onboarding: {
             step: Number.isInteger(p.onboarding?.step) ? Math.min(4, Math.max(0, p.onboarding.step)) : 0,
             complete: p.onboarding?.complete === true,
@@ -89,10 +93,12 @@ function persist() {
     s.setItem(KEY, JSON.stringify(state));
     writable = true;
   } catch { writable = false; }
+  savedSubs.forEach(f => f());
 }
 const active = () => state.profiles.find(p => p.id === state.activeId) || null;
 const getProfile = id => state.profiles.find(p => p.id === id) || null;
-export const list = () => state.profiles.map(p => ({ id: p.id, displayName: p.displayName, complete: p.onboarding.complete }));
+// The device profile picker lists only device-only profiles; email accounts sign in with a code.
+export const list = () => state.profiles.filter(p => !p.cloud).map(p => ({ id: p.id, displayName: p.displayName, complete: p.onboarding.complete }));
 export const current = () => active() ? structuredClone(active()) : null;
 export const storageAvailable = () => writable;
 export const guestDataCount = () => {
@@ -116,7 +122,35 @@ export function signIn(profileId) {
   setActive(profile.id);
   return true;
 }
-export function signOut() { setActive(null); signInMessage = ''; nameMatches = []; }
+export function signOut() {
+  if (active()?.cloud) cloud?.signOut().catch(() => {});
+  setActive(null); signInMessage = ''; nameMatches = []; emailStep = ''; pendingEmail = '';
+}
+export const cloudEnabled = () => !!cloud;
+/** Called by cloud.js when Supabase is ready. */
+export function setCloud(api) { cloud = api; if (!active() && globalThis.location && isAccountPath(location.hash.split('?')[0].replace(/^#/, ''))) renderCurrent(); }
+/** Subscribe to every save of the profile store (cloud.js pushes changes from here). */
+export const onSaved = f => (savedSubs.add(f), () => savedSubs.delete(f));
+/** Make a signed-in email account the active profile, filled with the server's copy of its answers. */
+export function adoptCloudProfile({ profileId, email, displayName, onboarding }) {
+  let profile = getProfile(profileId);
+  if (!profile) { profile = { id: profileId, displayName: '', createdAt: new Date().toISOString(), onboarding: freshOnboarding() }; state.profiles.push(profile); }
+  profile.cloud = true; profile.email = email;
+  profile.displayName = (displayName || profile.displayName || String(email).split('@')[0]).slice(0, 80);
+  profile.onboarding = { ...onboarding, data: { ...emptyData(), ...onboarding.data } };
+  state.activeId = profile.id;
+  persist();
+  scopeChanged();
+  return structuredClone(profile);
+}
+/** Delete the signed-in email account on the server (cascades to all its rows), then forget it on this device. */
+export async function deleteCloudAccount() {
+  const profile = active();
+  if (!profile?.cloud || !cloud) return false;
+  await cloud.deleteAccount();
+  deleteCurrent();
+  return true;
+}
 export function create(displayName, importGuest = false) {
   const name = String(displayName || '').trim().replace(/\s+/g, ' ');
   if (!name || name.length > 80) return null;
@@ -183,6 +217,8 @@ function card(content, extra = '') {
   return `<section class="account-card ${extra}">${content}</section>`;
 }
 function deviceNote() {
+  const p = active();
+  if (p?.cloud) return `<p class="device-note" role="note">Signed in as ${esc(p.email)}. Your sailing profile and Likes are saved to your account and sync across devices. My gear and research notes stay on this device for now.</p>`;
   return `<p class="device-note" role="note">${storageAvailable() ? 'Your profile is saved on this device only. It is not a secure account and will not sync to other devices.' : 'Browser storage is unavailable. This profile will last only for this visit; it is not a secure account and will not sync to other devices.'}</p>`;
 }
 const PERSON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4.5 20.5c.8-3.8 3.8-6 7.5-6s6.7 2.2 7.5 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
@@ -190,6 +226,7 @@ const ARROW = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true
 // Captain icon for the header once a profile is signed in (our own drawing, single colour, follows the text colour).
 export const CAPTAIN = '<svg class="captain-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M3.6 7.7C3.6 5.1 7.4 3 12 3s8.4 2.1 8.4 4.7c0 .6-.4 1-1 1H4.6c-.6 0-1-.4-1-1zM12 4.6c-.8 0-1.5.6-1.5 1.3s.7 1.2 1.5 1.2 1.5-.5 1.5-1.2-.7-1.3-1.5-1.3z"/><path fill="currentColor" d="M6.3 9.6h11.4v1.5c0 .4-.3.7-.7.7H7c-.4 0-.7-.3-.7-.7zM7.9 12.6h8.2v.6a4.1 4.1 0 0 1-8.2 0z"/><path fill="currentColor" fill-rule="evenodd" d="M3.4 22c0-3.4 2.4-5.6 5.6-6.2l3 3.6 3-3.6c3.2.6 5.6 2.8 5.6 6.2zM15.2 19.2l1.2 1.3 1.2-1.3v-1l-1.2.9-1.2-.9z"/></svg>';
 let signInMessage = '', nameMatches = [], returnTo = '';
+let emailStep = '', pendingEmail = '', emailMessage = '', emailBusy = false;
 // Where a returning profile lands after signing in: the page they were sent from, else the Profile Hub; unfinished setup resumes onboarding.
 // Go to a page; if it is already the current address (e.g. the sign-in page shown at a profile URL), redraw it anyway.
 function navigate(to) {
@@ -199,6 +236,28 @@ function navigate(to) {
 function landing(profile) { const to = profile.onboarding.complete ? (returnTo || '#/profile') : '#/onboarding'; returnTo = ''; return to; }
 function profileButton(p) {
   return `<button type="button" class="profile-pick" data-account-action="sign-in" data-profile-id="${esc(p.id)}"><span class="profile-avatar" aria-hidden="true">${esc(p.displayName.trim().slice(0, 1).toUpperCase())}</span><span><strong>${esc(p.displayName)}</strong><small>${p.complete ? 'Profile ready' : 'Setup in progress'}</small></span><span aria-hidden="true">→</span></button>`;
+}
+// Email one-time-code sign-in (shown only when Supabase is configured). Step 1: email. Step 2: the code we emailed.
+function emailSignIn() {
+  if (!cloud) return '';
+  const alert = `<p class="account-alert" role="status" aria-live="polite">${esc(emailMessage)}</p>`;
+  const busy = emailBusy ? ' disabled aria-busy="true"' : '';
+  const form = emailStep === 'code'
+    ? `<form data-account-otp novalidate>
+        <label for="otp-code">Enter the code we emailed to ${esc(pendingEmail)}</label>
+        <div class="auth-input"><input id="otp-code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" placeholder="6-digit code" required></div>
+        ${alert}
+        <button class="btn p account-submit auth-submit" type="submit"${busy}>Verify and sign in ${ARROW}</button>
+      </form>
+      <p class="auth-switch">Wrong address or no email? <button class="text-button" type="button" data-account-action="email-restart">Start again</button></p>`
+    : `<form data-account-email novalidate>
+        <label for="signin-email">Email</label>
+        <div class="auth-input">${PERSON}<input id="signin-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" value="${esc(pendingEmail)}" required></div>
+        ${alert}
+        <button class="btn p account-submit auth-submit" type="submit"${busy}>Email me a sign-in code ${ARROW}</button>
+      </form>
+      <p class="mu">No password. We email you a one-time code; new emails get a new account. Your profile and Likes then sync across devices.</p>`;
+  return `<span class="eyebrow">YOUR MARINEBUY ACCOUNT</span><h1>Sign in with email</h1>${form}<hr class="auth-rule"><p class="picker-label">Or use a profile saved on this device only (no email, no sync):</p>`;
 }
 function signInPage() {
   const profiles = list();
@@ -215,9 +274,9 @@ function signInPage() {
         <button class="btn p account-submit auth-submit" type="submit">Create profile ${ARROW}</button>
       </form>
       <p class="auth-switch">Already have a profile? <button class="text-button" type="button" data-account-action="cancel-create">Sign in</button></p>`
-    : `<span class="eyebrow">YOUR PERSONAL RESEARCH SPACE</span>
+    : `${cloud ? '' : `<span class="eyebrow">YOUR PERSONAL RESEARCH SPACE</span>
       <h1>Welcome back</h1>
-      <p class="account-subtitle">Pick up where you left off.</p>
+      <p class="account-subtitle">Pick up where you left off.</p>`}
       <form data-account-signin novalidate>
         <label for="signin-name">Your name</label>
         <div class="auth-input">${PERSON}<input id="signin-name" name="displayName" maxlength="80" autocomplete="nickname" placeholder="Enter your name"></div>
@@ -228,7 +287,7 @@ function signInPage() {
       <p class="auth-switch">New to Marine Buy? <button class="text-button" type="button" data-account-action="create-mode">Create account</button></p>`;
   return `<div class="auth-page"><div class="auth-top"><a class="logo" href="#/">Marine<b>Buy</b></a><a class="auth-back" href="#/"><span aria-hidden="true">←</span> Back to exploring</a></div>
     <div class="auth-hero"><div class="auth-photo" role="img" aria-label="A catamaran under sail at sunset, mountains behind"></div>
-      ${card(`${form}<hr class="auth-rule"><a class="account-guest auth-guest" href="#/">Continue exploring as a guest</a>${deviceNote()}`, 'account-panel auth-card')}
+      ${card(`${emailSignIn()}${form}<hr class="auth-rule"><a class="account-guest auth-guest" href="#/">Continue exploring as a guest</a>${deviceNote()}`, 'account-panel auth-card')}
       <p class="auth-tagline">Your next adventure starts with the right gear.<br>Discover. Compare. Choose your own course.</p></div></div>`;
 }
 // The signed-in Profile Hub lives in profile-hub.js and registers itself here (avoids a circular import).
@@ -374,7 +433,7 @@ function welcomePage() {
   if (!p) return signInPage();
   return `<div class="welcome-page">${card(`<div class="welcome-art"><img src="images/site/welcome-offshore-crew-800.jpg" srcset="images/site/welcome-offshore-crew-800.jpg 800w, images/site/welcome-offshore-crew-1600.jpg 1600w" sizes="(max-width: 760px) 100vw, 720px" alt="" width="1600" height="900" decoding="async"><span class="art-note">Lifestyle photo, not a product image</span></div>
     <div class="welcome-body"><span class="eyebrow">PROFILE READY</span><h1 id="welcome-h" tabindex="-1">You're all set, ${esc(p.displayName)}</h1>
-    <p>Your sailing and fit answers are saved on this device. You can change any of them from My profile.</p>
+    <p>Your sailing and fit answers are saved ${p.cloud ? 'to your account' : 'on this device'}. You can change any of them from My profile.</p>
     <div class="welcome-actions"><a class="btn p" href="#/">Explore jackets</a><a class="btn" href="#/profile">Go to My profile</a></div></div>`, 'welcome-card')}</div>`;
 }
 export function render(path) {
@@ -482,8 +541,38 @@ export function applyUnitSystem(form, system, measurements) {
   form.dataset.lengthUnit = lengthUnit; form.dataset.weightUnit = weightUnit;
   return { ...measurements, lengthUnit, weightUnit, unitsChosen: true };
 }
+async function emailSubmit(form) {
+  if (emailBusy) return;
+  const otp = form.matches('[data-account-otp]');
+  const value = otp ? form.elements.code.value.replace(/\s/g, '') : form.elements.email.value.trim().toLowerCase();
+  if (otp ? !/^\d{6,10}$/.test(value) : !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+    emailMessage = otp ? 'Enter the code from the email (numbers only).' : 'Enter a valid email address.';
+    renderCurrent(); document.querySelector(otp ? '#otp-code' : '#signin-email')?.focus(); return;
+  }
+  if (!otp) pendingEmail = value;
+  emailBusy = true; emailMessage = otp ? 'Checking the code…' : 'Sending your code…'; renderCurrent();
+  try {
+    if (otp) {
+      await cloud.verifyCode(pendingEmail, value);
+      emailStep = ''; pendingEmail = ''; emailMessage = '';
+      navigate(landing(active()));
+    } else {
+      await cloud.sendCode(value);
+      emailStep = 'code'; emailMessage = 'Code sent. It expires in a few minutes.';
+    }
+  } catch (err) {
+    const msg = String(err?.message || '');
+    emailMessage = /rate|seconds|too many/i.test(msg) ? 'Too many attempts. Wait a minute, then try again.'
+      : otp ? 'That code is wrong or has expired. Check the newest email, or start again for a new code.'
+      : 'We could not send a code right now. Check the address and try again.';
+  } finally {
+    emailBusy = false;
+    if (!active()) { renderCurrent(); document.querySelector(emailStep === 'code' ? '#otp-code' : '#signin-email')?.focus(); }
+  }
+}
 export function handleSubmit(event) {
   const form = event.target;
+  if (form.matches('[data-account-email], [data-account-otp]')) { event.preventDefault(); emailSubmit(form); return; }
   if (form.matches('[data-account-signin]')) {
     event.preventDefault();
     const name = form.elements.displayName.value.trim().replace(/\s+/g, ' ').toLowerCase();
@@ -556,6 +645,7 @@ export function handleClick(event) {
   if (!button) return false;
   const action = button.dataset.accountAction;
   if (action === 'create-mode') { createMode = true; signInMessage = ''; nameMatches = []; renderCurrent(); document.querySelector('#account-name')?.focus(); }
+  else if (action === 'email-restart') { emailStep = ''; emailMessage = ''; renderCurrent(); document.querySelector('#signin-email')?.focus(); }
   else if (action === 'cancel-create') { createMode = false; renderCurrent(); document.querySelector('#signin-name')?.focus(); }
   else if (action === 'sign-in') {
     const profileId = button.dataset.profileId;
