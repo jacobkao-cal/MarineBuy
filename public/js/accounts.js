@@ -566,7 +566,7 @@ async function emailSubmit(form) {
     }
   } catch (err) {
     const msg = String(err?.message || '');
-    emailMessage = /rate|seconds|too many/i.test(msg) ? 'Too many attempts. Wait a minute, then try again.'
+    emailMessage = /rate|seconds|too many/i.test(msg) ? 'Email limit reached. Supabase’s free email sender allows only a few sign-in emails per hour. Try again later.'
       : otp ? 'That code is wrong or has expired. Check the newest email, or start again for a new code.'
       : 'We could not send a code right now. Check the address and try again.';
   } finally {
