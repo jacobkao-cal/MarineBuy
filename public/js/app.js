@@ -5,6 +5,7 @@ import * as Workspace from './workspace.js';
 import * as Accounts from './accounts.js';
 import * as Hub from './profile-hub.js';
 import * as Gear from './gear.js';
+import { start as startCloud } from './cloud.js';
 let PRODUCTS=[],OFFERS=[],IMAGES=[],SOURCES=[],VIDEOS=[],WP={},TONE={},SPECS=[],AUTH={},RIGHTS='',CHECKED='';
 const score=id=>computeScore(id,{SOURCES,WP,TONE});
 async function init(){let c;
@@ -177,5 +178,5 @@ document.addEventListener("change",e=>{Accounts.handleChange(e);Hub.handleChange
 document.addEventListener("submit",e=>{Accounts.handleSubmit(e);Hub.handleSubmit(e)});
 document.addEventListener("input",e=>{Accounts.handleInput(e);Hub.handleInput(e)});
 $("#sf").addEventListener("submit",e=>{e.preventDefault();go({q:$("#q").value.trim()},"/")});
-Workspace.start();addEventListener("hashchange",render);init();
+Workspace.start();addEventListener("hashchange",render);init().then(()=>startCloud()).catch(e=>console.warn('[cloud]',e?.message||e));
 window.rvf=rvf;

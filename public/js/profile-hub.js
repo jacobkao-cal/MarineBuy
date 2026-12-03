@@ -43,7 +43,7 @@ export function render(path) {
   const current = SECTIONS.find(s => s[0] === sec) || SECTIONS[0];
   const f = flash; flash = null;
   return `<div class="hub"><aside class="hub-side">
-    <div class="hub-user"><span class="hub-avatar" aria-hidden="true">${esc(initials(p.displayName))}</span><div><strong>${esc(p.displayName)}</strong><small>Saved on this device</small></div></div>
+    <div class="hub-user"><span class="hub-avatar" aria-hidden="true">${esc(initials(p.displayName))}</span><div><strong>${esc(p.displayName)}</strong><small>${p.cloud ? esc(p.email) : 'Saved on this device'}</small></div></div>
     <button type="button" class="hub-menu-btn" data-hub-action="menu" aria-expanded="false" aria-controls="hub-nav">${current ? ICONS[current[0]] : ''}<span>${esc(current[1])}</span><span class="vh"> – show profile sections</span><span class="hub-menu-caret" aria-hidden="true">▾</span></button>
     <nav id="hub-nav" class="hub-nav" aria-label="Profile sections"><ul>${SECTIONS.map(([id, name, href]) => `<li><a href="${href}"${id === sec ? ' aria-current="page"' : ''}>${ICONS[id]}<span>${name}</span></a></li>`).join('')}</ul>
     <button type="button" class="hub-signout" data-hub-action="sign-out">${ICONS.signout}<span>Sign out</span></button></nav></aside>
@@ -170,12 +170,16 @@ function settings(p) {
   const n = { likes: Likes.count(), gear: Gear.list().length };
   return head('Settings', '') +
     `<form class="hub-form" data-hub-form="settings" novalidate><h2>Display name</h2><label for="hub-name">Name shown on this profile</label><input id="hub-name" name="displayName" maxlength="80" value="${esc(p.displayName)}" autocomplete="nickname" aria-describedby="hub-name-error">${err('hub-name-error')}${actions('Save name')}</form>
-    <section class="hub-group" aria-labelledby="set-store-h"><h2 id="set-store-h">Where your data is kept</h2><p><strong>Your profile is saved on this device.</strong></p>
+    ${p.cloud ? `<section class="hub-group" aria-labelledby="set-store-h"><h2 id="set-store-h">Where your data is kept</h2><p><strong>Signed in as ${esc(p.email)}.</strong></p>
+      <p>Your name, sailing and fit answers, body measurements, Likes and comparison picks are saved to your Marine Buy account and sync to any device where you sign in with this email. Only you can read them. My gear and research notes are still saved on this device only.</p></section>
+    <section class="hub-group" aria-labelledby="set-acct-h"><h2 id="set-acct-h">Account</h2><p>Signing out ends the session in this browser. Your account and its data stay saved.</p>
+      <div class="hub-actions"><button type="button" class="btn" data-hub-action="sign-out">Sign out</button><button type="button" class="btn danger" data-hub-action="delete">Delete account…</button></div>
+      <p class="mu">Deleting permanently removes your account and everything saved to it, on every device.</p></section>` : `<section class="hub-group" aria-labelledby="set-store-h"><h2 id="set-store-h">Where your data is kept</h2><p><strong>Your profile is saved on this device.</strong></p>
       <p>It is stored in this browser’s local storage: your answers, measurements, gear records, Likes and notes. It isn’t sent to Marine Buy’s server, doesn’t sync to other devices, and isn’t password-protected, so anyone using this browser can open it. Clearing your browser data removes it.</p>
       ${A.storageAvailable() && Gear.persisted() ? '' : '<p class="warn">Browser storage is currently unavailable, so changes last only for this visit.</p>'}</section>
     <section class="hub-group" aria-labelledby="set-acct-h"><h2 id="set-acct-h">Profile</h2><p>Signing out keeps this profile on the device; you can sign in again from Sign in.</p>
       <div class="hub-actions"><button type="button" class="btn" data-hub-action="sign-out">Sign out</button><button type="button" class="btn danger" data-hub-action="delete">Delete profile…</button></div>
-      <p class="mu">Deleting removes ${esc(p.displayName)}’s answers, measurements, ${n.gear} gear record${n.gear === 1 ? '' : 's'}, ${n.likes} Like${n.likes === 1 ? '' : 's'} and research notes from this browser.</p></section>`;
+      <p class="mu">Deleting removes ${esc(p.displayName)}’s answers, measurements, ${n.gear} gear record${n.gear === 1 ? '' : 's'}, ${n.likes} Like${n.likes === 1 ? '' : 's'} and research notes from this browser.</p></section>`}`;
 }
 
 // ---- Dialogs (native <dialog>: focus stays inside, Escape cancels, focus returns to the opener) ----
@@ -254,6 +258,14 @@ export function handleClick(e) {
     dirtyForm() ? confirmLeave(go, b) : go();
   } else if (act === 'delete') {
     const p = A.current(), n = { likes: Likes.count(), gear: Gear.list().length };
+    if (p.cloud) {
+      dialog({ title: 'Delete your account?', ok: 'Delete account permanently', danger: true, opener: b,
+        html: `<p>This permanently deletes the Marine Buy account for <strong>${esc(p.email)}</strong> and everything saved to it: your name, sailing and fit answers, body measurements, ${n.likes} Like${n.likes === 1 ? '' : 's'} and comparison picks. It also clears this account’s gear records and notes from this browser.</p><p>This can’t be undone. Signing in again with the same email starts a new, empty account.</p>`,
+        onOk: () => { A.deleteCloudAccount().then(() => A.setSignInNotice('Your account and its data were deleted.'))
+          .catch(() => A.setSignInNotice('We could not delete your account just now. Sign in and try again.'))
+          .finally(() => { location.hash = '#/account'; A.renderCurrent(); }); } });
+      e.preventDefault(); return true;
+    }
     dialog({ title: `Delete ${esc(p.displayName)}?`, ok: 'Delete profile and data', danger: true, opener: b,
       html: `<p>This removes from this browser:</p><ul><li>the profile name and sailing and fit answers</li><li>body measurements</li><li>${n.gear} My gear record${n.gear === 1 ? '' : 's'}</li><li>${n.likes} Like${n.likes === 1 ? '' : 's'}, comparison picks and research notes for this profile</li></ul><p>Guest browsing data and other profiles on this device are not affected. This can’t be undone.</p>`,
       onOk: () => { const name = p.displayName, removed = A.deleteCurrent(); A.setSignInNotice(removed ? `${name}’s profile and its data were deleted from this browser.` : `${name}’s profile was removed, but some saved data could not be cleared because browser storage is unavailable.`); location.hash = '#/account'; } });

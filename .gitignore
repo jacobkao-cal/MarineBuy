@@ -9,3 +9,4 @@ node_modules/
 dist/
 # Local logs
 *.log
+supabase/.temp/
