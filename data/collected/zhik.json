@@ -10,9 +10,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -51,9 +52,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -92,9 +94,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -133,8 +136,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -173,9 +178,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -214,9 +220,10 @@
       "price": 194.99,
       "regularPrice": 194.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -255,9 +262,9 @@
       "price": 279.99,
       "regularPrice": 279.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
       },
       "images": [
         {
@@ -296,9 +303,9 @@
       "price": 279.99,
       "regularPrice": 279.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
       },
       "images": [
         {
@@ -337,9 +344,9 @@
       "price": 279.99,
       "regularPrice": 279.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
       },
       "images": [
         {
@@ -378,9 +385,9 @@
       "price": 279.99,
       "regularPrice": 279.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
       },
       "images": [
         {
@@ -419,9 +426,8 @@
       "price": 279.99,
       "regularPrice": 279.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane"
       },
       "images": [
         {
@@ -459,7 +465,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_1.jpg",
@@ -496,7 +507,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_3.jpg",
@@ -533,7 +549,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_1.jpg",
@@ -570,7 +591,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_1.jpg",
@@ -607,7 +633,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_2.jpg",
@@ -644,7 +675,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_2.jpg",
@@ -681,7 +717,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_1.jpg",
@@ -710,7 +751,12 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "spec": {},
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_youth_grid_web_1.jpg",
@@ -740,9 +786,9 @@
       "price": 349.99,
       "regularPrice": 349.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "wrist seals, adjustable"
       },
       "images": [
         {
@@ -773,9 +819,11 @@
       "price": 329.99,
       "regularPrice": 329.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
       },
       "images": [
         {
@@ -814,9 +862,11 @@
       "price": 329.99,
       "regularPrice": 329.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
       },
       "images": [
         {
@@ -855,9 +905,11 @@
       "price": 329.99,
       "regularPrice": 329.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
       },
       "images": [
         {
@@ -895,7 +947,12 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "spec": {},
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "microporous membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_1.jpg",
@@ -933,9 +990,11 @@
       "price": 329.99,
       "regularPrice": 329.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
       },
       "images": [
         {
@@ -974,9 +1033,11 @@
       "price": 329.99,
       "regularPrice": 329.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
       },
       "images": [
         {
@@ -1015,9 +1076,12 @@
       "price": 394.99,
       "regularPrice": 394.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
       },
       "images": [
         {
@@ -1056,9 +1120,12 @@
       "price": 394.99,
       "regularPrice": 394.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
       },
       "images": [
         {
@@ -1097,9 +1164,12 @@
       "price": 394.99,
       "regularPrice": 394.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "Breathable (Zhik claim; no figure published)",
-        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
       },
       "images": [
         {
@@ -1138,10 +1208,10 @@
       "price": 519.99,
       "regularPrice": 519.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "15,000 MVTR (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-        "hood": "Head-Lock Hood Gusset"
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
       },
       "images": [
         {
@@ -1180,10 +1250,11 @@
       "price": 519.99,
       "regularPrice": 519.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "15,000 MVTR (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-        "hood": "Head-Lock Hood Gusset"
+        "wp": "15,000 mm",
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
       },
       "images": [
         {
@@ -1222,10 +1293,10 @@
       "price": 519.99,
       "regularPrice": 519.99,
       "spec": {
-        "wp": "Waterproof (Zhik claim; no figure published)",
-        "br": "15,000 MVTR (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-        "hood": "Head-Lock Hood Gusset"
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
       },
       "images": [
         {
@@ -1264,10 +1335,11 @@
       "price": 519.99,
       "regularPrice": 519.99,
       "spec": {
-        "wp": "15,000mm (Zhik claim)",
-        "br": "15,000 MVTR (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-        "hood": "Head-Lock Hood Gusset"
+        "wp": "15,000 mm",
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
       },
       "images": [
         {
@@ -1306,9 +1378,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1347,9 +1422,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1388,9 +1466,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1429,9 +1510,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1470,9 +1554,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1511,9 +1598,12 @@
       "price": 339.99,
       "regularPrice": 339.99,
       "spec": {
-        "wp": "15K rating (Zhik claim; unit not stated)",
-        "br": "15K rating (Zhik claim; unit not stated)",
-        "con": "2-Layer Fabric with Lining, Seam Taped"
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
       },
       "images": [
         {
@@ -1552,9 +1642,13 @@
       "price": 499.99,
       "regularPrice": 499.99,
       "spec": {
-        "wp": "20K rating (Zhik claim; unit not stated)",
-        "br": "20K rating (Zhik claim; unit not stated)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
       },
       "images": [
         {
@@ -1593,9 +1687,13 @@
       "price": 499.99,
       "regularPrice": 499.99,
       "spec": {
-        "wp": "20K rating (Zhik claim; unit not stated)",
-        "br": "20K rating (Zhik claim; unit not stated)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
       },
       "images": [
         {
@@ -1634,9 +1732,13 @@
       "price": 499.99,
       "regularPrice": 499.99,
       "spec": {
-        "wp": "20K rating (Zhik claim; unit not stated)",
-        "br": "20K rating (Zhik claim; unit not stated)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
       },
       "images": [
         {
@@ -1675,9 +1777,13 @@
       "price": 499.99,
       "regularPrice": 499.99,
       "spec": {
-        "wp": "20K rating (Zhik claim; unit not stated)",
-        "br": "20K rating (Zhik claim; unit not stated)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
       },
       "images": [
         {
@@ -1716,9 +1822,13 @@
       "price": 499.99,
       "regularPrice": 499.99,
       "spec": {
-        "wp": "20K rating (Zhik claim; unit not stated)",
-        "br": "20K rating (Zhik claim; unit not stated)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
       },
       "images": [
         {
@@ -1757,10 +1867,14 @@
       "price": 829.99,
       "regularPrice": 829.99,
       "spec": {
-        "wp": "24,000mm (Zhik claim)",
-        "br": "RET <5 (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
-        "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+        "wp": "24,000 mm",
+        "br": "RET <5",
+        "con": "3-layer, fully sealed seams",
+        "shell": "eVent membrane",
+        "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+        "collar": "fleece-lined, high",
+        "cuffs": "neoprene, inner cuffs",
+        "fit": "articulated"
       },
       "images": [
         {
@@ -1799,10 +1913,14 @@
       "price": 829.99,
       "regularPrice": 829.99,
       "spec": {
-        "wp": "24,000mm (Zhik claim)",
-        "br": "RET <5 (Zhik claim)",
-        "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
-        "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+        "wp": "24,000 mm",
+        "br": "RET <5",
+        "con": "3-layer, fully sealed seams",
+        "shell": "eVent membrane",
+        "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+        "collar": "fleece-lined, high",
+        "cuffs": "neoprene, inner cuffs",
+        "fit": "articulated"
       },
       "images": [
         {

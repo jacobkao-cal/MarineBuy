@@ -107,5 +107,5 @@ export function suggestion(products, priority, offers) {
   }[priority];
   const key = { weather: 'wp', breathability: 'br', layers: 'fit', fit: 'fit' }[priority];
   return { ...base, text: `Among your selected jackets: ${unavailable[0]}`, basis: key ? products.filter(p => provided(p.spec?.[key])).map(p => `${name(p)}: ${p.spec[key]}.`).join(' ') : '', caveat: unavailable[1],
-    evidence: products.filter(p => p.specSrc).map(p => ({ url: p.specSrc, label: `${name(p)} · Exact model specification source${p.brand === 'Zhik' ? ' (YACHT article)' : ' (brand content)'}` })) };
+    evidence: products.filter(p => p.specSrc).map(p => ({ url: p.specSrc, label: `${name(p)} · Exact model specification source${p.brand === 'Zhik' && !p.via ? ' (YACHT article)' : ' (brand content)'}` })) };
 }

@@ -4,13 +4,17 @@
     "brand": "Zhik",
     "name": "Black OFS800 Jacket",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/black-ofs800-jacket.html",
     "spec": {
-      "wp": "24,000mm (Zhik claim)",
-      "br": "RET <5 (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
-      "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+      "wp": "24,000 mm",
+      "br": "RET <5",
+      "con": "3-layer, fully sealed seams",
+      "shell": "eVent membrane",
+      "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+      "collar": "fleece-lined, high",
+      "cuffs": "neoprene, inner cuffs",
+      "fit": "articulated"
     },
     "sku": "JKT-0860-U-BLK",
     "via": "auto:zhik"
@@ -20,13 +24,17 @@
     "brand": "Zhik",
     "name": "Flame Red OFS800 Jacket",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/flame-red-ofs800-jacket.html",
     "spec": {
-      "wp": "24,000mm (Zhik claim)",
-      "br": "RET <5 (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
-      "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+      "wp": "24,000 mm",
+      "br": "RET <5",
+      "con": "3-layer, fully sealed seams",
+      "shell": "eVent membrane",
+      "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+      "collar": "fleece-lined, high",
+      "cuffs": "neoprene, inner cuffs",
+      "fit": "articulated"
     },
     "sku": "JKT-0860-U-FRD",
     "via": "auto:zhik"
@@ -36,13 +44,13 @@
     "brand": "Zhik",
     "name": "Mens Anthracite CST500 Jacket",
     "tier": "Coastal",
-    "use": "Coastal sailing (Zhik's range name)",
+    "use": "Coastal sailing",
     "specSrc": "https://zhik.com/us/mens-black-cst500-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "15,000 MVTR (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-      "hood": "Head-Lock Hood Gusset"
+      "br": "MVTR 15,000 (unit not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "gusset"
     },
     "sku": "JKT-0500-M-ANT",
     "via": "auto:zhik"
@@ -52,12 +60,13 @@
     "brand": "Zhik",
     "name": "Mens Black INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-black-ins100-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-M-BLK",
     "via": "auto:zhik"
@@ -67,12 +76,12 @@
     "brand": "Zhik",
     "name": "Mens Black INS300 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-black-ins300-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "wrist seals, adjustable"
     },
     "sku": "JKT-0320-M-BLK",
     "via": "auto:zhik"
@@ -82,12 +91,15 @@
     "brand": "Zhik",
     "name": "Mens Black OFS700 Jacket",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-black-ofs700-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, face shield",
+      "collar": "high",
+      "cuffs": "PU, inner cuffs",
+      "fit": "generous"
     },
     "sku": "JKT-0450-M-ANT",
     "via": "auto:zhik"
@@ -97,13 +109,14 @@
     "brand": "Zhik",
     "name": "Mens Flame Red CST500 Jacket",
     "tier": "Coastal",
-    "use": "Coastal sailing (Zhik's range name)",
+    "use": "Coastal sailing",
     "specSrc": "https://zhik.com/us/mens-flame-red-cst500-jacket.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "15,000 MVTR (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-      "hood": "Head-Lock Hood Gusset"
+      "wp": "15,000 mm",
+      "br": "MVTR 15,000 (unit not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "gusset"
     },
     "sku": "JKT-0500-M-FRD",
     "via": "auto:zhik"
@@ -113,12 +126,12 @@
     "brand": "Zhik",
     "name": "Mens Flame Red INS200 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-flame-red-ins200-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "PU"
     },
     "sku": "JKT-0210-M-FRD",
     "via": "auto:zhik"
@@ -128,9 +141,14 @@
     "brand": "Zhik",
     "name": "Mens INS300 Inshore Active Jacket - Black",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-black.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-M-BLK",
     "via": "auto:zhik"
   },
@@ -139,9 +157,14 @@
     "brand": "Zhik",
     "name": "Mens INS300 Inshore Active Jacket - Deep Teal",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-deep-teal.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-M-TEA",
     "via": "auto:zhik"
   },
@@ -150,9 +173,14 @@
     "brand": "Zhik",
     "name": "Mens INS300 Inshore Active Jacket - Stone",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-stone.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-M-STN",
     "via": "auto:zhik"
   },
@@ -161,12 +189,14 @@
     "brand": "Zhik",
     "name": "Mens INS400 Inshore Performance Jacket - Black",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-black.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "15,000 mm",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
     },
     "sku": "JKT-0400-M-BLK",
     "via": "auto:zhik"
@@ -176,12 +206,14 @@
     "brand": "Zhik",
     "name": "Mens INS400 Inshore Performance Jacket - Deep Teal",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-deep-teal.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "15,000 mm",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
     },
     "sku": "JKT-0400-M-TEA",
     "via": "auto:zhik"
@@ -191,12 +223,14 @@
     "brand": "Zhik",
     "name": "Mens INS400 Inshore Performance Jacket - Stone",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-stone.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "15,000 mm",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
     },
     "sku": "JKT-0400-M-STN",
     "via": "auto:zhik"
@@ -206,12 +240,13 @@
     "brand": "Zhik",
     "name": "Mens Navy INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-navy-ins100-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-M-NVY",
     "via": "auto:zhik"
@@ -221,12 +256,15 @@
     "brand": "Zhik",
     "name": "Mens OFS600 Offshore Cruising Jacket - Black",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-black.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-M-BLK",
     "via": "auto:zhik"
@@ -236,12 +274,15 @@
     "brand": "Zhik",
     "name": "Mens OFS600 Offshore Cruising Jacket - Deep Teal",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-deep-teal.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-M-TEA",
     "via": "auto:zhik"
@@ -251,12 +292,15 @@
     "brand": "Zhik",
     "name": "Mens OFS600 Offshore Cruising Jacket - Flame Red",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-M-FRD",
     "via": "auto:zhik"
@@ -266,12 +310,16 @@
     "brand": "Zhik",
     "name": "Mens OFS700 Offshore Sailing Jacket - Black",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-black.html",
     "spec": {
-      "wp": "20K rating (Zhik claim; unit not stated)",
-      "br": "20K rating (Zhik claim; unit not stated)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "20K (unit not stated)",
+      "br": "20K (method not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable",
+      "collar": "fleece-lined, high",
+      "fit": "articulated, room for layers"
     },
     "sku": "JKT-0700-M-BLK",
     "via": "auto:zhik"
@@ -281,12 +329,16 @@
     "brand": "Zhik",
     "name": "Mens OFS700 Offshore Sailing Jacket - Deep Teal",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-deep-teal.html",
     "spec": {
-      "wp": "20K rating (Zhik claim; unit not stated)",
-      "br": "20K rating (Zhik claim; unit not stated)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "20K (unit not stated)",
+      "br": "20K (method not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable",
+      "collar": "fleece-lined, high",
+      "fit": "articulated, room for layers"
     },
     "sku": "JKT-0700-M-TEA",
     "via": "auto:zhik"
@@ -296,12 +348,16 @@
     "brand": "Zhik",
     "name": "Mens OFS700 Offshore Sailing Jacket - Flame Red",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-flame-red.html",
     "spec": {
-      "wp": "20K rating (Zhik claim; unit not stated)",
-      "br": "20K rating (Zhik claim; unit not stated)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "20K (unit not stated)",
+      "br": "20K (method not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable",
+      "collar": "fleece-lined, high",
+      "fit": "articulated, room for layers"
     },
     "sku": "JKT-0700-M-FRD",
     "via": "auto:zhik"
@@ -311,13 +367,13 @@
     "brand": "Zhik",
     "name": "Mens Platinum CST500 Jacket",
     "tier": "Coastal",
-    "use": "Coastal sailing (Zhik's range name)",
+    "use": "Coastal sailing",
     "specSrc": "https://zhik.com/us/mens-platinum-cst500-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "15,000 MVTR (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-      "hood": "Head-Lock Hood Gusset"
+      "br": "MVTR 15,000 (unit not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "gusset"
     },
     "sku": "JKT-0500-M-PLT",
     "via": "auto:zhik"
@@ -327,12 +383,13 @@
     "brand": "Zhik",
     "name": "Mens Platinum INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-platinum-ins100-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-M-PLT",
     "via": "auto:zhik"
@@ -342,12 +399,12 @@
     "brand": "Zhik",
     "name": "Mens Platinum INS200 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/mens-platinum-ins200-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "PU"
     },
     "sku": "JKT-0210-M-PLT",
     "via": "auto:zhik"
@@ -357,12 +414,15 @@
     "brand": "Zhik",
     "name": "Mens Red OFS700 Jacket",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/mens-red-ofs700-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, face shield",
+      "collar": "high",
+      "cuffs": "PU, inner cuffs",
+      "fit": "generous"
     },
     "sku": "JKT-0450-M-FRD",
     "via": "auto:zhik"
@@ -372,13 +432,14 @@
     "brand": "Zhik",
     "name": "Womens Anthracite CST500 Jacket",
     "tier": "Coastal",
-    "use": "Coastal sailing (Zhik's range name)",
+    "use": "Coastal sailing",
     "specSrc": "https://zhik.com/us/womens-black-cst500-jacket.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "15,000 MVTR (Zhik claim)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
-      "hood": "Head-Lock Hood Gusset"
+      "wp": "15,000 mm",
+      "br": "MVTR 15,000 (unit not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "gusset"
     },
     "sku": "JKT-0500-W-ANT",
     "via": "auto:zhik"
@@ -388,11 +449,13 @@
     "brand": "Zhik",
     "name": "Womens Black INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-black-ins100-jacket.html",
     "spec": {
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-W-BLK",
     "via": "auto:zhik"
@@ -402,12 +465,12 @@
     "brand": "Zhik",
     "name": "Womens Black INS200 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-black-ins200-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "PU"
     },
     "sku": "JKT-0210-W-BLK",
     "via": "auto:zhik"
@@ -417,12 +480,15 @@
     "brand": "Zhik",
     "name": "Womens Black OFS700 Jacket",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-black-ofs700-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, face shield",
+      "collar": "high",
+      "cuffs": "PU, inner cuffs",
+      "fit": "generous"
     },
     "sku": "JKT-0450-W-ANT",
     "via": "auto:zhik"
@@ -432,12 +498,12 @@
     "brand": "Zhik",
     "name": "Womens Flame Red INS200 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-flame-red-ins200-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "PU"
     },
     "sku": "JKT-0210-W-FRD",
     "via": "auto:zhik"
@@ -447,9 +513,14 @@
     "brand": "Zhik",
     "name": "Womens INS300 Inshore Active Jacket - Black",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-black.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-W-BLK",
     "via": "auto:zhik"
   },
@@ -458,9 +529,14 @@
     "brand": "Zhik",
     "name": "Womens INS300 Inshore Active Jacket - Deep Teal",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-deep-teal.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-W-TEA",
     "via": "auto:zhik"
   },
@@ -469,9 +545,14 @@
     "brand": "Zhik",
     "name": "Womens INS300 Inshore Active Jacket - Stone",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-stone.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-W-STN",
     "via": "auto:zhik"
   },
@@ -480,9 +561,14 @@
     "brand": "Zhik",
     "name": "Womens INS400 Inshore Performance Jacket - Black",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-black.html",
-    "spec": {},
+    "spec": {
+      "con": "3-layer, fully sealed seams",
+      "shell": "microporous membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
+    },
     "sku": "JKT-0400-W-BLK",
     "via": "auto:zhik"
   },
@@ -491,12 +577,14 @@
     "brand": "Zhik",
     "name": "Womens INS400 Inshore Performance Jacket - Deep Teal",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-deep-teal.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "15,000 mm",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
     },
     "sku": "JKT-0400-W-TEA",
     "via": "auto:zhik"
@@ -506,12 +594,14 @@
     "brand": "Zhik",
     "name": "Womens INS400 Inshore Performance Jacket - Stone",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-stone.html",
     "spec": {
-      "wp": "15,000mm (Zhik claim)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "15,000 mm",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable, visor or peak",
+      "fit": "sport"
     },
     "sku": "JKT-0400-W-STN",
     "via": "auto:zhik"
@@ -521,12 +611,13 @@
     "brand": "Zhik",
     "name": "Womens Navy INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-navy-ins100-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, lined, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-W-NVY",
     "via": "auto:zhik"
@@ -536,12 +627,15 @@
     "brand": "Zhik",
     "name": "Womens OFS600 Offshore Cruising Jacket - Black",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-black.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-W-BLK",
     "via": "auto:zhik"
@@ -551,12 +645,15 @@
     "brand": "Zhik",
     "name": "Womens OFS600 Offshore Cruising Jacket - Deep Teal",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-deep-teal.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-W-TEA",
     "via": "auto:zhik"
@@ -566,12 +663,15 @@
     "brand": "Zhik",
     "name": "Womens OFS600 Offshore Cruising Jacket - Flame Red",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-flame-red.html",
     "spec": {
-      "wp": "15K rating (Zhik claim; unit not stated)",
-      "br": "15K rating (Zhik claim; unit not stated)",
-      "con": "2-Layer Fabric with Lining, Seam Taped"
+      "wp": "15K (unit not stated)",
+      "br": "15K (method not stated)",
+      "con": "2-layer, lined, sealed seams",
+      "hood": "high-visibility",
+      "collar": "fleece-lined, medium height",
+      "fit": "room for layers"
     },
     "sku": "JKT-0600-W-FRD",
     "via": "auto:zhik"
@@ -581,12 +681,16 @@
     "brand": "Zhik",
     "name": "Womens OFS700 Offshore Sailing Jacket - Black",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-black.html",
     "spec": {
-      "wp": "20K rating (Zhik claim; unit not stated)",
-      "br": "20K rating (Zhik claim; unit not stated)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "20K (unit not stated)",
+      "br": "20K (method not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable",
+      "collar": "fleece-lined, high",
+      "fit": "articulated, room for layers"
     },
     "sku": "JKT-0700-W-BLK",
     "via": "auto:zhik"
@@ -596,12 +700,16 @@
     "brand": "Zhik",
     "name": "Womens OFS700 Offshore Sailing Jacket - Deep Teal",
     "tier": "Offshore",
-    "use": "Offshore sailing (Zhik's range name)",
+    "use": "Offshore sailing",
     "specSrc": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-deep-teal.html",
     "spec": {
-      "wp": "20K rating (Zhik claim; unit not stated)",
-      "br": "20K rating (Zhik claim; unit not stated)",
-      "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      "wp": "20K (unit not stated)",
+      "br": "20K (method not stated)",
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "hood": "stowable",
+      "collar": "fleece-lined, high",
+      "fit": "articulated, room for layers"
     },
     "sku": "JKT-0700-W-TEA",
     "via": "auto:zhik"
@@ -611,12 +719,13 @@
     "brand": "Zhik",
     "name": "Womens Platinum INS100 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-platinum-ins100-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "2-layer, fully sealed seams",
+      "shell": "hydrophilic membrane",
+      "cuffs": "pre-formed",
+      "fit": "articulated"
     },
     "sku": "JKT-0110-W-PLT",
     "via": "auto:zhik"
@@ -626,12 +735,11 @@
     "brand": "Zhik",
     "name": "Womens Platinum INS200 Jacket",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/womens-platinum-ins200-jacket.html",
     "spec": {
-      "wp": "Waterproof (Zhik claim; no figure published)",
-      "br": "Breathable (Zhik claim; no figure published)",
-      "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      "con": "3-layer, fully sealed seams",
+      "shell": "hydrophilic membrane"
     },
     "sku": "JKT-0210-W-PLT",
     "via": "auto:zhik"
@@ -641,9 +749,14 @@
     "brand": "Zhik",
     "name": "Youth INS300 Inshore Active Jacket - Black",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/youth-ins300-inshore-active-jacket-black.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-Y-BLK",
     "via": "auto:zhik"
   },
@@ -652,9 +765,14 @@
     "brand": "Zhik",
     "name": "Youth INS300 Inshore Active Jacket - Stone",
     "tier": "Inshore",
-    "use": "Inshore sailing (Zhik's range name)",
+    "use": "Inshore sailing",
     "specSrc": "https://zhik.com/us/youth-ins300-inshore-active-jacket-stone.html",
-    "spec": {},
+    "spec": {
+      "con": "2-layer",
+      "shell": "microporous membrane",
+      "hood": "1-point adjustment",
+      "fit": "regular"
+    },
     "sku": "JKT-0300-Y-STN",
     "via": "auto:zhik"
   }

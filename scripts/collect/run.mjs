@@ -57,7 +57,7 @@ export function toSiteRows(store, source) {
   const recs = Object.values(store.items).sort((a, b) => a.name.localeCompare(b.name));
   const products = recs.map((r) => {
     const tier = tierOf(r.name);
-    return { id: r.p, brand: source.brand, name: r.name, tier, use: tier === 'Not stated' ? 'Not provided' : `${tier} sailing (${source.brand}'s range name)`, specSrc: r.url, spec: r.spec || {}, sku: r.sku, via: `auto:${source.id}` };
+    return { id: r.p, brand: source.brand, name: r.name, tier, use: tier === 'Not stated' ? 'Not provided' : `${tier} sailing`, specSrc: r.url, spec: r.spec || {}, sku: r.sku, via: `auto:${source.id}` };
   });
   const offers = recs.map((r) => ({
     p: r.p, ret: source.retailer, price: r.price, regularPrice: r.regularPrice, currency: r.currency, chk: r.checked, url: r.url,

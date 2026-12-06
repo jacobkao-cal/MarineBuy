@@ -4,8 +4,9 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { parse, read, specOf } from '../scripts/collect/readers/zhik-graphql.mjs';
+import { parse, read } from '../scripts/collect/readers/zhik-graphql.mjs';
 import { checkRecord, compareToLastGood } from '../scripts/collect/checks.mjs';
+import { normalizeSpec } from '../scripts/collect/normalize.mjs';
 import { processSource, toSiteRows, mergeRows, tierOf, viewOf, main } from '../scripts/collect/run.mjs';
 import { fetchJson } from '../scripts/collect/http.mjs';
 
@@ -25,12 +26,22 @@ test('Zhik reader turns the saved category answer into tidy records', () => {
   assert.ok(r.price > 0 && r.regularPrice >= r.price);
 });
 
-test('jacket facts come only from what Zhik states; nothing is guessed', () => {
-  assert.deepEqual(ofs600().spec, { wp: '15K rating (Zhik claim; unit not stated)', br: '15K rating (Zhik claim; unit not stated)', con: '2-Layer Fabric with Lining, Seam Taped' });
-  assert.deepEqual(specOf(['Highly Waterproof 15,000mm H20', 'Ultimate Breathability 15,000 MVTR', '3-Layer Fabric', 'Head-Lock Hood Gusset']),
-    { wp: '15,000mm (Zhik claim)', br: '15,000 MVTR (Zhik claim)', con: '3-Layer Fabric', hood: 'Head-Lock Hood Gusset' });
-  assert.deepEqual(specOf(['Waterproof', 'Breathable']), { wp: 'Waterproof (Zhik claim; no figure published)', br: 'Breathable (Zhik claim; no figure published)' });
-  assert.deepEqual(specOf([], ''), {}, 'no feature list: everything stays "Not provided"');
+test('normalization: standard units and terms, only from what the brand states', () => {
+  assert.deepEqual(ofs600().spec, { wp: '15K (unit not stated)', br: '15K (method not stated)', con: '2-layer, lined, sealed seams',
+    hood: 'high-visibility', collar: 'fleece-lined, medium height', fit: 'room for layers' });
+  // mm only where the brand writes mm; RET and MVTR are kept apart; the feature list is trusted before the text.
+  assert.deepEqual(normalizeSpec({ features: ['Extreme Waterproofness 24,000 mm H20', 'Unrivalled Breathability RET <5 m2pa/w', '3-Layer Fabric', 'Fully Seam Sealed', 'eVent® Bi-Component Membrane'], text: 'A 2-layer shell.' }),
+    { wp: '24,000 mm', br: 'RET <5', con: '3-layer, fully sealed seams', shell: 'eVent membrane' });
+  assert.equal(normalizeSpec({ features: ['Ultimate Breathability 15,000 MVTR'] }).br, 'MVTR 15,000 (unit not stated)');
+  assert.equal(normalizeSpec({ text: 'Rated RET 6 and 20,000 g/m2/24h MVTR.' }).br, 'RET 6; MVTR 20,000 g/m²/24h');
+  // Attributes are read next to the part they describe, from a fixed list of terms.
+  assert.deepEqual(normalizeSpec({ text: 'The high fleece-lined collar, neoprene inner cuffs, and stowable hood with 3-point adjustment. Articulated fit for easy layering.' }),
+    { collar: 'fleece-lined, high', cuffs: 'neoprene, inner cuffs', hood: 'stowable, 3-point adjustment', fit: 'articulated, room for layers' });
+  assert.deepEqual(normalizeSpec({ text: 'Engineered cuffs and adjustable hem.' }), {}, 'the hem is adjustable, not the cuffs');
+  assert.equal(normalizeSpec({ text: 'Built from 2-layer and 3-layer panels.' }).con, undefined, 'conflicting layer counts are left out');
+  assert.deepEqual(normalizeSpec({ text: 'Jacket weight: 0.65 kg (size M).' }).weight, { value: 650, unit: 'g', basis: 'brand stated' });
+  assert.equal(normalizeSpec({ text: 'Dramatic weight reductions.' }).weight, undefined);
+  assert.deepEqual(normalizeSpec({ features: ['Waterproof', 'Breathable', 'Lightweight'] }), {}, 'claims without a figure or category stay "Not provided"');
   assert.ok(all().every((r) => !('weight' in r.spec)), 'Zhik publishes no weights');
 });
 
@@ -103,7 +114,7 @@ test('site rows: range names give the intended use; rows are tagged as automatic
   assert.equal(tierOf('Mens Black INS100 Jacket'), 'Inshore');
   assert.equal(tierOf('All Weather Coat'), 'Not stated');
   const { products, offers } = toSiteRows(storeOf([ofs600()]), source);
-  assert.deepEqual(products[0], { id: 'zhik-jkt-0600-m-frd', brand: 'Zhik', name: ofs600().name, tier: 'Offshore', use: "Offshore sailing (Zhik's range name)", specSrc: ofs600().url, spec: ofs600().spec, sku: 'JKT-0600-M-FRD', via: 'auto:zhik' });
+  assert.deepEqual(products[0], { id: 'zhik-jkt-0600-m-frd', brand: 'Zhik', name: ofs600().name, tier: 'Offshore', use: 'Offshore sailing', specSrc: ofs600().url, spec: ofs600().spec, sku: 'JKT-0600-M-FRD', via: 'auto:zhik' });
   assert.equal(offers[0].price, ofs600().price); assert.equal(offers[0].chk, DAY); assert.equal(offers[0].via, 'auto:zhik');
 });
 
