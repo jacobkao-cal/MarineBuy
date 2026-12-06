@@ -1,0 +1,67 @@
+name: Collect product data
+
+# Every Monday: read product data (scripts/collect/), check it, and save it if it passes.
+# Only data/collected/ and robot-owned rows in data/offers.json can change.
+# If anything was held back or a source failed, a GitHub issue labelled "data-collector" is opened (or updated).
+on:
+  schedule:
+    - cron: '0 16 * * 1' # Mondays 16:00 UTC (8 or 9 am in California)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Los_Angeles
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Collect and check product data
+        run: npm run collect
+      - name: Run all tests on the new data (nothing is saved if they fail)
+        run: npm test
+      - name: Save passing data
+        id: save
+        run: |
+          git add data/collected/*.json data/offers.json
+          if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "marinebuy-collector[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update collected product data ($(date +%F))"
+          git push origin HEAD:${{ github.ref_name }}
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Rebuild the website with the new data
+        if: steps.save.outputs.changed == 'true' && github.ref_name == 'main'
+        run: gh workflow run pages.yml --ref main
+      - name: Flag problems as a GitHub issue
+        if: always()
+        run: |
+          [ -f data/collected/report.json ] || echo '{"ok":false,"sources":[{"id":"all","status":"failed","issues":["The collector did not finish; see the workflow log."],"items":[]}]}' > data/collected/report.json
+          node -e '
+            const r = require("./data/collected/report.json");
+            if (r.ok && process.env.JOB_OK === "success") process.exit(0);
+            const lines = r.sources.flatMap(s => [`**${s.id}: ${s.status}**`, ...s.issues.map(i => `- ${i}`), ...s.items.filter(i => i.flag).map(i => `- ${i.p} (${i.status}): ${i.issues.join("; ")}`)]);
+            if (process.env.JOB_OK !== "success") lines.push("- A later step failed (for example the tests); nothing was saved.");
+            require("fs").writeFileSync("issue.md", ["The weekly product data run found problems. The last good data was kept.", "", ...lines, "", `Run: ${process.env.RUN_URL}`].join("\n"));
+          '
+          [ -f issue.md ] || exit 0
+          gh label create data-collector --color d93f0b --description "Automatic product data problems" --force
+          n=$(gh issue list --label data-collector --state open --json number --jq '.[0].number')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file issue.md; else gh issue create --title "Product data collector needs attention" --label data-collector --body-file issue.md; fi
+        env:
+          JOB_OK: ${{ job.status }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
