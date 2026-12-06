@@ -4,7 +4,7 @@ Sailing-jacket research and comparison site. Stack: static front end (public/) +
 
 ## Honesty rules (never break)
 - Never invent sources, quotes, review counts, video IDs, prices, ratings or product claims. If unverified: price reads "Check price at retailer", specs read "Not provided", empty states stay honest.
-- Never reset a "chk" (last checked) date to today automatically. Only set it when a price/source was actually read on that date.
+- Never reset a "chk" (last checked) date to today automatically. Only set it when a price/source was actually read on that date. The collector (scripts/collect/) may set it because it records the real date it read the price; it only edits offer rows tagged "via": "auto:<source>" and never hand-written content. Never add a source that blocks automated reading, and never bypass bot protection.
 - Do not infer verified ownership from a forum or Reddit post. One post is not consensus. Summarise sources in our own words; short quotes only.
 - Label every source Exact model or RELATED MODEL (earlier version). Brand-hosted star ratings are shown but never scored.
 - Image rights stay "unconfirmed" unless there is written permission or approved feed terms. Show "Product photo unavailable" + retailer link when there is no photo. No AI-generated jackets.

@@ -40,6 +40,9 @@ Shortcuts: **Ctrl+Shift+B** (Cmd+Shift+B on Mac) runs the dev server. **Terminal
 | Optional Gemini API code (not used by the static preview) | `server/assistant.js` |
 | GitHub Pages static-site builder | `scripts/build-pages.mjs` |
 | Secrets template (copy to `.env`) | `.env.example` |
+| Automatic product data collector (sources, checks, readers) | `scripts/collect/` |
+| Last good collected data per source | `data/collected/` |
+| Weekly collection job | `.github/workflows/collect.yml` |
 | Browser tests for Likes, comparison, and local profiles/onboarding | `tests/likes.e2e.mjs` |
 | Tests for the retained server-side Gemini endpoint (mocked) | `tests/assistant.test.mjs` |
 | Colours, spacing, layout | `public/css/styles.css` |
@@ -53,7 +56,9 @@ The local server re-reads data files on each request. The GitHub Pages build bun
 ## 3. Everyday jobs
 **Add a product:** add an entry to `products.json` (copy an existing one; leave unknown specs out and they will read "Not provided"), add at least one offer in `offers.json`, then `npm run validate`.
 **Add a review source:** add an entry to `sources.json` (id, platform, title, url, `chk` = the date you actually read it, `rel` = "Exact model…" or "RELATED MODEL: …", a summary in your own words). To include it in the score, add a line in `scoring.json` → `TONE`: `"SOURCE-ID": [reading 1–5, "outlet-key", 1 or 0.6, "reason"]`. Use 1 for editorial reviews, 0.6 for forum posts, and the same outlet key for pieces from one outlet.
-**Update a price:** set `price` and set `chk` to the date you read it on the retailer page. If you cannot verify it, set `price` to `null` and `chk` to `null`.
+**Update a price:** set `price` and set `chk` to the date you read it on the retailer page. If you cannot verify it, set `price` to `null` and `chk` to `null`. Do not hand-edit rows that have `"via": "auto:..."`; the collector owns them.
+
+**Automatic prices (collector):** `npm run collect` reads the sources in `scripts/collect/sources.json` (today: Zhik's public US store data feed for the OFS600). Each run checks the data before using it: required fields, USD only, price between $30 and $2,000, the expected product code, sale price not above regular price, and no jump of more than 40% from the last good copy (a normal sale is allowed). Data that passes updates `data/collected/<source>.json` and the matching offer row (`"via": "auto:<source>"`) with the real read date. Anything that fails keeps the last good data and is listed in `data/collected/report.json`. A jacket missing from a feed is flagged after 14 days. The site hides automatic prices older than 30 days ("Check price at retailer"). The GitHub job `collect.yml` runs this every Monday, runs `npm test`, saves passing data and opens a `data-collector` issue if anything was held back. To add a source: add it to `sources.json` and, for a new kind of site, a reader in `scripts/collect/readers/`. Only use sources that allow automated reading; Gill, Musto, Helly Hansen and West Marine block it.
 **Add a photo:** put the file in `public/images/<brand>/`, then add a record to the `images.json` array: `id, p` (product id), `file`, `view` (front/back/side/detail/lifestyle), `alt`, `src`, `by`, `rights`, `rightsNote`, `hosting`. Array order is gallery order; the first photo for a product is its main photo. Existing project photos are authorized by the site owner for demo purposes. For new photos, record permissions accurately and leave `"rights": "unconfirmed"` until authorization is established. Photos with 2+ records get a swipeable carousel on the home card and a gallery with thumbnails on the product page; clicking any photo (or the Enlarge button, or Enter on a focused carousel) opens a full-screen viewer.
 **Add a YouTube review:** only after opening the video and confirming it covers that exact model. Entry fields: `id, p, title, channel, url, videoId, rel, checked`.
 **Change colours:** edit the `:root` variables at the top of `styles.css`.
@@ -81,8 +86,9 @@ Install the **Claude Code** extension, open this folder, and ask for changes in 
 
 ## 5. Known gaps (honest list)
 - Only Gill OS2 and Zhik OFS600 have enough independent feedback for a score. Musto, Helly Hansen and West Marine are "Not rated yet".
-- Verified prices: Gill $395, Musto $430, Helly Hansen $295 (read 2026-10-15). Zhik and West Marine prices are unverified.
-- Zhik and West Marine product pages could not be machine-read; their links are as supplied and unverified.
+- Verified prices: Gill $395, Musto $430, Helly Hansen $295 (read 2026-10-15). Zhik's price is now read automatically each week from Zhik's US data feed. West Marine's price is unverified.
+- West Marine product pages could not be machine-read; its link is as supplied and unverified.
+- Browser tests: 5 sign-in/profile checks in `tests/likes.e2e.mjs` already fail on `main` (as of 2026-12-05), likely because sign-in changed with backend phase 1.
 - The unidentified Amazon listing (B0GYR1JLG8) was removed from the demo on 2026-10-16; its records are kept in `data/archive/` (not loaded by the site).
 - The existing 25 photos are authorized for demo purposes. Only the five main photos have a recorded source URL; the gallery photos' original URLs were not recorded.
 - Most sources (all except the Motor Boat & Yachting review) were read from search excerpts only. No Reddit thread or YouTube video has been verified.
