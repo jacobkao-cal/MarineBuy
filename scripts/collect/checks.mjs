@@ -1,6 +1,8 @@
 // Automatic quality checks shared by every collector source.
 // checkRecord: is this one record complete and sensible?  compareToLastGood: does it look weird next to what we had?
-export const RULES = { minPrice: 30, maxPrice: 2000, maxJump: 0.4, missingFlagDays: 14, currency: 'USD' };
+// maxDrop: reject the whole run if the feed returns fewer than half the jackets we had (the site probably broke).
+// missingDays: a jacket gone from the feed this many days is treated as discontinued and removed.
+export const RULES = { minPrice: 30, maxPrice: 2000, maxJump: 0.4, maxDrop: 0.5, missingDays: 14, currency: 'USD' };
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const num = (x) => typeof x === 'number' && Number.isFinite(x);
 
@@ -8,6 +10,7 @@ const num = (x) => typeof x === 'number' && Number.isFinite(x);
 export function checkRecord(r, target, rules = RULES) {
   const errs = [];
   if (!r.name) errs.push('missing name');
+  if (!r.sku) errs.push('missing product code');
   if (!num(r.price)) errs.push('missing price');
   if (!num(r.regularPrice)) errs.push('missing regular price');
   if (r.currency !== rules.currency) errs.push(`currency is ${r.currency ?? 'missing'}, expected ${rules.currency}`);

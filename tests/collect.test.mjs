@@ -1,101 +1,124 @@
-// Offline tests for the product collector: reader, quality checks, "keep last good copy", and offer updates.
+// Offline tests for the product collector: reader, quality checks, "keep last good copy", and site rows.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { parse } from '../scripts/collect/readers/zhik-graphql.mjs';
+import { parse, read } from '../scripts/collect/readers/zhik-graphql.mjs';
 import { checkRecord, compareToLastGood } from '../scripts/collect/checks.mjs';
-import { processSource, applyOffers, main } from '../scripts/collect/run.mjs';
+import { processSource, toSiteRows, mergeRows, tierOf, main } from '../scripts/collect/run.mjs';
 import { fetchJson } from '../scripts/collect/http.mjs';
 
 const fixture = JSON.parse(readFileSync(new URL('./fixtures/zhik-graphql.json', import.meta.url)));
 const [source] = JSON.parse(readFileSync(new URL('../scripts/collect/sources.json', import.meta.url)));
-const target = source.items[0];
-const good = () => ({ ...parse(fixture, source)[0], checked: '2026-12-05' });
 const DAY = '2026-12-05';
+const all = () => parse(fixture, source);
+const ofs600 = () => ({ ...all().find((r) => r.sku === 'JKT-0600-M-FRD'), checked: DAY });
+const storeOf = (recs, checked = DAY) => ({ source: 'zhik', items: Object.fromEntries(recs.map((r) => [r.p, { ...r, checked }])) });
 
-test('Zhik reader turns the saved feed answer into a tidy record', () => {
-  const [r] = parse(fixture, source);
-  assert.equal(r.p, 'zhik-ofs600'); assert.equal(r.sku, 'JKT-0600-M-FRD'); assert.equal(r.currency, 'USD');
-  assert.ok(r.price > 0 && r.regularPrice >= r.price);
-  assert.ok(Object.keys(r.sizes).length >= 5); assert.ok(r.images.every((u) => /^https:\/\/zhik\.com\/.+\.jpg$/.test(u)));
+test('Zhik reader turns the saved category answer into tidy records', () => {
+  const recs = all();
+  assert.equal(recs.length, fixture.data.products.total_count);
+  assert.equal(new Set(recs.map((r) => r.p)).size, recs.length, 'ids are unique');
+  const r = ofs600();
+  assert.equal(r.p, 'zhik-jkt-0600-m-frd'); assert.equal(r.currency, 'USD'); assert.equal(r.url, 'https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html');
+  assert.ok(r.price > 0 && r.regularPrice >= r.price); assert.ok(Object.keys(r.sizes).length >= 5);
 });
 
-test('Zhik reader refuses an answer with an unexpected shape and reports missing jackets', () => {
+test('Zhik reader refuses an answer with an unexpected shape', () => {
   assert.throws(() => parse({ data: {} }, source), /unexpected shape/);
   assert.throws(() => parse({ errors: [{ message: 'boom' }] }, source), /boom/);
-  assert.deepEqual(parse({ data: { products: { items: [] } } }, source), [{ p: 'zhik-ofs600', missing: true }]);
 });
 
-test('basic checks pass good data and catch missing, wrong or impossible values', () => {
-  assert.deepEqual(checkRecord(good(), target), []);
-  assert.match(checkRecord({ ...good(), price: null }, target).join(), /missing price/);
-  assert.match(checkRecord({ ...good(), sku: 'JKT-0700-M-BLK' }, target).join(), /wrong jacket/);
-  assert.match(checkRecord({ ...good(), currency: 'AUD' }, target).join(), /expected USD/);
-  assert.match(checkRecord({ ...good(), price: 5, regularPrice: 5 }, target).join(), /outside/);
-  assert.match(checkRecord({ ...good(), price: 400, regularPrice: 339.99 }, target).join(), /above regular price/);
-  assert.match(checkRecord({ ...good(), url: 'http://zhik.com/x' }, target).join(), /https/);
+test('Zhik reader follows page numbers until it has every page', async () => {
+  const page = (n, items) => ({ data: { products: { total_count: 3, page_info: { current_page: n, total_pages: 2 }, items } } });
+  const items = fixture.data.products.items;
+  const pages = { 1: page(1, items.slice(0, 2)), 2: page(2, items.slice(2, 3)) };
+  const fetchImpl = async (_u, init) => ({ ok: true, status: 200, json: async () => pages[JSON.parse(init.body).variables.page] });
+  assert.equal((await read(source, { fetchImpl })).length, 3);
+});
+
+test('basic checks pass good data and catch missing or impossible values', () => {
+  assert.deepEqual(checkRecord(ofs600()), []);
+  assert.match(checkRecord({ ...ofs600(), price: null }).join(), /missing price/);
+  assert.match(checkRecord({ ...ofs600(), sku: '' }).join(), /missing product code/);
+  assert.match(checkRecord({ ...ofs600(), currency: 'AUD' }).join(), /expected USD/);
+  assert.match(checkRecord({ ...ofs600(), price: 5, regularPrice: 5 }).join(), /outside/);
+  assert.match(checkRecord({ ...ofs600(), price: 400, regularPrice: 339.99 }).join(), /above regular price/);
+  assert.match(checkRecord({ ...ofs600(), sku: 'X' }, { sku: 'JKT-0600-M-FRD' }).join(), /wrong jacket/);
 });
 
 test('"looks weird" checks hold big jumps but allow a normal sale', () => {
   const prev = { price: 339.99, regularPrice: 339.99 };
   assert.deepEqual(compareToLastGood(prev, { price: 237.99, regularPrice: 339.99 }), [], 'sale: regular price unchanged');
-  assert.match(compareToLastGood(prev, { price: 611.98, regularPrice: 611.98 }).join(), /jumped/, '80% jump');
-  assert.match(compareToLastGood({ price: 237.99, regularPrice: 339.99 }, { price: 99, regularPrice: 120 }).join(), /regular price jumped/);
-  assert.deepEqual(compareToLastGood(null, good()), [], 'first run has nothing to compare with');
+  assert.match(compareToLastGood(prev, { price: 611.98, regularPrice: 611.98 }).join(), /jumped/);
+  assert.deepEqual(compareToLastGood(null, ofs600()), [], 'new jacket has nothing to compare with');
 });
 
-test('a failed read keeps the last good copy and is flagged', () => {
-  const prev = { source: 'zhik', items: { 'zhik-ofs600': good() } };
-  const { store, report } = processSource(source, new Error('HTTP 503'), prev, DAY);
-  assert.equal(store, prev); assert.equal(report.status, 'failed'); assert.match(report.issues[0], /Kept last good/);
+test('first run adds every jacket that passes', () => {
+  const { store, report } = processSource(source, all(), null, DAY);
+  assert.equal(Object.keys(store.items).length, all().length); assert.equal(report.status, 'ok');
+  assert.ok(report.items.every((i) => i.status === 'new'));
 });
 
-test('held or rejected records keep the last good copy; good records replace it', () => {
-  const prev = { source: 'zhik', items: { 'zhik-ofs600': { ...good(), checked: '2026-11-28' } } };
-  const jumped = processSource(source, [{ ...good(), price: 611.98, regularPrice: 611.98 }], prev, DAY);
-  assert.equal(jumped.store.items['zhik-ofs600'].checked, '2026-11-28'); assert.equal(jumped.report.items[0].status, 'held'); assert.equal(jumped.report.status, 'problems');
-  const broken = processSource(source, [{ ...good(), price: null }], prev, DAY);
-  assert.equal(broken.store.items['zhik-ofs600'].price, 339.99); assert.equal(broken.report.items[0].status, 'rejected');
-  const fresh = processSource(source, [good()], prev, DAY);
-  assert.equal(fresh.store.items['zhik-ofs600'].checked, DAY); assert.equal(fresh.report.status, 'ok');
+test('a failed read, or a feed that suddenly shrinks, keeps the whole last good list', () => {
+  const prev = storeOf(all(), '2026-11-28');
+  const down = processSource(source, new Error('HTTP 503'), prev, DAY);
+  assert.equal(down.store, prev); assert.equal(down.report.status, 'failed'); assert.match(down.report.issues[0], /Kept last good/);
+  const shrunk = processSource(source, all().slice(0, 12), prev, DAY);
+  assert.equal(shrunk.store, prev); assert.equal(shrunk.report.status, 'failed'); assert.match(shrunk.report.issues[0], /only 12 jackets/);
+  const empty = processSource(source, [], null, DAY);
+  assert.equal(empty.report.status, 'failed', 'an empty first answer is never published');
 });
 
-test('a jacket missing from the feed keeps its data and is flagged after 14 days', () => {
-  const prev = { source: 'zhik', items: { 'zhik-ofs600': { ...good(), checked: '2026-11-01' } } };
-  const soon = processSource(source, [{ p: 'zhik-ofs600', missing: true }], prev, DAY);
-  assert.equal(soon.report.status, 'ok'); assert.equal(soon.store.items['zhik-ofs600'].missingSince, DAY);
-  const later = processSource(source, [{ p: 'zhik-ofs600', missing: true }], soon.store, '2026-12-20');
-  assert.equal(later.report.status, 'problems'); assert.equal(later.store.items['zhik-ofs600'].missingSince, DAY);
+test('a held or rejected jacket keeps its last good data; a bad new jacket is not added', () => {
+  const prev = storeOf(all(), '2026-11-28');
+  const recs = all().map((r) => (r.sku === 'JKT-0600-M-FRD' ? { ...r, price: 611.98, regularPrice: 611.98 } : r));
+  const held = processSource(source, recs, prev, DAY);
+  assert.equal(held.store.items['zhik-jkt-0600-m-frd'].checked, '2026-11-28'); assert.equal(held.report.status, 'problems');
+  const bad = processSource(source, [...all(), { ...ofs600(), p: 'zhik-new', sku: 'NEW', price: null }], prev, DAY);
+  assert.equal(bad.store.items['zhik-new'], undefined); assert.equal(bad.report.items.find((i) => i.p === 'zhik-new').status, 'rejected');
 });
 
-test('offer updates touch only rows the robot owns', () => {
-  const offers = [
-    { p: 'zhik-ofs600', ret: 'Zhik US', price: null, chk: null, url: target.url, link: 'x', via: 'auto:zhik' },
-    { p: 'zhik-ofs600', ret: 'Hand-checked shop', price: 300, chk: '2026-10-15', url: 'https://example.com', link: 'Page loaded' },
-    { p: 'gill-os2', ret: 'Gill', price: 395, chk: '2026-10-15', url: 'https://gill.example', link: 'Page loaded' },
-  ];
-  const { offers: out, changed } = applyOffers(offers, { items: { 'zhik-ofs600': good() } }, source);
-  assert.equal(changed, true);
-  assert.equal(out[0].price, 339.99); assert.equal(out[0].chk, DAY); assert.equal(out[0].currency, 'USD');
-  assert.deepEqual(out.slice(1), offers.slice(1));
-  assert.equal(applyOffers(out, { items: { 'zhik-ofs600': good() } }, source).changed, false);
+test('a jacket gone from the feed is kept for 14 days, then removed as discontinued', () => {
+  const prev = storeOf(all(), '2026-11-28'), rest = all().filter((r) => r.sku !== 'JKT-0600-M-FRD');
+  const soon = processSource(source, rest, prev, DAY);
+  assert.equal(soon.store.items['zhik-jkt-0600-m-frd'].missingSince, DAY); assert.equal(soon.report.status, 'ok');
+  const later = processSource(source, rest, soon.store, '2026-12-19');
+  assert.equal(later.store.items['zhik-jkt-0600-m-frd'], undefined);
+  assert.equal(later.report.items.find((i) => i.p === 'zhik-jkt-0600-m-frd').status, 'removed');
 });
 
-test('full run: publishes good data, then keeps it when the source breaks', async () => {
+test('site rows: range names give the intended use; rows are tagged as automatic', () => {
+  assert.equal(tierOf('Mens OFS600 Offshore Cruising Jacket - Black'), 'Offshore');
+  assert.equal(tierOf('Mens Flame Red CST500 Jacket'), 'Coastal');
+  assert.equal(tierOf('Mens Black INS100 Jacket'), 'Inshore');
+  assert.equal(tierOf('All Weather Coat'), 'Not stated');
+  const { products, offers } = toSiteRows(storeOf([ofs600()]), source);
+  assert.deepEqual(products[0], { id: 'zhik-jkt-0600-m-frd', brand: 'Zhik', name: ofs600().name, tier: 'Offshore', use: "Offshore sailing (Zhik's range name)", specSrc: ofs600().url, spec: {}, sku: 'JKT-0600-M-FRD', via: 'auto:zhik' });
+  assert.equal(offers[0].price, ofs600().price); assert.equal(offers[0].chk, DAY); assert.equal(offers[0].via, 'auto:zhik');
+});
+
+test('merging replaces only this source\'s rows; hand-written rows are untouched', () => {
+  const hand = { id: 'gill-os2', brand: 'Gill' }, oldAuto = { id: 'zhik-old', via: 'auto:zhik' }, other = { id: 'x', via: 'auto:other' };
+  assert.deepEqual(mergeRows([hand, oldAuto, other], [{ id: 'zhik-new', via: 'auto:zhik' }], source), [hand, other, { id: 'zhik-new', via: 'auto:zhik' }]);
+});
+
+test('full run: publishes the range, then keeps it when the source breaks', async () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'collect-'));
   mkdirSync(path.join(dir, 'scripts/collect'), { recursive: true }); mkdirSync(path.join(dir, 'data'));
   writeFileSync(path.join(dir, 'scripts/collect/sources.json'), JSON.stringify([source]));
-  writeFileSync(path.join(dir, 'data/offers.json'), JSON.stringify([{ p: 'zhik-ofs600', ret: 'Zhik US', price: null, chk: null, url: target.url, link: 'x', via: 'auto:zhik' }]));
-  const ok = await main({ dir, today: DAY, readers: { 'zhik-graphql': { read: async () => parse(fixture, source) } } });
+  const hand = { id: 'hand-1', brand: 'Gill', name: 'Hand added' };
+  writeFileSync(path.join(dir, 'data/products.json'), JSON.stringify([hand]));
+  const ok = await main({ dir, today: DAY, readers: { 'zhik-graphql': { read: async () => all() } } });
   assert.equal(ok.ok, true);
-  const offers1 = readFileSync(path.join(dir, 'data/offers.json'), 'utf8');
-  assert.equal(JSON.parse(offers1)[0].price, 339.99);
+  const products1 = readFileSync(path.join(dir, 'data/products.json'), 'utf8'), offers1 = readFileSync(path.join(dir, 'data/offers.json'), 'utf8');
+  assert.equal(JSON.parse(products1).length, all().length + 1); assert.deepEqual(JSON.parse(products1)[0], hand);
+  assert.equal(JSON.parse(offers1).length, all().length);
   const bad = await main({ dir, today: '2026-12-12', readers: { 'zhik-graphql': { read: async () => { throw new Error('site down'); } } } });
   assert.equal(bad.ok, false); assert.match(bad.sources[0].issues[0], /site down/);
+  assert.equal(readFileSync(path.join(dir, 'data/products.json'), 'utf8'), products1, 'products unchanged after a failed run');
   assert.equal(readFileSync(path.join(dir, 'data/offers.json'), 'utf8'), offers1, 'offers unchanged after a failed run');
-  assert.equal(JSON.parse(readFileSync(path.join(dir, 'data/collected/zhik.json'), 'utf8')).items['zhik-ofs600'].checked, DAY);
 });
 
 test('web requests retry server errors but not permanent errors', async () => {

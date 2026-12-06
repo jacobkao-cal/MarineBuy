@@ -1,7 +1,2298 @@
 {
   "data": {
     "products": {
+      "total_count": 46,
+      "page_info": {
+        "current_page": 1,
+        "total_pages": 1
+      },
       "items": [
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-M-BLK",
+          "name": "Mens Black INS100 Jacket",
+          "url_key": "mens-black-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-M-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-BLK-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-M-NVY",
+          "name": "Mens Navy INS100 Jacket",
+          "url_key": "mens-navy-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-M-NVY-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-NVY-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-NVY-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-M-PLT",
+          "name": "Mens Platinum INS100 Jacket",
+          "url_key": "mens-platinum-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-M-PLT-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-PLT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-PLT-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-M-PLT-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-W-BLK",
+          "name": "Womens Black INS100 Jacket",
+          "url_key": "womens-black-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-W-NVY",
+          "name": "Womens Navy INS100 Jacket",
+          "url_key": "womens-navy-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-W-NVY-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-NVY-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-NVY-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0110-W-PLT",
+          "name": "Womens Platinum INS100 Jacket",
+          "url_key": "womens-platinum-ins100-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 194.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 194.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0110-W-PLT-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-PLT-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-PLT-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-PLT-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0110-W-PLT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0210-M-FRD",
+          "name": "Mens Flame Red INS200 Jacket",
+          "url_key": "mens-flame-red-ins200-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 279.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 279.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0210-M-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0210-M-PLT",
+          "name": "Mens Platinum INS200 Jacket",
+          "url_key": "mens-platinum-ins200-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 279.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 279.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0210-M-PLT-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0210-W-BLK",
+          "name": "Womens Black INS200 Jacket",
+          "url_key": "womens-black-ins200-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 279.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 279.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0210-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0210-W-FRD",
+          "name": "Womens Flame Red INS200 Jacket",
+          "url_key": "womens-flame-red-ins200-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 279.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 279.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0210-W-FRD-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0210-W-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0210-W-FRD-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0210-W-PLT",
+          "name": "Womens Platinum INS200 Jacket",
+          "url_key": "womens-platinum-ins200-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 279.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 279.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0210-W-PLT-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-M-BLK",
+          "name": "Mens INS300 Inshore Active Jacket - Black",
+          "url_key": "mens-ins300-inshore-active-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-M-STN",
+          "name": "Mens INS300 Inshore Active Jacket - Stone",
+          "url_key": "mens-ins300-inshore-active-jacket-stone",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-M-TEA",
+          "name": "Mens INS300 Inshore Active Jacket - Deep Teal",
+          "url_key": "mens-ins300-inshore-active-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-TEA-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-W-BLK",
+          "name": "Womens INS300 Inshore Active Jacket - Black",
+          "url_key": "womens-ins300-inshore-active-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-W-STN",
+          "name": "Womens INS300 Inshore Active Jacket - Stone",
+          "url_key": "womens-ins300-inshore-active-jacket-stone",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-W-STN-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-STN-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-STN-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-STN-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-W-TEA",
+          "name": "Womens INS300 Inshore Active Jacket - Deep Teal",
+          "url_key": "womens-ins300-inshore-active-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-W-TEA-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-W-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-Y-BLK",
+          "name": "Youth INS300 Inshore Active Jacket - Black",
+          "url_key": "youth-ins300-inshore-active-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-012",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "12"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-010",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "10"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-BLK-014",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "14"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0300-Y-STN",
+          "name": "Youth INS300 Inshore Active Jacket - Stone",
+          "url_key": "youth-ins300-inshore-active-jacket-stone",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 219.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 219.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-014",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "14"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0300-M-STN-012",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "12"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0320-M-BLK",
+          "name": "Mens Black INS300 Jacket",
+          "url_key": "mens-black-ins300-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 349.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 349.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0320-M-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-M-BLK",
+          "name": "Mens INS400 Inshore Performance Jacket - Black",
+          "url_key": "mens-ins400-inshore-performance-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-BLK-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-M-STN",
+          "name": "Mens INS400 Inshore Performance Jacket - Stone",
+          "url_key": "mens-ins400-inshore-performance-jacket-stone",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-M-STN-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-STN-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-STN-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-STN-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-STN-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-M-TEA",
+          "name": "Mens INS400 Inshore Performance Jacket - Deep Teal",
+          "url_key": "mens-ins400-inshore-performance-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-M-TEA-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-W-BLK",
+          "name": "Womens INS400 Inshore Performance Jacket - Black",
+          "url_key": "womens-ins400-inshore-performance-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-W-STN",
+          "name": "Womens INS400 Inshore Performance Jacket - Stone",
+          "url_key": "womens-ins400-inshore-performance-jacket-stone",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-W-STN-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-STN-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-STN-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-STN-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0400-W-TEA",
+          "name": "Womens INS400 Inshore Performance Jacket - Deep Teal",
+          "url_key": "womens-ins400-inshore-performance-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 329.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 329.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0400-W-TEA-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0400-W-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0450-M-ANT",
+          "name": "Mens Black OFS700 Jacket",
+          "url_key": "mens-black-ofs700-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 394.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 394.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0450-M-ANT-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0450-M-FRD",
+          "name": "Mens Red OFS700 Jacket",
+          "url_key": "mens-red-ofs700-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 394.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 394.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0450-M-FRD-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0450-W-ANT",
+          "name": "Womens Black OFS700 Jacket",
+          "url_key": "womens-black-ofs700-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 394.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 394.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0450-W-ANT-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0450-W-ANT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0500-M-ANT",
+          "name": "Mens Anthracite CST500 Jacket",
+          "url_key": "mens-black-cst500-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 519.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 519.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-ANT-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0500-M-FRD",
+          "name": "Mens Flame Red CST500 Jacket",
+          "url_key": "mens-flame-red-cst500-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 519.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 519.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0500-M-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-FRD-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-FRD-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-FRD-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0500-M-PLT",
+          "name": "Mens Platinum CST500 Jacket",
+          "url_key": "mens-platinum-cst500-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 519.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 519.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0500-M-PLT-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-PLT-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-PLT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-M-PLT-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0500-W-ANT",
+          "name": "Womens Anthracite CST500 Jacket",
+          "url_key": "womens-black-cst500-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 519.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 519.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0500-W-ANT-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-W-ANT-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-W-ANT-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-W-ANT-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0500-W-ANT-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-M-BLK",
+          "name": "Mens OFS600 Offshore Cruising Jacket - Black",
+          "url_key": "mens-ofs600-offshore-cruising-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-BLK-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
         {
           "__typename": "ConfigurableProduct",
           "sku": "JKT-0600-M-FRD",
@@ -20,44 +2311,6 @@
               }
             }
           },
-          "media_gallery": [
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_1.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Men's OFS600 Offshore Cruising Jacket in flame red, front view with hood up, highlighting storm collar and waterproof design."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_2.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Rear view of flame red Zhik OFS600 Offshore Jacket with hood up, featuring extended back hem and laser-cut reflectors."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_3.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Zhik Men's OFS600 Jacket in flame red with zipper open and hood down, showing breathable mesh core and ergonomic collar."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_4.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Side close-up of flame red OFS600 Jacket with hood on, showing shoulder reflector and water-resistant outer fabric."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_5.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Side view of Zhik Men's OFS600 Jacket in flame red with hood down, showing articulated fit and ergonomic collar design."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_6.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Close-up of flame red OFS600 Jacket chest zipper with water-resistant seal and internal placket for added weather protection."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_7.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Interior close-up of flame red OFS600 Jacket, showing valuables chest pocket and breathable mesh lining."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_8.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Close-up of inner collar on flame red OFS600 Jacket, highlighting soft quick-dry fleece lining and medium-height storm collar."
-            },
-            {
-              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_square_web_1.jpg?optimize=medium&fit=bounds&height=&width=",
-              "label": "Men's OFS600 Offshore Cruising Jacket in flame red, front view with hood up, highlighting storm collar and waterproof design."
-            }
-          ],
           "variants": [
             {
               "product": {
@@ -128,6 +2381,861 @@
                 {
                   "code": "size",
                   "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-M-TEA",
+          "name": "Mens OFS600 Offshore Cruising Jacket - Deep Teal",
+          "url_key": "mens-ofs600-offshore-cruising-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-TEA-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-W-BLK",
+          "name": "Womens OFS600 Offshore Cruising Jacket - Black",
+          "url_key": "womens-ofs600-offshore-cruising-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-W-FRD",
+          "name": "Womens OFS600 Offshore Cruising Jacket - Flame Red",
+          "url_key": "womens-ofs600-offshore-cruising-jacket-flame-red",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-W-FRD-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-FRD-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-FRD-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-FRD-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-W-TEA",
+          "name": "Womens OFS600 Offshore Cruising Jacket - Deep Teal",
+          "url_key": "womens-ofs600-offshore-cruising-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-W-TEA-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-W-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0700-M-BLK",
+          "name": "Mens OFS700 Offshore Sailing Jacket - Black",
+          "url_key": "mens-ofs700-offshore-sailing-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 499.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 499.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0700-M-FRD",
+          "name": "Mens OFS700 Offshore Sailing Jacket - Flame Red",
+          "url_key": "mens-ofs700-offshore-sailing-jacket-flame-red",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 499.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 499.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-FRD-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0700-M-TEA",
+          "name": "Mens OFS700 Offshore Sailing Jacket - Deep Teal",
+          "url_key": "mens-ofs700-offshore-sailing-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 499.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 499.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-M-TEA-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0700-W-BLK",
+          "name": "Womens OFS700 Offshore Sailing Jacket - Black",
+          "url_key": "womens-ofs700-offshore-sailing-jacket-black",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 499.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 499.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0700-W-BLK-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-BLK-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-BLK-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-BLK-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0700-W-TEA",
+          "name": "Womens OFS700 Offshore Sailing Jacket - Deep Teal",
+          "url_key": "womens-ofs700-offshore-sailing-jacket-deep-teal",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 499.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 499.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0700-W-TEA-XSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XS"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-TEA-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-TEA-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-TEA-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0700-W-TEA-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0860-U-BLK",
+          "name": "Black OFS800 Jacket",
+          "url_key": "black-ofs800-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 829.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 829.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0860-U-BLK-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0860-U-BLK-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0860-U-FRD",
+          "name": "Flame Red OFS800 Jacket",
+          "url_key": "flame-red-ofs800-jacket",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 829.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 829.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0860-U-FRD-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
                 }
               ]
             }

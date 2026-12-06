@@ -1,7 +1,7 @@
 name: Collect product data
 
 # Every Monday: read product data (scripts/collect/), check it, and save it if it passes.
-# Only data/collected/ and robot-owned rows in data/offers.json can change.
+# Only data/collected/ and robot-owned rows in data/products.json and data/offers.json can change.
 # If anything was held back or a source failed, a GitHub issue labelled "data-collector" is opened (or updated).
 on:
   schedule:
@@ -37,7 +37,7 @@ jobs:
       - name: Save passing data
         id: save
         run: |
-          git add data/collected/*.json data/offers.json
+          git add data/collected data/products.json data/offers.json
           if git diff --cached --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           git config user.name "marinebuy-collector[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

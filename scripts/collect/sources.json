@@ -2,17 +2,13 @@
   {
     "id": "zhik",
     "reader": "zhik-graphql",
+    "brand": "Zhik",
     "retailer": "Zhik US",
     "endpoint": "https://zhik.com/graphql",
     "store": "us",
-    "currency": "USD",
-    "items": [
-      {
-        "p": "zhik-ofs600",
-        "urlKey": "mens-ofs600-offshore-cruising-jacket-flame-red",
-        "sku": "JKT-0600-M-FRD",
-        "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html"
-      }
-    ]
+    "category": "NDc5Mw==",
+    "categoryName": "Yachting > Waterproof Jackets",
+    "productUrlBase": "https://zhik.com/us/",
+    "minItems": 10
   }
 ]
