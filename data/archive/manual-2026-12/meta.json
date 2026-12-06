@@ -1,0 +1,36 @@
+{
+  "CHECKED": "2026-10-15",
+  "RIGHTS": "Photos authorized by the site owner for demo purposes.",
+  "SPECS": [
+    [
+      "wp",
+      "Waterproof rating"
+    ],
+    [
+      "br",
+      "Breathability"
+    ],
+    [
+      "con",
+      "Construction"
+    ],
+    [
+      "shell",
+      "Shell fabric"
+    ],
+    [
+      "hood",
+      "Hood"
+    ],
+    [
+      "fit",
+      "Fit"
+    ]
+  ],
+  "AUTH": {
+    "S-MBY-REVIEW": "Hugo Andreae",
+    "S-PMY-OS2": "Shane Scott",
+    "S-WM-COMMUNITY": "Forum member",
+    "S-SAILNET-FOULIES": "Forum member"
+  }
+}

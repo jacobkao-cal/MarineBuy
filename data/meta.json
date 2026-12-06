@@ -27,10 +27,5 @@
       "Fit"
     ]
   ],
-  "AUTH": {
-    "S-MBY-REVIEW": "Hugo Andreae",
-    "S-PMY-OS2": "Shane Scott",
-    "S-WM-COMMUNITY": "Forum member",
-    "S-SAILNET-FOULIES": "Forum member"
-  }
+  "AUTH": {}
 }

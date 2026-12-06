@@ -2,8 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { suggestion, compareData, visibleRows, ROWS, freshOffers } from '../public/js/research.js';
-const products = JSON.parse(readFileSync(new URL('../data/products.json', import.meta.url)));
-const offers = JSON.parse(readFileSync(new URL('../data/offers.json', import.meta.url)));
+const products = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/products.json', import.meta.url)));
+const offers = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/offers.json', import.meta.url)));
 const pair = products.slice(0, 2);
 test('actual checked prices produce a conditional $35 comparison, with dated sources', () => {
   const r = suggestion(pair, 'price', offers);

@@ -1,93 +1,508 @@
 [
   {
-    "id": "gill-os2",
-    "brand": "Gill",
-    "name": "OS2 Offshore Jacket (OS26J), Red",
-    "tier": "Offshore",
-    "use": "Offshore sailing (per Gill)",
-    "specSrc": "https://www.gillmarine.com/products/offshore-sailing-jacket-red",
-    "differ": [
-      {
-        "t": "Bulk: Motor Boat & Yachting found the 2026 model a little bulkier than some; a West Marine forum poster (earlier generation) said it fits well without bulk.",
-        "ids": [
-          "S-MBY-REVIEW",
-          "S-WM-COMMUNITY"
-        ]
-      },
-      {
-        "t": "Breathability: a forum poster (earlier generation) called it very breathable; Yachting World's guide (earlier generation) said it trails Gore-Tex kit.",
-        "ids": [
-          "S-WM-COMMUNITY",
-          "S-YW-COASTAL"
-        ]
-      },
-      {
-        "t": "Waterproof test figure: MBY cites 30,000mm, a Marine Superstore listing says tested to 20,000mm, and Gill's page shows both numbers.",
-        "ids": [
-          "S-MBY-REVIEW",
-          "S-MSS-LISTING"
-        ]
-      }
-    ],
-    "spec": {
-      "wp": "Gill scale: 20,000+mm HH band; brand text cites fabric tested to 30,000mm",
-      "br": "Gill scale: 70–80% band",
-      "con": "XPLORE 2-layer, fully taped seams",
-      "shell": "100% nylon face, recycled PU membrane",
-      "hood": "Fully lined hi-vis hood, 3-way adjustment; stowable face guard",
-      "fit": "Relaxed (Gill's fit scale)"
-    }
-  },
-  {
-    "id": "musto-br2",
-    "brand": "Musto",
-    "name": "BR2 Offshore Jacket 2.0 (82084), True Red",
-    "tier": "Offshore",
-    "use": "Offshore sailing (per Musto)",
-    "specSrc": "https://www.musto.com/en_us/br2-offshore-jkt-20-82084?color=84",
-    "spec": {
-      "wp": "30,000mm (Musto claim)",
-      "con": "Ocean Tech Pro standard; layer count not stated",
-      "shell": "100% polyamide",
-      "hood": "Neon hood",
-      "fit": "Articulated sleeves; fit label not provided"
-    }
-  },
-  {
-    "id": "zhik-ofs600",
+    "id": "zhik-jkt-0860-u-blk",
     "brand": "Zhik",
-    "name": "OFS600 Offshore Cruising Jacket, Flame Red",
-    "tier": "Coastal",
-    "use": "Cruising, inshore and coastal, occasional offshore",
-    "specSrc": "https://www.yacht.de/en/equipment/clothing/zhik-ofs-series-new-oilskins-for-offshore-operations/",
-    "spec": {
-      "wp": "15,000mm",
-      "br": "15,000 g/m²",
-      "con": "2-layer, PU microporous membrane",
-      "hood": "Not provided"
-    }
+    "name": "Black OFS800 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/black-ofs800-jacket.html",
+    "spec": {},
+    "sku": "JKT-0860-U-BLK",
+    "via": "auto:zhik"
   },
   {
-    "id": "hh-pier4",
-    "brand": "Helly Hansen",
-    "name": "Men's Pier 4.0 Jacket (34484), Alert Red",
-    "tier": "Coastal",
-    "use": "Coastal / inshore sailing (per HH)",
-    "specSrc": "https://www.hellyhansen.com/en_us/pier-jacket-40-34484?color=301324",
-    "spec": {
-      "con": "HELLY TECH Performance, 2-layer",
-      "shell": "100% polyamide",
-      "hood": "Packable neon hood stows in collar",
-      "fit": "True to size (HH customer feedback summary)"
-    }
+    "id": "zhik-jkt-0860-u-frd",
+    "brand": "Zhik",
+    "name": "Flame Red OFS800 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/flame-red-ofs800-jacket.html",
+    "spec": {},
+    "sku": "JKT-0860-U-FRD",
+    "via": "auto:zhik"
   },
   {
-    "id": "wm-thirdreef",
-    "brand": "West Marine",
-    "name": "Men's Third Reef Jacket (P021338520), Sail Red",
-    "tier": "Not stated",
-    "use": "Not provided for this exact listing",
-    "specSrc": "",
-    "spec": {}
+    "id": "zhik-jkt-0500-m-ant",
+    "brand": "Zhik",
+    "name": "Mens Anthracite CST500 Jacket",
+    "tier": "Coastal",
+    "use": "Coastal sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-black-cst500-jacket.html",
+    "spec": {},
+    "sku": "JKT-0500-M-ANT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-m-blk",
+    "brand": "Zhik",
+    "name": "Mens Black INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-black-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0320-m-blk",
+    "brand": "Zhik",
+    "name": "Mens Black INS300 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-black-ins300-jacket.html",
+    "spec": {},
+    "sku": "JKT-0320-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0450-m-ant",
+    "brand": "Zhik",
+    "name": "Mens Black OFS700 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-black-ofs700-jacket.html",
+    "spec": {},
+    "sku": "JKT-0450-M-ANT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0500-m-frd",
+    "brand": "Zhik",
+    "name": "Mens Flame Red CST500 Jacket",
+    "tier": "Coastal",
+    "use": "Coastal sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-flame-red-cst500-jacket.html",
+    "spec": {},
+    "sku": "JKT-0500-M-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0210-m-frd",
+    "brand": "Zhik",
+    "name": "Mens Flame Red INS200 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-flame-red-ins200-jacket.html",
+    "spec": {},
+    "sku": "JKT-0210-M-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-m-blk",
+    "brand": "Zhik",
+    "name": "Mens INS300 Inshore Active Jacket - Black",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0300-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-m-tea",
+    "brand": "Zhik",
+    "name": "Mens INS300 Inshore Active Jacket - Deep Teal",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0300-M-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-m-stn",
+    "brand": "Zhik",
+    "name": "Mens INS300 Inshore Active Jacket - Stone",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins300-inshore-active-jacket-stone.html",
+    "spec": {},
+    "sku": "JKT-0300-M-STN",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-m-blk",
+    "brand": "Zhik",
+    "name": "Mens INS400 Inshore Performance Jacket - Black",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0400-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-m-tea",
+    "brand": "Zhik",
+    "name": "Mens INS400 Inshore Performance Jacket - Deep Teal",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0400-M-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-m-stn",
+    "brand": "Zhik",
+    "name": "Mens INS400 Inshore Performance Jacket - Stone",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-stone.html",
+    "spec": {},
+    "sku": "JKT-0400-M-STN",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-m-nvy",
+    "brand": "Zhik",
+    "name": "Mens Navy INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-navy-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-M-NVY",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-m-blk",
+    "brand": "Zhik",
+    "name": "Mens OFS600 Offshore Cruising Jacket - Black",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0600-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-m-tea",
+    "brand": "Zhik",
+    "name": "Mens OFS600 Offshore Cruising Jacket - Deep Teal",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0600-M-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-m-frd",
+    "brand": "Zhik",
+    "name": "Mens OFS600 Offshore Cruising Jacket - Flame Red",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
+    "spec": {},
+    "sku": "JKT-0600-M-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0700-m-blk",
+    "brand": "Zhik",
+    "name": "Mens OFS700 Offshore Sailing Jacket - Black",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0700-M-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0700-m-tea",
+    "brand": "Zhik",
+    "name": "Mens OFS700 Offshore Sailing Jacket - Deep Teal",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0700-M-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0700-m-frd",
+    "brand": "Zhik",
+    "name": "Mens OFS700 Offshore Sailing Jacket - Flame Red",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-flame-red.html",
+    "spec": {},
+    "sku": "JKT-0700-M-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0500-m-plt",
+    "brand": "Zhik",
+    "name": "Mens Platinum CST500 Jacket",
+    "tier": "Coastal",
+    "use": "Coastal sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-platinum-cst500-jacket.html",
+    "spec": {},
+    "sku": "JKT-0500-M-PLT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-m-plt",
+    "brand": "Zhik",
+    "name": "Mens Platinum INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-platinum-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-M-PLT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0210-m-plt",
+    "brand": "Zhik",
+    "name": "Mens Platinum INS200 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-platinum-ins200-jacket.html",
+    "spec": {},
+    "sku": "JKT-0210-M-PLT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0450-m-frd",
+    "brand": "Zhik",
+    "name": "Mens Red OFS700 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/mens-red-ofs700-jacket.html",
+    "spec": {},
+    "sku": "JKT-0450-M-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0500-w-ant",
+    "brand": "Zhik",
+    "name": "Womens Anthracite CST500 Jacket",
+    "tier": "Coastal",
+    "use": "Coastal sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-black-cst500-jacket.html",
+    "spec": {},
+    "sku": "JKT-0500-W-ANT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-w-blk",
+    "brand": "Zhik",
+    "name": "Womens Black INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-black-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0210-w-blk",
+    "brand": "Zhik",
+    "name": "Womens Black INS200 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-black-ins200-jacket.html",
+    "spec": {},
+    "sku": "JKT-0210-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0450-w-ant",
+    "brand": "Zhik",
+    "name": "Womens Black OFS700 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-black-ofs700-jacket.html",
+    "spec": {},
+    "sku": "JKT-0450-W-ANT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0210-w-frd",
+    "brand": "Zhik",
+    "name": "Womens Flame Red INS200 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-flame-red-ins200-jacket.html",
+    "spec": {},
+    "sku": "JKT-0210-W-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-w-blk",
+    "brand": "Zhik",
+    "name": "Womens INS300 Inshore Active Jacket - Black",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0300-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-w-tea",
+    "brand": "Zhik",
+    "name": "Womens INS300 Inshore Active Jacket - Deep Teal",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0300-W-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-w-stn",
+    "brand": "Zhik",
+    "name": "Womens INS300 Inshore Active Jacket - Stone",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins300-inshore-active-jacket-stone.html",
+    "spec": {},
+    "sku": "JKT-0300-W-STN",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-w-blk",
+    "brand": "Zhik",
+    "name": "Womens INS400 Inshore Performance Jacket - Black",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0400-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-w-tea",
+    "brand": "Zhik",
+    "name": "Womens INS400 Inshore Performance Jacket - Deep Teal",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0400-W-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0400-w-stn",
+    "brand": "Zhik",
+    "name": "Womens INS400 Inshore Performance Jacket - Stone",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-stone.html",
+    "spec": {},
+    "sku": "JKT-0400-W-STN",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-w-nvy",
+    "brand": "Zhik",
+    "name": "Womens Navy INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-navy-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-W-NVY",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-w-blk",
+    "brand": "Zhik",
+    "name": "Womens OFS600 Offshore Cruising Jacket - Black",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0600-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-w-tea",
+    "brand": "Zhik",
+    "name": "Womens OFS600 Offshore Cruising Jacket - Deep Teal",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0600-W-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0600-w-frd",
+    "brand": "Zhik",
+    "name": "Womens OFS600 Offshore Cruising Jacket - Flame Red",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-flame-red.html",
+    "spec": {},
+    "sku": "JKT-0600-W-FRD",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0700-w-blk",
+    "brand": "Zhik",
+    "name": "Womens OFS700 Offshore Sailing Jacket - Black",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0700-W-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0700-w-tea",
+    "brand": "Zhik",
+    "name": "Womens OFS700 Offshore Sailing Jacket - Deep Teal",
+    "tier": "Offshore",
+    "use": "Offshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-deep-teal.html",
+    "spec": {},
+    "sku": "JKT-0700-W-TEA",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0110-w-plt",
+    "brand": "Zhik",
+    "name": "Womens Platinum INS100 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-platinum-ins100-jacket.html",
+    "spec": {},
+    "sku": "JKT-0110-W-PLT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0210-w-plt",
+    "brand": "Zhik",
+    "name": "Womens Platinum INS200 Jacket",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/womens-platinum-ins200-jacket.html",
+    "spec": {},
+    "sku": "JKT-0210-W-PLT",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-y-blk",
+    "brand": "Zhik",
+    "name": "Youth INS300 Inshore Active Jacket - Black",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/youth-ins300-inshore-active-jacket-black.html",
+    "spec": {},
+    "sku": "JKT-0300-Y-BLK",
+    "via": "auto:zhik"
+  },
+  {
+    "id": "zhik-jkt-0300-y-stn",
+    "brand": "Zhik",
+    "name": "Youth INS300 Inshore Active Jacket - Stone",
+    "tier": "Inshore",
+    "use": "Inshore sailing (Zhik's range name)",
+    "specSrc": "https://zhik.com/us/youth-ins300-inshore-active-jacket-stone.html",
+    "spec": {},
+    "sku": "JKT-0300-Y-STN",
+    "via": "auto:zhik"
   }
 ]

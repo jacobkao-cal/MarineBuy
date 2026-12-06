@@ -11,7 +11,7 @@ Sailing-jacket research and comparison site. Stack: static front end (public/) +
 - Do not claim complete market coverage.
 
 ## Where things live
-- data/products.json, offers.json, sources.json, images.json, videos.json: curated content (kept separate on purpose).
+- data/products.json, offers.json: rows with "via": "auto:<source>" are written by the collector (scripts/collect/) every week; never hand-edit them. Rows without "via", and sources.json, images.json, videos.json, are curated content (kept separate on purpose). The original hand-curated dataset is archived in data/archive/manual-2026-12/ (used by tests).
 - data/scoring.json: waterproof figures (WP) and our 1-5 readings per source (TONE). public/js/score.js: the formula. docs/rating-system.md: the method. Keep all three in step.
 - public/js/app.js: UI and routing (hash URLs keep filters and comparison). public/css/styles.css: design tokens at the top.
 - public/js/accounts.js: device-local profiles and onboarding; public/js/profile-hub.js: Profile Hub; public/js/gear.js: My gear (user-entered, per profile, browser only). Fit notes in My gear are personal records, never reviews or evidence.

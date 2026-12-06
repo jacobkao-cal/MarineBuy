@@ -10,10 +10,12 @@ import { createResearchChat } from './assistant.js';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // Local secrets (GEMINI_API_KEY, GEMINI_MODEL) come from .env if present; real environment variables take precedence.
 try { process.loadEnvFile(path.join(root, '.env')); } catch { /* no .env file: use the environment as-is */ }
-const load = (n) => JSON.parse(readFileSync(path.join(root, 'data', `${n}.json`), 'utf8'));
+// DATA_DIR lets tests serve another dataset, e.g. the archived hand-curated one: DATA_DIR=data/archive/manual-2026-12
+const dataDir = path.resolve(root, process.env.DATA_DIR || 'data');
+const load = (n, dir) => JSON.parse(readFileSync(path.join(dir, `${n}.json`), 'utf8'));
 
-export function catalog() {
-  const c = Object.fromEntries(['products', 'offers', 'sources', 'images', 'videos', 'scoring', 'meta', 'fit-evidence', 'size-charts'].map((n) => [n.replace(/-(\w)/g, (_, ch) => ch.toUpperCase()), load(n)]));
+export function catalog(dir = dataDir) {
+  const c = Object.fromEntries(['products', 'offers', 'sources', 'images', 'videos', 'scoring', 'meta', 'fit-evidence', 'size-charts'].map((n) => [n.replace(/-(\w)/g, (_, ch) => ch.toUpperCase()), load(n, dir)]));
   c.scores = Object.fromEntries(c.products.map((p) => [p.id, computeScore(p.id, { SOURCES: c.sources, WP: c.scoring.WP, TONE: c.scoring.TONE })]));
   return c;
 }

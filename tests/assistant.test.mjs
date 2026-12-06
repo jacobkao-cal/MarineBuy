@@ -5,7 +5,9 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import path from 'node:path';
 import express from 'express';
-import { catalog } from '../server/index.js';
+import { catalog as liveCatalog } from '../server/index.js';
+// These tests use the archived hand-curated dataset (it has reviews, fit evidence and specs to test against).
+const catalog = () => liveCatalog(new URL('../data/archive/manual-2026-12', import.meta.url).pathname);
 import { createResearchChat, rateLimiter, LIMITS, SYSTEM_INSTRUCTION, cleanText } from '../server/assistant.js';
 
 const KEY = 'test-key-DO-NOT-LEAK-7f3a9';

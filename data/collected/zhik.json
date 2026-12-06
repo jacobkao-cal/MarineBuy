@@ -1,0 +1,792 @@
+{
+  "source": "zhik",
+  "items": {
+    "zhik-jkt-0110-m-blk": {
+      "p": "zhik-jkt-0110-m-blk",
+      "sku": "JKT-0110-M-BLK",
+      "name": "Mens Black INS100 Jacket",
+      "url": "https://zhik.com/us/mens-black-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-m-nvy": {
+      "p": "zhik-jkt-0110-m-nvy",
+      "sku": "JKT-0110-M-NVY",
+      "name": "Mens Navy INS100 Jacket",
+      "url": "https://zhik.com/us/mens-navy-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-m-plt": {
+      "p": "zhik-jkt-0110-m-plt",
+      "sku": "JKT-0110-M-PLT",
+      "name": "Mens Platinum INS100 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-blk": {
+      "p": "zhik-jkt-0110-w-blk",
+      "sku": "JKT-0110-W-BLK",
+      "name": "Womens Black INS100 Jacket",
+      "url": "https://zhik.com/us/womens-black-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-nvy": {
+      "p": "zhik-jkt-0110-w-nvy",
+      "sku": "JKT-0110-W-NVY",
+      "name": "Womens Navy INS100 Jacket",
+      "url": "https://zhik.com/us/womens-navy-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "L": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-plt": {
+      "p": "zhik-jkt-0110-w-plt",
+      "sku": "JKT-0110-W-PLT",
+      "name": "Womens Platinum INS100 Jacket",
+      "url": "https://zhik.com/us/womens-platinum-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-m-frd": {
+      "p": "zhik-jkt-0210-m-frd",
+      "sku": "JKT-0210-M-FRD",
+      "name": "Mens Flame Red INS200 Jacket",
+      "url": "https://zhik.com/us/mens-flame-red-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-m-plt": {
+      "p": "zhik-jkt-0210-m-plt",
+      "sku": "JKT-0210-M-PLT",
+      "name": "Mens Platinum INS200 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "inStock": true,
+      "sizes": {
+        "XXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-blk": {
+      "p": "zhik-jkt-0210-w-blk",
+      "sku": "JKT-0210-W-BLK",
+      "name": "Womens Black INS200 Jacket",
+      "url": "https://zhik.com/us/womens-black-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-frd": {
+      "p": "zhik-jkt-0210-w-frd",
+      "sku": "JKT-0210-W-FRD",
+      "name": "Womens Flame Red INS200 Jacket",
+      "url": "https://zhik.com/us/womens-flame-red-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-plt": {
+      "p": "zhik-jkt-0210-w-plt",
+      "sku": "JKT-0210-W-PLT",
+      "name": "Womens Platinum INS200 Jacket",
+      "url": "https://zhik.com/us/womens-platinum-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-blk": {
+      "p": "zhik-jkt-0300-m-blk",
+      "sku": "JKT-0300-M-BLK",
+      "name": "Mens INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "XL": "in stock",
+        "L": "in stock",
+        "M": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-stn": {
+      "p": "zhik-jkt-0300-m-stn",
+      "sku": "JKT-0300-M-STN",
+      "name": "Mens INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "XL": "in stock",
+        "L": "in stock",
+        "M": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-tea": {
+      "p": "zhik-jkt-0300-m-tea",
+      "sku": "JKT-0300-M-TEA",
+      "name": "Mens INS300 Inshore Active Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "XL": "in stock",
+        "L": "in stock",
+        "M": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-blk": {
+      "p": "zhik-jkt-0300-w-blk",
+      "sku": "JKT-0300-W-BLK",
+      "name": "Womens INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-stn": {
+      "p": "zhik-jkt-0300-w-stn",
+      "sku": "JKT-0300-W-STN",
+      "name": "Womens INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-tea": {
+      "p": "zhik-jkt-0300-w-tea",
+      "sku": "JKT-0300-W-TEA",
+      "name": "Womens INS300 Inshore Active Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-y-blk": {
+      "p": "zhik-jkt-0300-y-blk",
+      "sku": "JKT-0300-Y-BLK",
+      "name": "Youth INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "10": "in stock",
+        "12": "in stock",
+        "14": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-y-stn": {
+      "p": "zhik-jkt-0300-y-stn",
+      "sku": "JKT-0300-Y-STN",
+      "name": "Youth INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "inStock": true,
+      "sizes": {
+        "12": "in stock",
+        "14": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0320-m-blk": {
+      "p": "zhik-jkt-0320-m-blk",
+      "sku": "JKT-0320-M-BLK",
+      "name": "Mens Black INS300 Jacket",
+      "url": "https://zhik.com/us/mens-black-ins300-jacket.html",
+      "currency": "USD",
+      "price": 349.99,
+      "regularPrice": 349.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-blk": {
+      "p": "zhik-jkt-0400-m-blk",
+      "sku": "JKT-0400-M-BLK",
+      "name": "Mens INS400 Inshore Performance Jacket - Black",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-black.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-stn": {
+      "p": "zhik-jkt-0400-m-stn",
+      "sku": "JKT-0400-M-STN",
+      "name": "Mens INS400 Inshore Performance Jacket - Stone",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-stone.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-tea": {
+      "p": "zhik-jkt-0400-m-tea",
+      "sku": "JKT-0400-M-TEA",
+      "name": "Mens INS400 Inshore Performance Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-blk": {
+      "p": "zhik-jkt-0400-w-blk",
+      "sku": "JKT-0400-W-BLK",
+      "name": "Womens INS400 Inshore Performance Jacket - Black",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-black.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-stn": {
+      "p": "zhik-jkt-0400-w-stn",
+      "sku": "JKT-0400-W-STN",
+      "name": "Womens INS400 Inshore Performance Jacket - Stone",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-stone.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "M": "in stock",
+        "S": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-tea": {
+      "p": "zhik-jkt-0400-w-tea",
+      "sku": "JKT-0400-W-TEA",
+      "name": "Womens INS400 Inshore Performance Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-m-ant": {
+      "p": "zhik-jkt-0450-m-ant",
+      "sku": "JKT-0450-M-ANT",
+      "name": "Mens Black OFS700 Jacket",
+      "url": "https://zhik.com/us/mens-black-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-m-frd": {
+      "p": "zhik-jkt-0450-m-frd",
+      "sku": "JKT-0450-M-FRD",
+      "name": "Mens Red OFS700 Jacket",
+      "url": "https://zhik.com/us/mens-red-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-w-ant": {
+      "p": "zhik-jkt-0450-w-ant",
+      "sku": "JKT-0450-W-ANT",
+      "name": "Womens Black OFS700 Jacket",
+      "url": "https://zhik.com/us/womens-black-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-ant": {
+      "p": "zhik-jkt-0500-m-ant",
+      "sku": "JKT-0500-M-ANT",
+      "name": "Mens Anthracite CST500 Jacket",
+      "url": "https://zhik.com/us/mens-black-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-frd": {
+      "p": "zhik-jkt-0500-m-frd",
+      "sku": "JKT-0500-M-FRD",
+      "name": "Mens Flame Red CST500 Jacket",
+      "url": "https://zhik.com/us/mens-flame-red-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "XL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-plt": {
+      "p": "zhik-jkt-0500-m-plt",
+      "sku": "JKT-0500-M-PLT",
+      "name": "Mens Platinum CST500 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-w-ant": {
+      "p": "zhik-jkt-0500-w-ant",
+      "sku": "JKT-0500-W-ANT",
+      "name": "Womens Anthracite CST500 Jacket",
+      "url": "https://zhik.com/us/womens-black-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-blk": {
+      "p": "zhik-jkt-0600-m-blk",
+      "sku": "JKT-0600-M-BLK",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Black",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-black.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "L": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-frd": {
+      "p": "zhik-jkt-0600-m-frd",
+      "sku": "JKT-0600-M-FRD",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Flame Red",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "XL": "in stock",
+        "L": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-tea": {
+      "p": "zhik-jkt-0600-m-tea",
+      "sku": "JKT-0600-M-TEA",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-blk": {
+      "p": "zhik-jkt-0600-w-blk",
+      "sku": "JKT-0600-W-BLK",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Black",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-black.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-frd": {
+      "p": "zhik-jkt-0600-w-frd",
+      "sku": "JKT-0600-W-FRD",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Flame Red",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-tea": {
+      "p": "zhik-jkt-0600-w-tea",
+      "sku": "JKT-0600-W-TEA",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-blk": {
+      "p": "zhik-jkt-0700-m-blk",
+      "sku": "JKT-0700-M-BLK",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Black",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-black.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXXL": "in stock",
+        "XXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-frd": {
+      "p": "zhik-jkt-0700-m-frd",
+      "sku": "JKT-0700-M-FRD",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Flame Red",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-tea": {
+      "p": "zhik-jkt-0700-m-tea",
+      "sku": "JKT-0700-M-TEA",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock",
+        "XXL": "in stock",
+        "XXXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-w-blk": {
+      "p": "zhik-jkt-0700-w-blk",
+      "sku": "JKT-0700-W-BLK",
+      "name": "Womens OFS700 Offshore Sailing Jacket - Black",
+      "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-black.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-w-tea": {
+      "p": "zhik-jkt-0700-w-tea",
+      "sku": "JKT-0700-W-TEA",
+      "name": "Womens OFS700 Offshore Sailing Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "inStock": true,
+      "sizes": {
+        "XS": "in stock",
+        "S": "in stock",
+        "M": "in stock",
+        "L": "in stock",
+        "XL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0860-u-blk": {
+      "p": "zhik-jkt-0860-u-blk",
+      "sku": "JKT-0860-U-BLK",
+      "name": "Black OFS800 Jacket",
+      "url": "https://zhik.com/us/black-ofs800-jacket.html",
+      "currency": "USD",
+      "price": 829.99,
+      "regularPrice": 829.99,
+      "inStock": true,
+      "sizes": {
+        "S": "in stock",
+        "XXL": "in stock"
+      },
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0860-u-frd": {
+      "p": "zhik-jkt-0860-u-frd",
+      "sku": "JKT-0860-U-FRD",
+      "name": "Flame Red OFS800 Jacket",
+      "url": "https://zhik.com/us/flame-red-ofs800-jacket.html",
+      "currency": "USD",
+      "price": 829.99,
+      "regularPrice": 829.99,
+      "inStock": true,
+      "sizes": {
+        "L": "in stock"
+      },
+      "checked": "2026-12-05"
+    }
+  }
+}

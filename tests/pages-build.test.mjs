@@ -16,7 +16,8 @@ test('GitHub Pages build is self-contained, uses static catalog data, and exclud
   const workspace = readFileSync(path.join(output, 'js', 'workspace.js'), 'utf8');
   const allScripts = readdirSync(path.join(output, 'js')).filter((name) => name.endsWith('.js'));
 
-  assert.equal(catalog.products.length, 5);
+  const live = JSON.parse(readFileSync(path.join(root, 'data', 'products.json'), 'utf8'));
+  assert.ok(live.length > 0); assert.equal(catalog.products.length, live.length);
   assert.equal(Object.keys(catalog.scores).length, catalog.products.length);
   assert.match(html, /href="css\/styles\.css"/);
   assert.match(html, /src="js\/app\.js"/);
