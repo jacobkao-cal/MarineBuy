@@ -9,6 +9,11 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_1.jpg",
@@ -45,6 +50,11 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_2.jpg",
@@ -81,6 +91,11 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_2.jpg",
@@ -117,6 +132,10 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_1.jpg",
@@ -153,6 +172,11 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_1.jpg",
@@ -189,6 +213,11 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_1.jpg",
@@ -225,6 +254,11 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_3.jpg",
@@ -261,6 +295,11 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_3.jpg",
@@ -297,6 +336,11 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_4.jpg",
@@ -333,6 +377,11 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_1.jpg",
@@ -369,6 +418,11 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric with Soft Tricot, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_1.jpg",
@@ -405,6 +459,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_1.jpg",
@@ -441,6 +496,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_3.jpg",
@@ -477,6 +533,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_1.jpg",
@@ -513,6 +570,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_1.jpg",
@@ -549,6 +607,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_2.jpg",
@@ -585,6 +644,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_2.jpg",
@@ -621,6 +681,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_1.jpg",
@@ -649,6 +710,7 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_youth_grid_web_1.jpg",
@@ -677,6 +739,11 @@
       "currency": "USD",
       "price": 349.99,
       "regularPrice": 349.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-front.jpg",
@@ -705,6 +772,11 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_1.jpg",
@@ -741,6 +813,11 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_1.jpg",
@@ -777,6 +854,11 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_1.jpg",
@@ -813,6 +895,7 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {},
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_1.jpg",
@@ -849,6 +932,11 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_1.jpg",
@@ -885,6 +973,11 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_1.jpg",
@@ -921,6 +1014,11 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_1.jpg",
@@ -957,6 +1055,11 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_1.jpg",
@@ -993,6 +1096,11 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "Breathable (Zhik claim; no figure published)",
+        "con": "2-Layer Fabric with Lining, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_1.jpg",
@@ -1029,6 +1137,12 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "15,000 MVTR (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
+        "hood": "Head-Lock Hood Gusset"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_1.jpg",
@@ -1065,6 +1179,12 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "15,000 MVTR (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
+        "hood": "Head-Lock Hood Gusset"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_1.jpg",
@@ -1101,6 +1221,12 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
+      "spec": {
+        "wp": "Waterproof (Zhik claim; no figure published)",
+        "br": "15,000 MVTR (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
+        "hood": "Head-Lock Hood Gusset"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_1.jpg",
@@ -1137,6 +1263,12 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
+      "spec": {
+        "wp": "15,000mm (Zhik claim)",
+        "br": "15,000 MVTR (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane",
+        "hood": "Head-Lock Hood Gusset"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_1.jpg",
@@ -1173,6 +1305,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_1.jpg",
@@ -1209,6 +1346,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_1.jpg",
@@ -1245,6 +1387,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_1_1.jpg",
@@ -1281,6 +1428,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_1.jpg",
@@ -1317,6 +1469,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_1.jpg",
@@ -1353,6 +1510,11 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K rating (Zhik claim; unit not stated)",
+        "br": "15K rating (Zhik claim; unit not stated)",
+        "con": "2-Layer Fabric with Lining, Seam Taped"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_1.jpg",
@@ -1389,6 +1551,11 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K rating (Zhik claim; unit not stated)",
+        "br": "20K rating (Zhik claim; unit not stated)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_1.jpg",
@@ -1425,6 +1592,11 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K rating (Zhik claim; unit not stated)",
+        "br": "20K rating (Zhik claim; unit not stated)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_1.jpg",
@@ -1461,6 +1633,11 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K rating (Zhik claim; unit not stated)",
+        "br": "20K rating (Zhik claim; unit not stated)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_1.jpg",
@@ -1497,6 +1674,11 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K rating (Zhik claim; unit not stated)",
+        "br": "20K rating (Zhik claim; unit not stated)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_1.jpg",
@@ -1533,6 +1715,11 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K rating (Zhik claim; unit not stated)",
+        "br": "20K rating (Zhik claim; unit not stated)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, Hydrophilic Membrane"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_1.jpg",
@@ -1569,6 +1756,12 @@
       "currency": "USD",
       "price": 829.99,
       "regularPrice": 829.99,
+      "spec": {
+        "wp": "24,000mm (Zhik claim)",
+        "br": "RET <5 (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
+        "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_landscape_web_1.jpg",
@@ -1605,6 +1798,12 @@
       "currency": "USD",
       "price": 829.99,
       "regularPrice": 829.99,
+      "spec": {
+        "wp": "24,000mm (Zhik claim)",
+        "br": "RET <5 (Zhik claim)",
+        "con": "3-Layer Fabric, Fully Seam Sealed, eVent® Bi-Component Membrane",
+        "hood": "Head-Lock Hood Gusset, Hydrovision Visor"
+      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_landscape_web_1.jpg",

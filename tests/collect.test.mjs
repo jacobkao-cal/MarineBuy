@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, writeFileSync, mkdtempSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { parse, read } from '../scripts/collect/readers/zhik-graphql.mjs';
+import { parse, read, specOf } from '../scripts/collect/readers/zhik-graphql.mjs';
 import { checkRecord, compareToLastGood } from '../scripts/collect/checks.mjs';
 import { processSource, toSiteRows, mergeRows, tierOf, viewOf, main } from '../scripts/collect/run.mjs';
 import { fetchJson } from '../scripts/collect/http.mjs';
@@ -23,6 +23,15 @@ test('Zhik reader turns the saved category answer into tidy records', () => {
   const r = ofs600();
   assert.equal(r.p, 'zhik-jkt-0600-m-frd'); assert.equal(r.currency, 'USD'); assert.equal(r.url, 'https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html');
   assert.ok(r.price > 0 && r.regularPrice >= r.price);
+});
+
+test('jacket facts come only from what Zhik states; nothing is guessed', () => {
+  assert.deepEqual(ofs600().spec, { wp: '15K rating (Zhik claim; unit not stated)', br: '15K rating (Zhik claim; unit not stated)', con: '2-Layer Fabric with Lining, Seam Taped' });
+  assert.deepEqual(specOf(['Highly Waterproof 15,000mm H20', 'Ultimate Breathability 15,000 MVTR', '3-Layer Fabric', 'Head-Lock Hood Gusset']),
+    { wp: '15,000mm (Zhik claim)', br: '15,000 MVTR (Zhik claim)', con: '3-Layer Fabric', hood: 'Head-Lock Hood Gusset' });
+  assert.deepEqual(specOf(['Waterproof', 'Breathable']), { wp: 'Waterproof (Zhik claim; no figure published)', br: 'Breathable (Zhik claim; no figure published)' });
+  assert.deepEqual(specOf([], ''), {}, 'no feature list: everything stays "Not provided"');
+  assert.ok(all().every((r) => !('weight' in r.spec)), 'Zhik publishes no weights');
 });
 
 test('Zhik reader refuses an answer with an unexpected shape', () => {
@@ -94,7 +103,7 @@ test('site rows: range names give the intended use; rows are tagged as automatic
   assert.equal(tierOf('Mens Black INS100 Jacket'), 'Inshore');
   assert.equal(tierOf('All Weather Coat'), 'Not stated');
   const { products, offers } = toSiteRows(storeOf([ofs600()]), source);
-  assert.deepEqual(products[0], { id: 'zhik-jkt-0600-m-frd', brand: 'Zhik', name: ofs600().name, tier: 'Offshore', use: "Offshore sailing (Zhik's range name)", specSrc: ofs600().url, spec: {}, sku: 'JKT-0600-M-FRD', via: 'auto:zhik' });
+  assert.deepEqual(products[0], { id: 'zhik-jkt-0600-m-frd', brand: 'Zhik', name: ofs600().name, tier: 'Offshore', use: "Offshore sailing (Zhik's range name)", specSrc: ofs600().url, spec: ofs600().spec, sku: 'JKT-0600-M-FRD', via: 'auto:zhik' });
   assert.equal(offers[0].price, ofs600().price); assert.equal(offers[0].chk, DAY); assert.equal(offers[0].via, 'auto:zhik');
 });
 
