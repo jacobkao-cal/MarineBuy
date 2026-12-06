@@ -1,0 +1,139 @@
+{
+  "data": {
+    "products": {
+      "items": [
+        {
+          "__typename": "ConfigurableProduct",
+          "sku": "JKT-0600-M-FRD",
+          "name": "Mens OFS600 Offshore Cruising Jacket - Flame Red",
+          "url_key": "mens-ofs600-offshore-cruising-jacket-flame-red",
+          "stock_status": "IN_STOCK",
+          "price_range": {
+            "minimum_price": {
+              "regular_price": {
+                "value": 339.99,
+                "currency": "USD"
+              },
+              "final_price": {
+                "value": 339.99,
+                "currency": "USD"
+              }
+            }
+          },
+          "media_gallery": [
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_1.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Men's OFS600 Offshore Cruising Jacket in flame red, front view with hood up, highlighting storm collar and waterproof design."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_2.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Rear view of flame red Zhik OFS600 Offshore Jacket with hood up, featuring extended back hem and laser-cut reflectors."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_3.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Zhik Men's OFS600 Jacket in flame red with zipper open and hood down, showing breathable mesh core and ergonomic collar."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_4.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Side close-up of flame red OFS600 Jacket with hood on, showing shoulder reflector and water-resistant outer fabric."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_5.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Side view of Zhik Men's OFS600 Jacket in flame red with hood down, showing articulated fit and ergonomic collar design."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_6.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Close-up of flame red OFS600 Jacket chest zipper with water-resistant seal and internal placket for added weather protection."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_7.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Interior close-up of flame red OFS600 Jacket, showing valuables chest pocket and breathable mesh lining."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_8.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Close-up of inner collar on flame red OFS600 Jacket, highlighting soft quick-dry fleece lining and medium-height storm collar."
+            },
+            {
+              "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_square_web_1.jpg?optimize=medium&fit=bounds&height=&width=",
+              "label": "Men's OFS600 Offshore Cruising Jacket in flame red, front view with hood up, highlighting storm collar and waterproof design."
+            }
+          ],
+          "variants": [
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-SSS",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "S"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-MMM",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "M"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-XLG",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-LLL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "L"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-2XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXL"
+                }
+              ]
+            },
+            {
+              "product": {
+                "sku": "JKT-0600-M-FRD-3XL",
+                "stock_status": "IN_STOCK"
+              },
+              "attributes": [
+                {
+                  "code": "size",
+                  "label": "XXXL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
