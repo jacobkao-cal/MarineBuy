@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { suggestion, compareData, visibleRows, ROWS, freshOffers } from '../public/js/research.js';
+import { suggestion, compareData, visibleRows, ROWS, freshOffers, hasData } from '../public/js/research.js';
 const products = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/products.json', import.meta.url)));
 const offers = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/offers.json', import.meta.url)));
 const pair = products.slice(0, 2);
@@ -44,6 +44,13 @@ test('priority rows move first, remain aligned, and override hidden and identica
   settings.rows = [];
   const rows = visibleRows(pair, ['weight', 'weather'], settings, offers).map(r => r.id);
   assert.deepEqual(rows, ['weight', 'wp', 'hood', 'con']);
+});
+test('rows with no data for any compared jacket are hidden, unless they are a priority', () => {
+  const a = { id: 'a', use: 'Offshore sailing', spec: { wp: '24,000 mm', cuffs: 'neoprene' } }, b = { id: 'b', use: 'Inshore sailing', spec: {} };
+  const settings = { rows: ROWS.map(r => r.id), differences: false };
+  assert.deepEqual(visibleRows([a, b], [], settings, []).map(r => r.id), ['use', 'wp', 'hood'], 'price, weight, breathability, fit and others have no data');
+  assert.ok(hasData(a, 'hood', []), 'cuffs count for the hood, collar & cuffs row');
+  assert.deepEqual(visibleRows([a, b], ['weight'], settings, []).map(r => r.id), ['weight', 'use', 'wp', 'hood'], 'a chosen priority stays so its gap can be explained');
 });
 test('ties have no arbitrary winner; fewer than two products asks for another', () => {
   const equal = offers.map(o => ({ ...o, price: 300 }));

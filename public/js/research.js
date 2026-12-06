@@ -57,12 +57,20 @@ export function rowValue(p, id, offers) {
   if (id === 'hood') return `Hood: ${p.spec?.hood || 'Not provided'}; Collar: ${p.spec?.collar || 'Not provided'}; Cuffs: ${p.spec?.cuffs || 'Not provided'}`;
   return p.spec?.[id] || 'Not provided';
 }
+// Does this jacket have any data for the row? Rows with no data for every compared jacket are hidden (and named in a note).
+export function hasData(p, id, offers) {
+  if (id === 'price') return !!checkedOffer(p, offers);
+  if (id === 'use') return provided(p.use);
+  if (id === 'weight') return !!weight(p);
+  if (id === 'hood') return ['hood', 'collar', 'cuffs'].some(k => provided(p.spec?.[k]));
+  return provided(p.spec?.[id]);
+}
 export function relevantRows(priorities) {
   return [...new Set(PRIORITIES.filter(p => priorities.includes(p.id)).flatMap(p => p.rows))];
 }
 export function visibleRows(products, priorities, settings, offers) {
   const relevant = relevantRows(priorities);
-  return ROWS.filter(r => relevant.includes(r.id) || (settings.rows.includes(r.id) && (!settings.differences || new Set(products.map(p => rowValue(p, r.id, offers))).size > 1)))
+  return ROWS.filter(r => relevant.includes(r.id) || (settings.rows.includes(r.id) && products.some(p => hasData(p, r.id, offers)) && (!settings.differences || new Set(products.map(p => rowValue(p, r.id, offers))).size > 1)))
     .sort((a, b) => Number(relevant.includes(b.id)) - Number(relevant.includes(a.id)));
 }
 export function compareData(products, priority, offers) {
