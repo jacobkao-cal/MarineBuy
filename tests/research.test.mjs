@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { suggestion, compareData, visibleRows, ROWS } from '../public/js/research.js';
+import { suggestion, compareData, visibleRows, ROWS, freshOffers } from '../public/js/research.js';
 const products = JSON.parse(readFileSync(new URL('../data/products.json', import.meta.url)));
 const offers = JSON.parse(readFileSync(new URL('../data/offers.json', import.meta.url)));
 const pair = products.slice(0, 2);
@@ -13,7 +13,8 @@ test('actual checked prices produce a conditional $35 comparison, with dated sou
 });
 test('unverified prices cannot silently count as more expensive', () => {
   const r = suggestion(products, 'price', offers);
-  assert.match(r.text, /with checked prices/); assert.match(r.caveat, /2 selected jacket/);
+  const missing = products.filter(p => !offers.some(o => o.p === p.id && o.price != null)).length;
+  assert.match(r.text, /with checked prices/); assert.match(r.caveat, new RegExp(`${missing} selected jacket`));
   assert.match(r.caveat, /they may cost less/);
   assert.equal(compareData(products.slice(2, 3), 'price', offers).comparable, false);
 });
@@ -64,4 +65,12 @@ test('malformed workspace storage, removed products, and unavailable storage deg
   state.load(); state.set({ priorities: ['weight'] }); state.note('gill-os2', 'in memory');
   assert.deepEqual(state.get().priorities, ['weight']); assert.equal(state.get().notes['gill-os2'], 'in memory');
   delete globalThis.localStorage;
+});
+test('automatic prices older than 30 days are hidden; hand-checked prices are left alone', () => {
+  const auto = { p: 'zhik-ofs600', price: 339.99, regularPrice: 339.99, chk: '2026-12-05', via: 'auto:zhik' };
+  const hand = { p: 'gill-os2', price: 395, chk: '2026-10-15' };
+  const [a1, h1] = freshOffers([auto, hand], new Date('2026-12-20T12:00:00'));
+  assert.equal(a1.price, 339.99); assert.equal(h1, hand);
+  const [a2, h2] = freshOffers([auto, hand], new Date('2027-01-10T12:00:00'));
+  assert.equal(a2.price, null); assert.match(a2.link, /too old/); assert.equal(h2.price, 395); assert.equal(auto.price, 339.99);
 });

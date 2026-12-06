@@ -14,6 +14,15 @@ offers.forEach((o) => {
   if (!/^https:\/\//.test(o.url)) errs.push(`Offer URL not https: ${o.p} ${o.url}`);
   if (o.price != null && !date.test(o.chk || '')) errs.push(`Offer with a price but no valid "chk" date: ${o.p} (never invent or auto-set dates)`);
   if (o.price == null && o.chk) warns.push(`Offer without price has a date: ${o.p}`);
+  // Rows filled by the automatic collector (scripts/collect/) must carry currency and regular price.
+  if (o.via != null) {
+    if (!/^auto:[a-z0-9-]+$/.test(o.via)) errs.push(`Offer "via" must look like auto:<source>: ${o.p}`);
+    if (o.price != null) {
+      if (o.currency !== 'USD') errs.push(`Automatic offer must be in USD: ${o.p}`);
+      if (!(typeof o.regularPrice === 'number' && o.regularPrice >= o.price)) errs.push(`Automatic offer needs a regular price at or above the price: ${o.p}`);
+      if (o.chk && (Date.now() - Date.parse(o.chk)) / 86400000 > 30) warns.push(`Automatic price older than 30 days (the site hides it): ${o.p} checked ${o.chk}`);
+    }
+  }
 });
 products.forEach((p) => { if (!offers.some((o) => o.p === p.id)) errs.push(`Product has no retailer offer: ${p.id}`); });
 sources.forEach((s) => {

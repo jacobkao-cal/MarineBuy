@@ -29,7 +29,17 @@ export const FIT_FOCUS = [
 ];
 export const provided = v => typeof v === 'string' && !!v.trim() && !/^not (provided|stated)/i.test(v);
 export const name = p => `${p.brand} ${p.name}`;
-export const money = (n, currency = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency, maximumFractionDigits: 2 }).format(n);
+// Prices read automatically (offer.via "auto:...") are hidden once older than maxDays, so an old price never looks current.
+// Hand-checked prices are left to the team. Returns new offer objects; the originals are not changed.
+export const STALE_DAYS = 30;
+export function freshOffers(offers, today = new Date(), maxDays = STALE_DAYS) {
+  return offers.map(o => {
+    if (!o.via?.startsWith('auto:') || o.price == null) return o;
+    const age = (today - new Date(`${o.chk}T00:00:00`)) / 86400000;
+    return Number.isFinite(age) && age <= maxDays ? o : { ...o, price: null, regularPrice: null, link: `Automatic price from ${o.chk || 'an unknown date'} is too old to show` };
+  });
+}
+export const money =(n, currency = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency, maximumFractionDigits: 2 }).format(n);
 export function checkedOffer(p, offers) {
   return offers.filter(o => o.p === p.id && Number.isFinite(o.price) && o.price >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(o.chk || ''))
     .sort((a, b) => a.price - b.price)[0];

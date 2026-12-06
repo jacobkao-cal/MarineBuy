@@ -18,10 +18,13 @@
   {
     "p": "zhik-ofs600",
     "ret": "Zhik US",
-    "price": null,
-    "chk": null,
+    "price": 339.99,
+    "chk": "2026-12-05",
     "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
-    "link": "Supplied by owner; page needs JavaScript, not machine-verified"
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "via": "auto:zhik",
+    "regularPrice": 339.99,
+    "currency": "USD"
   },
   {
     "p": "hh-pier4",

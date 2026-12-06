@@ -6,12 +6,13 @@ import * as Accounts from './accounts.js';
 import * as Hub from './profile-hub.js';
 import * as Gear from './gear.js';
 import { start as startCloud } from './cloud.js';
+import { freshOffers } from './research.js';
 let PRODUCTS=[],OFFERS=[],IMAGES=[],SOURCES=[],VIDEOS=[],WP={},TONE={},SPECS=[],AUTH={},RIGHTS='',CHECKED='';
 const score=id=>computeScore(id,{SOURCES,WP,TONE});
 async function init(){let c;
   try{const r=await fetch(new URL('data/catalog.json',document.baseURI));if(!r.ok)throw new Error(`Catalog request failed (${r.status})`);c=await r.json()}
   catch(e){document.querySelector('#app').innerHTML='<div class="empty">Could not load jacket research. Try refreshing the page.</div>';return}
-  ({products:PRODUCTS,offers:OFFERS,images:IMAGES,sources:SOURCES,videos:VIDEOS}=c);({WP,TONE}=c.scoring);({SPECS,AUTH,RIGHTS,CHECKED}=c.meta);Hub.configure({catalog:()=>({products:PRODUCTS,images:IMAGES})});
+  ({products:PRODUCTS,offers:OFFERS,images:IMAGES,sources:SOURCES,videos:VIDEOS}=c);OFFERS=freshOffers(OFFERS);({WP,TONE}=c.scoring);({SPECS,AUTH,RIGHTS,CHECKED}=c.meta);Hub.configure({catalog:()=>({products:PRODUCTS,images:IMAGES})});
   const profileId=Accounts.current()?.id||null;Likes.useScope(profileId);Workspace.useProfileScope(profileId,id=>!!P(id));startLikes();render();
 }
 Accounts.configure({onScopeChange:profileId=>{
@@ -119,7 +120,8 @@ document.addEventListener("click",e=>{const sl=e.target.closest(".gal-slide");if
 document.addEventListener("error",e=>{const i=e.target;if(i.tagName!=="IMG")return;
  if(i.closest(".gal-th")){i.hidden=true;return}
  if(i.closest(".gal-slide"))i.replaceWith(Object.assign(document.createElement("span"),{textContent:"Photo failed to load"}))},true);
-function priceHtml(id){const v=offer(id).filter(o=>o.price!=null).sort((a,b)=>a.price-b.price)[0];return v?`<span class="pr">$${v.price}</span> <span class="mu">at ${esc(v.ret)} · checked ${fmtD(v.chk)}</span>`:'<span class="mu">Check price at retailer</span>'}
+const wasPrice=o=>o.regularPrice>o.price?` <span class="mu">(sale, was $${o.regularPrice})</span>`:"";
+function priceHtml(id){const v=offer(id).filter(o=>o.price!=null).sort((a,b)=>a.price-b.price)[0];return v?`<span class="pr">$${v.price}</span>${wasPrice(v)} <span class="mu">at ${esc(v.ret)} · checked ${fmtD(v.chk)}</span>`:'<span class="mu">Check price at retailer</span>'}
 function renderList(s){const L=filtered(s),brands=[...new Set(PRODUCTS.map(p=>p.brand))],tiers=[...new Set(PRODUCTS.map(p=>p.tier))],any=s.q||s.brand||s.tier||s.price;
  const sel=(k,l,opts,lab)=>`<label for="f-${k}">${l}</label><select id="f-${k}" data-f="${k}"><option value="">All</option>${opts.map(o=>`<option value="${esc(o)}"${s[k]===o?" selected":""}>${esc(lab?lab[o]:o)}</option>`).join("")}</select>`;
  $("#app").innerHTML=`<p class="note">A curated starter set of ${PRODUCTS.length} jackets from the owner's shortlist, not full market coverage. Prices appear only where read from a retailer page on the date shown.</p>
@@ -135,7 +137,7 @@ function srcBlock(id){const S=SOURCES.filter(x=>x.p===id),it=k=>S.flatMap(x=>x.i
  `<h2>YouTube reviews</h2>${VIDEOS.filter(v=>v.p===id).map(v=>`<div class="src"><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a> <span class="mu">${esc(v.channel)}</span></div>`).join("")||'<div class="empty">No verified YouTube review yet. Supply video URLs for this exact model.</div>'}`}
 function renderProduct(s,id){const p=P(id);if(!p){$("#app").innerHTML='<div class="empty">Product not found. <a href="#/">Back to list</a></div>';return}const I=imgs(id),i=I[0];
  $("#app").innerHTML=`<p><a href="${url(s,"/")}">← All jackets</a></p><div class="two"><div>${gallery(p,1)}${I.length>1?"":`<p class="mu">${i?`Photo: ${esc(i.by)}. ${RIGHTS}<br>Source: ${esc(i.src)}`:"No photo on file."}</p>`}</div><div><span class="tag">${esc(p.tier)}</span><h1>${esc(p.brand)} ${esc(p.name)}</h1><p class="mu">Intended use: ${esc(p.use)}</p>${p.note?`<p class="warn">${esc(p.note)}</p>`:""}${scoreBox(id)}<div>${priceHtml(id)}</div><p class="own-row">${likeBtn(id)}${ownBtn(id)}</p>
- <h2>Retailer offers</h2><div class="scroll"><table><tr><th>Retailer</th><th>Price</th><th>Last checked</th><th>Link status</th><th></th></tr>${offer(id).map(o=>`<tr><td>${esc(o.ret)}</td><td>${o.price!=null?"$"+o.price:"Check price at retailer"}</td><td>${fmtD(o.chk)}</td><td class="mu">${esc(o.link)}</td><td><a class="btn p" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Buy Now<span class="vh"> at ${esc(o.ret)} (opens in a new tab)</span></a></td></tr>`).join("")}</table></div>
+ <h2>Retailer offers</h2><div class="scroll"><table><tr><th>Retailer</th><th>Price</th><th>Last checked</th><th>Link status</th><th></th></tr>${offer(id).map(o=>`<tr><td>${esc(o.ret)}</td><td>${o.price!=null?"$"+o.price+wasPrice(o):"Check price at retailer"}</td><td>${fmtD(o.chk)}</td><td class="mu">${esc(o.link)}</td><td><a class="btn p" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">Buy Now<span class="vh"> at ${esc(o.ret)} (opens in a new tab)</span></a></td></tr>`).join("")}</table></div>
  <h2>Manufacturer specifications</h2><table>${SPECS.map(([k,l])=>`<tr><th scope="row">${l}</th><td>${esc(p.spec[k]||"Not provided")}</td></tr>`).join("")}</table><p class="mu">Source: ${p.specSrc?`<a href="${esc(p.specSrc)}" target="_blank" rel="noopener noreferrer">${esc(p.specSrc)}</a>`:"none verified"}</p></div></div>${srcBlock2(id)}`}
 // "I own this" opens Add gear prefilled with this product. It never changes Likes, and retailer clicks are never treated as purchases.
 function ownBtn(id){const g=Accounts.current()?Gear.list().filter(x=>x.productId===id):[];
