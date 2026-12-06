@@ -63,7 +63,22 @@ export function toSiteRows(store, source) {
     p: r.p, ret: source.retailer, price: r.price, regularPrice: r.regularPrice, currency: r.currency, chk: r.checked, url: r.url,
     link: `Read automatically from the ${source.retailer} data feed on ${r.checked}${r.missingSince ? ` (not listed since ${r.missingSince})` : ''}`, via: `auto:${source.id}`,
   }));
-  return { products, offers };
+  // Photos are shown from the brand's own servers (not copied). Rights stay "unconfirmed" (demo only) until permission exists.
+  const images = recs.flatMap((r) => (r.images || []).map((im, k) => ({
+    id: `${r.p}-${k + 1}`, p: r.p, file: im.url, view: viewOf(im.alt, k), alt: im.alt, src: im.url, by: source.brand,
+    rights: 'unconfirmed', rightsNote: `Brand photo from the ${source.retailer} public data feed; permission not confirmed. Demo only.`,
+    hosting: "Shown from the brand's own servers; not copied.", via: `auto:${source.id}`,
+  })));
+  return { products, offers, images };
+}
+
+// Photo angle from the brand's own description; the first photo is the brand's main (front) photo.
+export function viewOf(alt = '', k = 0) {
+  if (/\b(back|rear)\b/i.test(alt)) return 'back';
+  if (/\bside\b/i.test(alt)) return 'side';
+  if (/\b(close-up|closeup|detail|inner|interior|inside|lining)\b/i.test(alt)) return 'detail';
+  if (/\bfront\b/i.test(alt) || k === 0) return 'front';
+  return 'detail';
 }
 
 // Replaces this source's rows and leaves every other row exactly as it was.
@@ -80,8 +95,8 @@ export async function main({ dir = root, today = localDate(), readers = READERS 
   const sources = readJson(path.join(dir, 'scripts/collect/sources.json'), []);
   const collected = path.join(dir, 'data/collected');
   mkdirSync(collected, { recursive: true });
-  const pFile = path.join(dir, 'data/products.json'), oFile = path.join(dir, 'data/offers.json');
-  let products = readJson(pFile, []), offers = readJson(oFile, []);
+  const pFile = path.join(dir, 'data/products.json'), oFile = path.join(dir, 'data/offers.json'), iFile = path.join(dir, 'data/images.json');
+  let products = readJson(pFile, []), offers = readJson(oFile, []), images = readJson(iFile, []);
   const reports = [];
   for (const source of sources) {
     const file = path.join(collected, `${source.id}.json`), prev = readJson(file, null);
@@ -98,9 +113,11 @@ export async function main({ dir = root, today = localDate(), readers = READERS 
     const rows = toSiteRows(store, source);
     products = mergeRows(products, rows.products, source);
     offers = mergeRows(offers, rows.offers, source);
+    images = mergeRows(images, rows.images, source);
   }
   writeJson(pFile, products);
   writeJson(oFile, offers);
+  writeJson(iFile, images);
   const ok = reports.every((r) => r.status === 'ok');
   const summary = { ranAt: new Date().toISOString(), ok, sources: reports };
   writeJson(path.join(collected, 'report.json'), summary);

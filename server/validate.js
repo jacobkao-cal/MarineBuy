@@ -44,7 +44,9 @@ else {
   images.forEach((im) => {
     const k = im.id || im.file;
     if (!ids.has(im.p)) errs.push(`Image for unknown product: ${k}`);
-    if (!im.file || !existsSync(path.join(root, 'public', im.file))) errs.push(`Image file missing: public/${im.file}`);
+    // Collected photos are https links to the brand's own servers; hand-added photos are files in public/.
+    if (/^https?:/.test(im.file || '')) { if (!/^https:\/\//.test(im.file)) errs.push(`Image link not https: ${k}`); }
+    else if (!im.file || !existsSync(path.join(root, 'public', im.file))) errs.push(`Image file missing: public/${im.file}`);
     if (!im.alt) errs.push(`Image missing alt text: ${k}`);
     if (!['front', 'back', 'side', 'detail', 'lifestyle'].includes(im.view)) errs.push(`Image view must be front/back/side/detail/lifestyle: ${k}`);
     if (!['unconfirmed', 'confirmed'].includes(im.rights)) errs.push(`Image rights must be "unconfirmed" or "confirmed": ${k}`);

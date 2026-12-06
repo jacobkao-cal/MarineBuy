@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { parse, read } from '../scripts/collect/readers/zhik-graphql.mjs';
 import { checkRecord, compareToLastGood } from '../scripts/collect/checks.mjs';
-import { processSource, toSiteRows, mergeRows, tierOf, main } from '../scripts/collect/run.mjs';
+import { processSource, toSiteRows, mergeRows, tierOf, viewOf, main } from '../scripts/collect/run.mjs';
 import { fetchJson } from '../scripts/collect/http.mjs';
 
 const fixture = JSON.parse(readFileSync(new URL('./fixtures/zhik-graphql.json', import.meta.url)));
@@ -115,6 +115,7 @@ test('full run: publishes the range, then keeps it when the source breaks', asyn
   const products1 = readFileSync(path.join(dir, 'data/products.json'), 'utf8'), offers1 = readFileSync(path.join(dir, 'data/offers.json'), 'utf8');
   assert.equal(JSON.parse(products1).length, all().length + 1); assert.deepEqual(JSON.parse(products1)[0], hand);
   assert.equal(JSON.parse(offers1).length, all().length);
+  assert.ok(JSON.parse(readFileSync(path.join(dir, 'data/images.json'), 'utf8')).length >= all().length, 'photos written too');
   const bad = await main({ dir, today: '2026-12-12', readers: { 'zhik-graphql': { read: async () => { throw new Error('site down'); } } } });
   assert.equal(bad.ok, false); assert.match(bad.sources[0].issues[0], /site down/);
   assert.equal(readFileSync(path.join(dir, 'data/products.json'), 'utf8'), products1, 'products unchanged after a failed run');
@@ -128,4 +129,27 @@ test('web requests retry server errors but not permanent errors', async () => {
   calls = 0;
   const gone = async () => { calls++; return { ok: false, status: 404 }; };
   await assert.rejects(fetchJson('https://x.test/', {}, { fetchImpl: gone, pauseMs: 1 }), /404/); assert.equal(calls, 1);
+});
+
+test('photos: brand order, switched-off photos skipped, at most 6, alt text from the brand', () => {
+  const raw = structuredClone(fixture), it = raw.data.products.items[0];
+  it.media_gallery = [
+    { url: 'https://zhik.com/b.jpg?x=1', label: 'Rear view', position: 2, disabled: false },
+    { url: 'https://zhik.com/a.jpg', label: 'Front view', position: 1, disabled: false },
+    { url: 'https://zhik.com/off.jpg', label: 'Hidden', position: 0, disabled: true },
+    { url: 'http://zhik.com/insecure.jpg', label: 'Not https', position: 3, disabled: false },
+    ...Array.from({ length: 8 }, (_, k) => ({ url: `https://zhik.com/${k}.jpg`, label: '', position: 10 + k, disabled: false })),
+  ];
+  const imgs = parse(raw, source)[0].images;
+  assert.equal(imgs.length, 6); assert.deepEqual(imgs.slice(0, 2), [{ url: 'https://zhik.com/a.jpg', alt: 'Front view' }, { url: 'https://zhik.com/b.jpg', alt: 'Rear view' }]);
+  assert.equal(imgs[2].alt, it.name, 'missing description falls back to the jacket name');
+});
+
+test('photo rows are links to the brand site, rights unconfirmed, with a sensible view', () => {
+  assert.equal(viewOf('Rear view of jacket'), 'back'); assert.equal(viewOf('Side view'), 'side');
+  assert.equal(viewOf('Close-up of zip'), 'detail'); assert.equal(viewOf('Anything', 0), 'front'); assert.equal(viewOf('Anything', 3), 'detail');
+  const { images } = toSiteRows(storeOf([ofs600()]), source);
+  assert.ok(images.length >= 1 && images.length <= 6);
+  assert.ok(images.every((i) => i.p === 'zhik-jkt-0600-m-frd' && /^https:\/\//.test(i.file) && i.rights === 'unconfirmed' && i.via === 'auto:zhik' && i.alt));
+  assert.equal(images[0].view, 'front'); assert.equal(new Set(images.map((i) => i.id)).size, images.length);
 });

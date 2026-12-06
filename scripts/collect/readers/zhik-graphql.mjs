@@ -3,11 +3,14 @@
 // Throws when the answer has an unexpected shape, so a changed feed is flagged instead of saved.
 import { fetchJson } from '../http.mjs';
 
+const MAX_PHOTOS = 6;
+
 export const QUERY = `query($cat:String,$page:Int){products(filter:{category_uid:{eq:$cat}},pageSize:100,currentPage:$page){
   total_count page_info{current_page total_pages}
   items{
     __typename sku name url_key stock_status
     price_range{minimum_price{regular_price{value currency} final_price{value currency}}}
+    media_gallery{url label position disabled}
     ... on ConfigurableProduct{variants{product{sku stock_status} attributes{code label}}}
   }
 }}`;
@@ -31,6 +34,10 @@ export function parse(json, source) {
       regularPrice: min?.regular_price?.value ?? null,
       inStock: it.stock_status === 'IN_STOCK',
       sizes,
+      // Photos in Zhik's own order, skipping ones Zhik has switched off; Zhik's descriptions become the alt text.
+      images: (it.media_gallery || []).filter((m) => !m.disabled && /^https:\/\//.test(m.url || ''))
+        .sort((a, b) => (a.position ?? 99) - (b.position ?? 99)).slice(0, MAX_PHOTOS)
+        .map((m) => ({ url: m.url.split('?')[0], alt: m.label || it.name })),
     };
   });
 }
