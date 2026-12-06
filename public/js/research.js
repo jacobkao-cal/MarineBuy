@@ -39,7 +39,7 @@ export function freshOffers(offers, today = new Date(), maxDays = STALE_DAYS) {
     return Number.isFinite(age) && age <= maxDays ? o : { ...o, price: null, regularPrice: null, link: `Automatic price from ${o.chk || 'an unknown date'} is too old to show` };
   });
 }
-export const money =(n, currency = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency, maximumFractionDigits: 2 }).format(n);
+export const money = (n, currency = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency, maximumFractionDigits: 2 }).format(n);
 export function checkedOffer(p, offers) {
   return offers.filter(o => o.p === p.id && Number.isFinite(o.price) && o.price >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(o.chk || ''))
     .sort((a, b) => a.price - b.price)[0];

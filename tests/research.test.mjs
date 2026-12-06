@@ -13,8 +13,7 @@ test('actual checked prices produce a conditional $35 comparison, with dated sou
 });
 test('unverified prices cannot silently count as more expensive', () => {
   const r = suggestion(products, 'price', offers);
-  const missing = products.filter(p => !offers.some(o => o.p === p.id && o.price != null)).length;
-  assert.match(r.text, /with checked prices/); assert.match(r.caveat, new RegExp(`${missing} selected jacket`));
+  assert.match(r.text, /with checked prices/); assert.match(r.caveat, /2 selected jacket/);
   assert.match(r.caveat, /they may cost less/);
   assert.equal(compareData(products.slice(2, 3), 'price', offers).comparable, false);
 });

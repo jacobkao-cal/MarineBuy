@@ -88,7 +88,6 @@ Install the **Claude Code** extension, open this folder, and ask for changes in 
 - Collected jackets have no reviews, scores, specs or fit evidence yet, so they read "Not rated yet" and "Not provided". The archived hand-curated data still has these for the original 5 jackets.
 - Only one brand (Zhik) is collected so far.
 - Each colour is its own product, as Zhik lists them.
-- Browser tests: 5 sign-in/profile checks in `tests/likes.e2e.mjs` already fail on `main` (as of 2026-12-05), likely because sign-in changed with backend phase 1.
 - The unidentified Amazon listing (B0GYR1JLG8) was removed from the demo on 2026-10-16; its records are kept in `data/archive/` (not loaded by the site).
 - The existing 25 photos are authorized for demo purposes. Only the five main photos have a recorded source URL; the gallery photos' original URLs were not recorded.
 - Most sources (all except the Motor Boat & Yachting review) were read from search excerpts only. No Reddit thread or YouTube video has been verified.

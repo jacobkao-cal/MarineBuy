@@ -7,7 +7,7 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const num = (x) => typeof x === 'number' && Number.isFinite(x);
 
 // Returns a list of problems (empty list = record passes).
-export function checkRecord(r, target, rules = RULES) {
+export function checkRecord(r, rules = RULES) {
   const errs = [];
   if (!r.name) errs.push('missing name');
   if (!r.sku) errs.push('missing product code');
@@ -16,7 +16,6 @@ export function checkRecord(r, target, rules = RULES) {
   if (r.currency !== rules.currency) errs.push(`currency is ${r.currency ?? 'missing'}, expected ${rules.currency}`);
   if (!/^https:\/\//.test(r.url || '')) errs.push('link missing or not https');
   if (!DATE.test(r.checked || '')) errs.push('missing read date');
-  if (target?.sku && r.sku !== target.sku) errs.push(`product code is ${r.sku}, expected ${target.sku} (wrong jacket)`);
   for (const [k, v] of [['price', r.price], ['regular price', r.regularPrice]]) {
     if (num(v) && (v < rules.minPrice || v > rules.maxPrice)) errs.push(`${k} $${v} is outside $${rules.minPrice}-$${rules.maxPrice}`);
   }

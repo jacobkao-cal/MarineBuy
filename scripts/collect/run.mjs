@@ -21,7 +21,7 @@ export function processSource(source, fetched, prev, today, rules = RULES) {
   const items = {}, report = [];
   for (const rec of fetched) {
     const old = lastGood[rec.p], r = { ...rec, checked: today };
-    const errs = checkRecord(r, null, rules);
+    const errs = checkRecord(r, rules);
     if (errs.length) {
       if (old) items[rec.p] = old;
       report.push({ p: rec.p, status: 'rejected', flag: true, issues: [...errs, old ? 'Kept last good data.' : 'Not added.'] });

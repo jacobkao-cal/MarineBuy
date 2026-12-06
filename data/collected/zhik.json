@@ -9,13 +9,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_1.jpg",
@@ -52,12 +45,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_2.jpg",
@@ -94,13 +81,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_2.jpg",
@@ -137,13 +117,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_1.jpg",
@@ -180,12 +153,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "L": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_1.jpg",
@@ -222,14 +189,6 @@
       "currency": "USD",
       "price": 194.99,
       "regularPrice": 194.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_1.jpg",
@@ -266,10 +225,6 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_3.jpg",
@@ -306,10 +261,6 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
-      "inStock": true,
-      "sizes": {
-        "XXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_3.jpg",
@@ -346,10 +297,6 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_4.jpg",
@@ -386,12 +333,6 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_1.jpg",
@@ -428,10 +369,6 @@
       "currency": "USD",
       "price": 279.99,
       "regularPrice": 279.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_1.jpg",
@@ -468,16 +405,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "XL": "in stock",
-        "L": "in stock",
-        "M": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_1.jpg",
@@ -514,16 +441,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "XL": "in stock",
-        "L": "in stock",
-        "M": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_3.jpg",
@@ -560,16 +477,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "XL": "in stock",
-        "L": "in stock",
-        "M": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_1.jpg",
@@ -606,14 +513,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_1.jpg",
@@ -650,13 +549,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_2.jpg",
@@ -693,14 +585,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_2.jpg",
@@ -737,12 +621,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "10": "in stock",
-        "12": "in stock",
-        "14": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_1.jpg",
@@ -771,11 +649,6 @@
       "currency": "USD",
       "price": 219.99,
       "regularPrice": 219.99,
-      "inStock": true,
-      "sizes": {
-        "12": "in stock",
-        "14": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_youth_grid_web_1.jpg",
@@ -804,10 +677,6 @@
       "currency": "USD",
       "price": 349.99,
       "regularPrice": 349.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-front.jpg",
@@ -836,15 +705,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_1.jpg",
@@ -881,14 +741,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_1.jpg",
@@ -925,15 +777,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_1.jpg",
@@ -970,14 +813,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_1.jpg",
@@ -1014,13 +849,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "M": "in stock",
-        "S": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_1.jpg",
@@ -1057,14 +885,6 @@
       "currency": "USD",
       "price": 329.99,
       "regularPrice": 329.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_1.jpg",
@@ -1101,10 +921,6 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_1.jpg",
@@ -1141,10 +957,6 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_1.jpg",
@@ -1181,11 +993,6 @@
       "currency": "USD",
       "price": 394.99,
       "regularPrice": 394.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_1.jpg",
@@ -1222,15 +1029,6 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_1.jpg",
@@ -1267,13 +1065,6 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "XL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_1.jpg",
@@ -1310,13 +1101,6 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_1.jpg",
@@ -1353,14 +1137,6 @@
       "currency": "USD",
       "price": 519.99,
       "regularPrice": 519.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_1.jpg",
@@ -1397,15 +1173,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "L": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_1.jpg",
@@ -1442,15 +1209,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "XL": "in stock",
-        "L": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_1.jpg",
@@ -1487,15 +1245,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_1_1.jpg",
@@ -1532,14 +1281,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_1.jpg",
@@ -1576,14 +1317,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_1.jpg",
@@ -1620,14 +1353,6 @@
       "currency": "USD",
       "price": 339.99,
       "regularPrice": 339.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_1.jpg",
@@ -1664,15 +1389,6 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXXL": "in stock",
-        "XXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_1.jpg",
@@ -1709,15 +1425,6 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_1.jpg",
@@ -1754,15 +1461,6 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock",
-        "XXL": "in stock",
-        "XXXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_1.jpg",
@@ -1799,14 +1497,6 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_1.jpg",
@@ -1843,14 +1533,6 @@
       "currency": "USD",
       "price": 499.99,
       "regularPrice": 499.99,
-      "inStock": true,
-      "sizes": {
-        "XS": "in stock",
-        "S": "in stock",
-        "M": "in stock",
-        "L": "in stock",
-        "XL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_1.jpg",
@@ -1887,11 +1569,6 @@
       "currency": "USD",
       "price": 829.99,
       "regularPrice": 829.99,
-      "inStock": true,
-      "sizes": {
-        "S": "in stock",
-        "XXL": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_landscape_web_1.jpg",
@@ -1928,10 +1605,6 @@
       "currency": "USD",
       "price": 829.99,
       "regularPrice": 829.99,
-      "inStock": true,
-      "sizes": {
-        "L": "in stock"
-      },
       "images": [
         {
           "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_landscape_web_1.jpg",

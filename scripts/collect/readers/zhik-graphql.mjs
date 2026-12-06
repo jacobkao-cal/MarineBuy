@@ -8,10 +8,9 @@ const MAX_PHOTOS = 6;
 export const QUERY = `query($cat:String,$page:Int){products(filter:{category_uid:{eq:$cat}},pageSize:100,currentPage:$page){
   total_count page_info{current_page total_pages}
   items{
-    __typename sku name url_key stock_status
+    sku name url_key
     price_range{minimum_price{regular_price{value currency} final_price{value currency}}}
     media_gallery{url label position disabled}
-    ... on ConfigurableProduct{variants{product{sku stock_status} attributes{code label}}}
   }
 }}`;
 
@@ -21,9 +20,6 @@ export function parse(json, source) {
   if (!Array.isArray(items)) throw new Error('Zhik feed answer has an unexpected shape (no data.products.items)');
   return items.map((it) => {
     const min = it.price_range?.minimum_price;
-    const sizes = Object.fromEntries((it.variants || []).map((v) => [
-      v.attributes?.find((a) => a.code === 'size')?.label || v.product?.sku, v.product?.stock_status === 'IN_STOCK' ? 'in stock' : 'out of stock',
-    ]));
     return {
       p: `zhik-${String(it.sku).toLowerCase()}`,
       sku: it.sku,
@@ -32,8 +28,6 @@ export function parse(json, source) {
       currency: min?.final_price?.currency ?? null,
       price: min?.final_price?.value ?? null,
       regularPrice: min?.regular_price?.value ?? null,
-      inStock: it.stock_status === 'IN_STOCK',
-      sizes,
       // Photos in Zhik's own order, skipping ones Zhik has switched off; Zhik's descriptions become the alt text.
       images: (it.media_gallery || []).filter((m) => !m.disabled && /^https:\/\//.test(m.url || ''))
         .sort((a, b) => (a.position ?? 99) - (b.position ?? 99)).slice(0, MAX_PHOTOS)
