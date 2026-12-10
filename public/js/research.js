@@ -29,6 +29,16 @@ export const FIT_FOCUS = [
 ];
 export const provided = v => typeof v === 'string' && !!v.trim() && !/^not (provided|stated)/i.test(v);
 export const name = p => `${p.brand} ${p.name}`;
+// Prices read automatically (offer.via "auto:...") are hidden once older than maxDays, so an old price never looks current.
+// Hand-checked prices are left to the team. Returns new offer objects; the originals are not changed.
+export const STALE_DAYS = 30;
+export function freshOffers(offers, today = new Date(), maxDays = STALE_DAYS) {
+  return offers.map(o => {
+    if (!o.via?.startsWith('auto:') || o.price == null) return o;
+    const age = (today - new Date(`${o.chk}T00:00:00`)) / 86400000;
+    return Number.isFinite(age) && age <= maxDays ? o : { ...o, price: null, regularPrice: null, link: `Automatic price from ${o.chk || 'an unknown date'} is too old to show` };
+  });
+}
 export const money = (n, currency = 'USD') => new Intl.NumberFormat('en-US', { style: 'currency', currency, maximumFractionDigits: 2 }).format(n);
 export function checkedOffer(p, offers) {
   return offers.filter(o => o.p === p.id && Number.isFinite(o.price) && o.price >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(o.chk || ''))
@@ -47,12 +57,20 @@ export function rowValue(p, id, offers) {
   if (id === 'hood') return `Hood: ${p.spec?.hood || 'Not provided'}; Collar: ${p.spec?.collar || 'Not provided'}; Cuffs: ${p.spec?.cuffs || 'Not provided'}`;
   return p.spec?.[id] || 'Not provided';
 }
+// Does this jacket have any data for the row? Rows with no data for every compared jacket are hidden (and named in a note).
+export function hasData(p, id, offers) {
+  if (id === 'price') return !!checkedOffer(p, offers);
+  if (id === 'use') return provided(p.use);
+  if (id === 'weight') return !!weight(p);
+  if (id === 'hood') return ['hood', 'collar', 'cuffs'].some(k => provided(p.spec?.[k]));
+  return provided(p.spec?.[id]);
+}
 export function relevantRows(priorities) {
   return [...new Set(PRIORITIES.filter(p => priorities.includes(p.id)).flatMap(p => p.rows))];
 }
 export function visibleRows(products, priorities, settings, offers) {
   const relevant = relevantRows(priorities);
-  return ROWS.filter(r => relevant.includes(r.id) || (settings.rows.includes(r.id) && (!settings.differences || new Set(products.map(p => rowValue(p, r.id, offers))).size > 1)))
+  return ROWS.filter(r => relevant.includes(r.id) || (settings.rows.includes(r.id) && products.some(p => hasData(p, r.id, offers)) && (!settings.differences || new Set(products.map(p => rowValue(p, r.id, offers))).size > 1)))
     .sort((a, b) => Number(relevant.includes(b.id)) - Number(relevant.includes(a.id)));
 }
 export function compareData(products, priority, offers) {
@@ -97,5 +115,5 @@ export function suggestion(products, priority, offers) {
   }[priority];
   const key = { weather: 'wp', breathability: 'br', layers: 'fit', fit: 'fit' }[priority];
   return { ...base, text: `Among your selected jackets: ${unavailable[0]}`, basis: key ? products.filter(p => provided(p.spec?.[key])).map(p => `${name(p)}: ${p.spec[key]}.`).join(' ') : '', caveat: unavailable[1],
-    evidence: products.filter(p => p.specSrc).map(p => ({ url: p.specSrc, label: `${name(p)} · Exact model specification source${p.brand === 'Zhik' ? ' (YACHT article)' : ' (brand content)'}` })) };
+    evidence: products.filter(p => p.specSrc).map(p => ({ url: p.specSrc, label: `${name(p)} · Exact model specification source${p.brand === 'Zhik' && !p.via ? ' (YACHT article)' : ' (brand content)'}` })) };
 }

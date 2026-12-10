@@ -1,0 +1,1954 @@
+{
+  "source": "zhik",
+  "items": {
+    "zhik-jkt-0110-m-blk": {
+      "p": "zhik-jkt-0110-m-blk",
+      "sku": "JKT-0110-M-BLK",
+      "name": "Mens Black INS100 Jacket",
+      "url": "https://zhik.com/us/mens-black-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_1.jpg",
+          "alt": "Zhik Men's INS100™ Jacket in Black – waterproof, breathable, and lightweight with a streamlined fit for inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_tall_web_1.jpg",
+          "alt": "Side view of Zhik Men's INS100™ Jacket in Black, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_2.jpg",
+          "alt": "Zhik Men's INS100™ Jacket in Black – waterproof, breathable, and lightweight with a streamlined fit for inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_3.jpg",
+          "alt": "Back view of Zhik Men's INS100™ Jacket in Black, featuring fully taped seams, sculpted fit, and pre-formed cuffs for freedom of movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_4.jpg",
+          "alt": "Front view of Zhik Men's INS100™ Jacket in Black with open zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-blk_grid_web_5.jpg",
+          "alt": "Inner lining of Zhik Men's INS100™ Jacket in Black, featuring soft mesh fabric for breathability, temperature regulation, and airflow."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-m-nvy": {
+      "p": "zhik-jkt-0110-m-nvy",
+      "sku": "JKT-0110-M-NVY",
+      "name": "Mens Navy INS100 Jacket",
+      "url": "https://zhik.com/us/mens-navy-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_2.jpg",
+          "alt": "Side view of Zhik Men's INS100™ Jacket in Navy with open zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_tall_web_1.jpg",
+          "alt": "Back view of Zhik Men's INS100™ Jacket in Navy, featuring fully taped seams, sculpted fit, and pre-formed cuffs for freedom of movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_4.jpg",
+          "alt": "Back view of Zhik Men's INS100™ Jacket in Navy, featuring fully taped seams, sculpted fit, and pre-formed cuffs for freedom of movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_3.jpg",
+          "alt": "Side view of Zhik Men's INS100™ Jacket in Navy with open zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_5.jpg",
+          "alt": "Close-up of Zhik Men's INS100™ Jacket in Navy, showing high collar, smooth zip closure, and waterproof fabric with durable water repellency"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-nvy_grid_web_6.jpg",
+          "alt": "Inner lining of Zhik Men's INS100™ Jacket in Navy, featuring soft mesh fabric for breathability, temperature regulation, and airflow."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-m-plt": {
+      "p": "zhik-jkt-0110-m-plt",
+      "sku": "JKT-0110-M-PLT",
+      "name": "Mens Platinum INS100 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_2.jpg",
+          "alt": "Side view of Zhik Men's INS100™ Jacket in Platinum with open zipper, showcasing lightweight, breathable construction and zippered side pockets"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_tall_web_1.jpg",
+          "alt": "Front view of Zhik Men's INS100™ Jacket in Platinum with closed zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_1.jpg",
+          "alt": "Front view of Zhik Men's INS100™ Jacket in Platinum with open zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_3.jpg",
+          "alt": "Back view of Zhik Men's INS100™ Jacket in Platinum, featuring fully taped seams, sculpted fit, and pre-formed cuffs for freedom of movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_4.jpg",
+          "alt": "Front view of Zhik Men's INS100™ Jacket in Platinum with closed zipper, showcasing lightweight, breathable construction and zippered side pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-m-plt_grid_web_5.jpg",
+          "alt": "Inner lining of Zhik Men's INS100™ Jacket in Platinum, featuring soft mesh fabric for breathability, temperature regulation, and airflow"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-blk": {
+      "p": "zhik-jkt-0110-w-blk",
+      "sku": "JKT-0110-W-BLK",
+      "name": "Womens Black INS100 Jacket",
+      "url": "https://zhik.com/us/womens-black-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_1.jpg",
+          "alt": "Zhik Women's Black INS100™ Jacket, zipped up to emphasize streamlined fit, breathable waterproof fabric, and sailing-ready design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_tall_web_1.jpg",
+          "alt": "Women's Black INS100™ Jacket, worn open to reveal soft mesh lining for airflow and temperature regulation."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_2.jpg",
+          "alt": "Zhik Women's Black INS100™ Jacket, side view displaying zippered pocket and pre-formed cuffs for enhanced mobility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_3.jpg",
+          "alt": "Back view of Zhik Women's Black INS100™ Jacket, highlighting sculpted fit, fully taped seams, and waterproof construction"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_4.jpg",
+          "alt": "Collar close-up of Zhik Women's Black INS100™ Jacket, showing soft lining and protective waterproof Vecta fabric."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-blk_grid_web_5.jpg",
+          "alt": "Inside view of Zhik Women's Black INS100™ Jacket, revealing breathable mesh lining and reinforced waterproof seams"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-nvy": {
+      "p": "zhik-jkt-0110-w-nvy",
+      "sku": "JKT-0110-W-NVY",
+      "name": "Womens Navy INS100 Jacket",
+      "url": "https://zhik.com/us/womens-navy-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_1.jpg",
+          "alt": "Zhik Women's Navy INS100™ Jacket, waterproof and breathable with a sculpted fit, built for inshore sailing and everyday wear."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_tall_web_1.jpg",
+          "alt": "Collar close-up of Zhik Women's Navy INS100™ Jacket, featuring soft inner lining and protective waterproof Vecta fabric."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_3.jpg",
+          "alt": "Zhik Women's Navy INS100™ Jacket, side view highlighting zippered pocket and pre-formed cuffs for unrestricted movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_2.jpg",
+          "alt": "Zhik Women's Navy INS100™ Jacket, zipped up to showcase its streamlined fit, breathable waterproof fabric, and sailing-ready design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_4.jpg",
+          "alt": "Back view of Zhik Women's Navy INS100™ Jacket, showing sculpted fit, waterproof construction, and reinforced seams for durability."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-nvy_grid_web_5.jpg",
+          "alt": "Collar close-up of Zhik Women's Navy INS100™ Jacket, featuring soft inner lining and protective waterproof Vecta fabric."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0110-w-plt": {
+      "p": "zhik-jkt-0110-w-plt",
+      "sku": "JKT-0110-W-PLT",
+      "name": "Womens Platinum INS100 Jacket",
+      "url": "https://zhik.com/us/womens-platinum-ins100-jacket.html",
+      "currency": "USD",
+      "price": 194.99,
+      "regularPrice": 194.99,
+      "spec": {
+        "con": "2-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "pre-formed",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_1.jpg",
+          "alt": "Zhik Women's Platinum INS100™ Jacket in light gray, waterproof and breathable with a streamlined fit for inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_tall_web_1.jpg",
+          "alt": "Women's Platinum INS100™ Jacket in light gray, worn open to show soft mesh lining for airflow and temperature regulation"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_6.jpg",
+          "alt": "Zippered chest pocket of Women's Platinum INS100™ Jacket in light gray, designed for secure storage with a low-profile look"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_2.jpg",
+          "alt": "Zhik Women's Platinum INS100™ Jacket in light gray, side angle displaying zippered pocket and pre-formed cuffs for unrestricted movement"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_5.jpg",
+          "alt": "Back view of Zhik Women's Platinum INS100™ Jacket in light gray, showing sculpted fit, fully taped seams, and reinforced junctions"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0110-w-plt_grid_web_3.jpg",
+          "alt": "Zippered chest pocket of Women's Platinum INS100™ Jacket in light gray, designed for secure storage with a low-profile look"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-m-frd": {
+      "p": "zhik-jkt-0210-m-frd",
+      "sku": "JKT-0210-M-FRD",
+      "name": "Mens Flame Red INS200 Jacket",
+      "url": "https://zhik.com/us/mens-flame-red-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_3.jpg",
+          "alt": "Zhik Men's INS200 Jacket in Flame Red, featuring 3-layer Vecta fabric for lightweight, waterproof, and breathable protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_tall_web_1.jpg",
+          "alt": "Zhik Men's Flame Red INS200 Jacket with hood up, hands adjusting the fit, showcasing waterproof fabric and adjustable cuffs for protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_7.jpg",
+          "alt": "Side view of Zhik Men's Flame Red INS200 Jacket worn casually with zipper open, showcasing breathable, waterproof design and relaxed fit"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_2.jpg",
+          "alt": "Close-up side view of the hood on Zhik Men's Flame Red INS200 Jacket, showcasing the high collar and adjustable waterproof hood design"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_1.jpg",
+          "alt": "Front view of Zhik Men's Flame Red INS200 Jacket worn casually with zipper open, showcasing breathable, waterproof design and relaxed fit"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-frd_grid_web_5.jpg",
+          "alt": "Close-up of hand in pocket on Zhik Men's INS200 Jacket in Flame Red, highlighting fleece-lined pocket and waterproof protection"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-m-plt": {
+      "p": "zhik-jkt-0210-m-plt",
+      "sku": "JKT-0210-M-PLT",
+      "name": "Mens Platinum INS200 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_3.jpg",
+          "alt": "Zhik Men's INS200 Jacket in Platinum, featuring 3-layer Vecta fabric for lightweight, waterproof, and breathable protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_tall_web_2.jpg",
+          "alt": "Front view of Zhik Men's INS200 Jacket in Platinum with hood down and zipper up, showcasing a sleek fit and waterproof design"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_1.jpg",
+          "alt": "Front view of Zhik Men's INS200 Jacket in Platinum with hood down and zipper up, showcasing a sleek fit and waterproof design"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_7.jpg",
+          "alt": "Back view of the Zhik Men's Platinum INS200 Jacket displaying a sculpted minimalist fit for enhanced comfort and waterproofness"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_4.jpg",
+          "alt": "Zhik Men's Platinum INS200 Jacket close-up of adjustable wrist strap, highlighting PU lining for a secure and waterproof seal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-m-plt_grid_web_2.jpg",
+          "alt": "Front view of Zhik Men's INS200 Jacket in Platinum with hood down and zipper up, showcasing a sleek fit and waterproof design"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-blk": {
+      "p": "zhik-jkt-0210-w-blk",
+      "sku": "JKT-0210-W-BLK",
+      "name": "Womens Black INS200 Jacket",
+      "url": "https://zhik.com/us/womens-black-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_4.jpg",
+          "alt": "Front view of Zhik Women's Black INS200™ Jacket, showing streamlined design and breathable waterproof construction"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_tall_web_1.jpg",
+          "alt": "Front view of Zhik Women's Black INS200™ Jacket, showing streamlined design and breathable waterproof construction"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_2_1.jpg",
+          "alt": "Side view of Zhik Women's Black INS200™ Jacket with hood down, showing streamlined fit and waterproof Vecta fabric."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_3.jpg",
+          "alt": "Back view of Zhik Women's Black INS200™ Jacket in platinum grey, highlighting a sleek, movement-focused fit."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_5.jpg",
+          "alt": "Side angle view of Zhik Women's Black INS200™ Jacket with hood on, highlighting breathable waterproof protection for inshore sailing."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-blk_grid_web_1.jpg",
+          "alt": "Front view of Zhik Women's Black INS200™ Jacket, showing streamlined design and breathable waterproof construction."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-frd": {
+      "p": "zhik-jkt-0210-w-frd",
+      "sku": "JKT-0210-W-FRD",
+      "name": "Womens Flame Red INS200 Jacket",
+      "url": "https://zhik.com/us/womens-flame-red-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "PU"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_1.jpg",
+          "alt": "Zhik Women's Flame Red INS200 Jacket featuring 3-layer Vecta fabric for lightweight, waterproof, and breathable protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_tall_web_1.jpg",
+          "alt": "Front view of Zhik Women's Flame Red INS200 Jacket with hood up and zip fully closed, providing full waterproof protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_3.jpg",
+          "alt": "Rear view of Zhik Women's Flame Red INS200 Jacket with hood down, showing adjustable high-coverage design for weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_2.jpg",
+          "alt": "Side profile of the INS200 Jacket highlighting adjustable cuffs with PU lining to prevent water ingress"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_4.jpg",
+          "alt": "Zhik Women's Flame Red INS200 Jacket with hood up and chest zip open, showcasing breathable waterproof design and secure storage pocket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-frd_grid_web_6.jpg",
+          "alt": "Side profile of Zhik Women's Flame Red INS200 Jacket with hood up, showing high collar, adjustable fit, and waterproof protection"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0210-w-plt": {
+      "p": "zhik-jkt-0210-w-plt",
+      "sku": "JKT-0210-W-PLT",
+      "name": "Womens Platinum INS200 Jacket",
+      "url": "https://zhik.com/us/womens-platinum-ins200-jacket.html",
+      "currency": "USD",
+      "price": 279.99,
+      "regularPrice": 279.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_1.jpg",
+          "alt": "Side profile of the INS200 Jacket highlighting adjustable cuffs with PU lining to prevent water ingress during high activity"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_tall_web_1.jpg",
+          "alt": "Zhik Women's Platinum INS200 Jacket styled for casual wear, highlighting its sleek fit, waterproof protection, and versatile design"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_2.jpg",
+          "alt": "Zhik Women's Platinum INS200 Jacket with hood on and zipper open, showing breathable waterproof fabric and ergonomic fit for sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_3.jpg",
+          "alt": "Rear view of Zhik Women's Platinum INS200 Jacket with hood down, showing adjustable high-coverage design for weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_4.jpg",
+          "alt": "Close-up side view of Zhik Women's Platinum INS200 Jacket with hood up, showing high collar and waterproof protection in wet conditions"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0210-w-plt_grid_web_6.jpg",
+          "alt": "Front view of Zhik Women's Platinum INS200 Jacket with zipper open and hood down, showing lightweight waterproof interior lining"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-blk": {
+      "p": "zhik-jkt-0300-m-blk",
+      "sku": "JKT-0300-M-BLK",
+      "name": "Mens INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_1.jpg",
+          "alt": "Zhik Men's INS300 Inshore Jacket in Black on male model, front view of lightweight waterproof shell"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_2.jpg",
+          "alt": "Back view of Zhik Men's INS300 Jacket in Black on male model, hood down showing clean inshore styling"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_3.jpg",
+          "alt": "Side view of Zhik Men's INS300 Jacket in Black, hood up on male model, highlighting inshore weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_4.jpg",
+          "alt": "Rear view of Zhik Men's INS300 Jacket in Black with hood up, showing streamlined waterproof profile"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_5.jpg",
+          "alt": "Closeup interior Micro-fleece lined torso for added warmth and comfort"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_grid_web_6.jpg",
+          "alt": "Close-up of front zip pocket on Zhik Men's Black INS300 Jacket, showing water-repellent finish"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-stn": {
+      "p": "zhik-jkt-0300-m-stn",
+      "sku": "JKT-0300-M-STN",
+      "name": "Mens INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_3.jpg",
+          "alt": "Zhik Men's INS300 Inshore Jacket in Stone on male model, front view of lightweight waterproof shell"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_1.jpg",
+          "alt": "Zhik Men's INS300 Inshore Jacket in Stone on male model, side view of lightweight waterproof shell"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_2.jpg",
+          "alt": "Close-up front view of Zhik Men's Stone INS300 Jacket with hood up, showing snug collar and inshore-ready protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_4.jpg",
+          "alt": "Side view of Zhik Men's INS300 Jacket in Stone, hood up on male model, highlighting inshore weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_5.jpg",
+          "alt": "Close-up of front zip pocket on Zhik Men's Stone INS300 Jacket, showing water-repellent finish"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_grid_web_6.jpg",
+          "alt": "Close-up of sleeve on Zhik Men's Stone INS300 Jacket, with adjustable wrist tab for spray protection"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-m-tea": {
+      "p": "zhik-jkt-0300-m-tea",
+      "sku": "JKT-0300-M-TEA",
+      "name": "Mens INS300 Inshore Active Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_1.jpg",
+          "alt": "Zhik Men's INS300 Inshore Jacket in Deep Teal on male model, front view of lightweight waterproof shell"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_2.jpg",
+          "alt": "Side view of Zhik Men's INS300 Jacket in Deep Teal, hood up on male model, highlighting inshore weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_3.jpg",
+          "alt": "Close-up of hood-up collar on Zhik Men's Deep Teal INS300 Jacket, male model zipped up at the chest"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_4.jpg",
+          "alt": "Closeup rear view hood Zhik Men's INS300 Jacket in Deep Teal emphasis on Hyperlon hang loop on the back for easy drying"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_5.jpg",
+          "alt": "Closeup on Zhik Men's INS300 Jacket in Deep Teal interior fabric emphasising Micro-fleece lined torso for added warmth and comfort"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-tea_grid_web_6.jpg",
+          "alt": "Close-up of front zip pocket on Zhik Men's Deep Teal INS300 Jacket, showing water-repellent finish"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-blk": {
+      "p": "zhik-jkt-0300-w-blk",
+      "sku": "JKT-0300-W-BLK",
+      "name": "Womens INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_1.jpg",
+          "alt": "Zhik women's INS300 inshore active jacket in Black, front view on female model with hood up and regular cut for layering"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_2.jpg",
+          "alt": "Zhik women's INS300 inshore jacket in Black, front view on female model with hood down showing comfortable jacket fit"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_3.jpg",
+          "alt": "Back view of Zhik women's INS300 inshore jacket in Black with hood up, showing streamlined waterproof shell"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_4.jpg",
+          "alt": "Close-up of Black Zhik women's INS300 jacket front pocket with hand inserted, showing oversized zip pocket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_5.jpg",
+          "alt": "Close-up of Black Zhik women's INS300 jacket wrist showing adjustable cuff and smooth taffeta-lined sleeve"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_6.jpg",
+          "alt": "Close-up of Black Zhik women's INS300 jacket hood up on model, showing soft lining and single-point adjustment"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-stn": {
+      "p": "zhik-jkt-0300-w-stn",
+      "sku": "JKT-0300-W-STN",
+      "name": "Womens INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_2.jpg",
+          "alt": "Side view of Zhik INS300 Women's Inshore Active Jacket in Stone, hood up with streamlined cut for active inshore use"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_1.jpg",
+          "alt": "Front view of Zhik INS300 Women's Inshore Active Jacket in Stone on model, hood down with clean styling for everyday wear"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_3.jpg",
+          "alt": "Side-rear view of Zhik INS300 Inshore Women's Active Jacket in Stone, hood up, highlighting tailored women’s cut and hem"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_4.jpg",
+          "alt": "Front view of Zhik INS300 Inshore Women's Active Jacket in Stone, hood down and zip fully closed for a clean, active fit"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_5.jpg",
+          "alt": "Back close-up of Zhik INS300 Women's Inshore Active Jacket in Stone, showing hood shaping and Hyperlon hang loop for drying"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_6.jpg",
+          "alt": "Close-up of hand in zip front pocket of Zhik INS300 Women's Inshore Active Jacket in Stone, highlighting secure storage"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-w-tea": {
+      "p": "zhik-jkt-0300-w-tea",
+      "sku": "JKT-0300-W-TEA",
+      "name": "Womens INS300 Inshore Active Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_2.jpg",
+          "alt": "Side view of Zhik INS300 Women's Inshore Active Jacket in Deep Teal, hood up showing waterproof shell and streamlined fit"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_1.jpg",
+          "alt": "Front view of Zhik INS300 Women's Inshore Active Jacket in Deep Teal on model, hood down and regular cut for layering"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_3.jpg",
+          "alt": "Upper body side view of Zhik INS300 Women's Inshore Active Jacket in Deep Teal, hood up and breathable 2-layer shell visible"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_4.jpg",
+          "alt": "Back close-up of Zhik INS300 Women's Inshore Active Jacket in Deep Teal, showing shaped hood and Hyperlon hang loop"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_5.jpg",
+          "alt": "Close-up of hand in front pocket of Zhik INS300 Women's Inshore Active Jacket in Deep Teal, showing oversized zip pocket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-tea_grid_web_6.jpg",
+          "alt": "Close-up of sleeve on Zhik INS300 Women's Inshore Active Jacket in Deep Teal, with hand resting on cuff to show finish and fit"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-y-blk": {
+      "p": "zhik-jkt-0300-y-blk",
+      "sku": "JKT-0300-Y-BLK",
+      "name": "Youth INS300 Inshore Active Jacket - Black",
+      "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-black.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_1.jpg",
+          "alt": "Front view of Zhik Youth INS300 Inshore Active Jacket in black with water resistant front zip"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_2.jpg",
+          "alt": "Rear view of Zhik Youth INS300 Inshore Active Jacket in black with clean back panel for team branding"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-blk_youth_grid_web_3.jpg",
+          "alt": "Side view of Zhik Youth INS300 Inshore Active Jacket in black with hood up for wet, windy inshore conditions"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-blk_grid_web_4_6.jpg",
+          "alt": "Closeup of hand in zip pocket on Zhik Youth INS300 Inshore Active Jacket in black, showing water resistant zipper"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0300-y-stn": {
+      "p": "zhik-jkt-0300-y-stn",
+      "sku": "JKT-0300-Y-STN",
+      "name": "Youth INS300 Inshore Active Jacket - Stone",
+      "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-stone.html",
+      "currency": "USD",
+      "price": 219.99,
+      "regularPrice": 219.99,
+      "spec": {
+        "con": "2-layer",
+        "shell": "microporous membrane",
+        "hood": "1-point adjustment",
+        "fit": "regular"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_youth_grid_web_1.jpg",
+          "alt": "Side view of Zhik Youth INS300 Inshore Active Jacket in stone with hood up, ready for wet inshore conditions"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-m-stn_youth_grid_web_2.jpg",
+          "alt": "Front view of Zhik Youth INS300 Inshore Active Jacket in stone with water resistant front zipper and clean styling"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_5_6.jpg",
+          "alt": "Rear closeup of Zhik Youth INS300 Jacket in stone with hood up, highlighting Zhik loop tag for hanging and drying"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0300-w-stn_grid_web_6_6.jpg",
+          "alt": "Closeup of hand in side pocket of Zhik Youth INS300 Inshore Active Jacket in stone, showing water resistant zip"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0320-m-blk": {
+      "p": "zhik-jkt-0320-m-blk",
+      "sku": "JKT-0320-M-BLK",
+      "name": "Mens Black INS300 Jacket",
+      "url": "https://zhik.com/us/mens-black-ins300-jacket.html",
+      "currency": "USD",
+      "price": 349.99,
+      "regularPrice": 349.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "cuffs": "wrist seals, adjustable"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-front.jpg",
+          "alt": "Black"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-left.jpg",
+          "alt": "Mens Black INS300 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-right.jpg",
+          "alt": "Mens Black INS300 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/a/r/aroshell-mens-jacket-black-back.jpg",
+          "alt": "Mens Black INS300 Jacket"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-blk": {
+      "p": "zhik-jkt-0400-m-blk",
+      "sku": "JKT-0400-M-BLK",
+      "name": "Mens INS400 Inshore Performance Jacket - Black",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-black.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_1.jpg",
+          "alt": "Zhik Men's INS400 inshore jacket in Black with hood up, streamlined sports cut for active inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_2.jpg",
+          "alt": "Side close-up of hood on Zhik Men's Black INS400 inshore jacket, showing 3-point adjustment and soft collar lining"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_3.jpg",
+          "alt": "Zhik Men's Black INS400 inshore jacket side view with hood down, articulating sleeves for unrestricted movement"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_4.jpg",
+          "alt": "Side view of Zhik Men's Black INS400 inshore jacket with hood up, showcasing contoured fit and storm coverage"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_5.jpg",
+          "alt": "Close-up of chest zip pocket on Zhik Men's Black INS400 inshore jacket with water-resistant zipper"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-blk_grid_web_6.jpg",
+          "alt": "Close-up of front pocket on Zhik Men's Black INS400 inshore jacket with water-resistant zip and drainage"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-stn": {
+      "p": "zhik-jkt-0400-m-stn",
+      "sku": "JKT-0400-M-STN",
+      "name": "Mens INS400 Inshore Performance Jacket - Stone",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-stone.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_1.jpg",
+          "alt": "Zhik Men's INS400 inshore jacket in Stone with hood up, streamlined sports cut for active inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_2.jpg",
+          "alt": "Rear view of Zhik Men's Stone INS400 inshore jacket with hood down, optimised streamlined sports cut"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_3.jpg",
+          "alt": "Rear close-up of hood up on Zhik Men's Stone INS400 inshore jacket with Hyperlon hang loop visible"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_4.jpg",
+          "alt": "Close-up of cuffs on Zhik Men's Stone INS400 inshore jacket with tight lock design and soft PU facing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_5.jpg",
+          "alt": "Mens INS400 Inshore Performance Jacket - Stone"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-stn_grid_web_6.jpg",
+          "alt": "Close-up of chest zip pocket on Zhik Men's Stone INS400 inshore jacket with water-resistant zipper"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-m-tea": {
+      "p": "zhik-jkt-0400-m-tea",
+      "sku": "JKT-0400-M-TEA",
+      "name": "Mens INS400 Inshore Performance Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_1.jpg",
+          "alt": "Zhik Men's INS400 inshore jacket in Deep Teal with hood up, streamlined sports cut for active inshore sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_2.jpg",
+          "alt": "Side close-up of hood on Zhik Men's Deep Teal INS400 inshore jacket, showing 3-point adjustment and soft collar lining"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_3.jpg",
+          "alt": "Side view of Zhik Men's Deep Teal INS400 inshore jacket with hood up, showcasing contoured fit and storm coverage"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_4.jpg",
+          "alt": "Zhik Men's Deep Teal INS400 inshore jacket side view with hood down, articulating sleeves for unrestricted movement"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_5.jpg",
+          "alt": "Close-up of chest zip pocket on Zhik Men's Deep Teal INS400 inshore jacket with water-resistant zipper"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-m-tea_grid_web_6.jpg",
+          "alt": "Close-up of front pocket on Zhik Men's Deep Teal INS400 inshore jacket with water-resistant zip and drainage"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-blk": {
+      "p": "zhik-jkt-0400-w-blk",
+      "sku": "JKT-0400-W-BLK",
+      "name": "Womens INS400 Inshore Performance Jacket - Black",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-black.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "con": "3-layer, fully sealed seams",
+        "shell": "microporous membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_1.jpg",
+          "alt": "Zhik Women's INS400 inshore jacket in Black on female model, hood up, front view for active sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_2.jpg",
+          "alt": "Zhik Women's INS400 inshore jacket in Black on female model, hood down, showing streamlined sports cut"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_3.jpg",
+          "alt": "Back view of Zhik Women's INS400 jacket in Black with hood up, showing articulated arms and clean lines"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_4.jpg",
+          "alt": "Hand in front pocket of Zhik Women's INS400 jacket in Black, showing water resistant zippered storage"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_5.jpg",
+          "alt": "Tight lock cuff of Zhik Women's INS400 jacket in Black, with soft PU facing and engineered gusset"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-blk_grid_web_6.jpg",
+          "alt": "Chest pocket detail on Zhik Women's INS400 jacket in Black, with water resistant zipper and secure storage"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-stn": {
+      "p": "zhik-jkt-0400-w-stn",
+      "sku": "JKT-0400-W-STN",
+      "name": "Womens INS400 Inshore Performance Jacket - Stone",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-stone.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_1.jpg",
+          "alt": "Zhik Women's INS400 inshore jacket in Stone on female model, hood up, front view for active sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_2.jpg",
+          "alt": "ear view of Zhik Women's INS400 Inshore Jacket in stone with hood down, showing shaped fit and articulated sleeves"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_3.jpg",
+          "alt": "Side view of hood on Zhik Women's INS400 jacket in Stone, showing snug fit around face for weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_4.jpg",
+          "alt": "INS400 Performance Inshore logo detail on Zhik Women's Stone inshore jacket, subtle technical branding"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_5.jpg",
+          "alt": "Hand in front pocket of Zhik Women's INS400 jacket in Stone, with water resistant zippered storage"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-stn_grid_web_6.jpg",
+          "alt": "Chest pocket detail on Zhik Women's INS400 jacket in Stone, with water resistant zipper and secure storage"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0400-w-tea": {
+      "p": "zhik-jkt-0400-w-tea",
+      "sku": "JKT-0400-W-TEA",
+      "name": "Womens INS400 Inshore Performance Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 329.99,
+      "regularPrice": 329.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, visor or peak",
+        "fit": "sport"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_1.jpg",
+          "alt": "Zhik Women's INS400 inshore jacket in Deep Teal on female model, hood up, front view for active sailing"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_2.jpg",
+          "alt": "Zhik Women's INS400 inshore jacket in Deep Teal on female model, hood down, showing streamlined sports cut"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_3.jpg",
+          "alt": "Back view of Zhik Women's INS400 jacket in Deep Teal with hood up, showing articulated arms and clean lines"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_4.jpg",
+          "alt": "Chest pocket detail on Zhik Women's INS400 jacket in Deep Teal, with water resistant zipper and secure storage"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_5.jpg",
+          "alt": "Side view of hood on Zhik Women's INS400 jacket in Deep Teal, showing snug fit around face for weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0400-w-tea_grid_web_6.jpg",
+          "alt": "Shoulder detail of Zhik Women's INS400 jacket in Deep Teal, hood up, highlighting articulated arm design"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-m-ant": {
+      "p": "zhik-jkt-0450-m-ant",
+      "sku": "JKT-0450-M-ANT",
+      "name": "Mens Black OFS700 Jacket",
+      "url": "https://zhik.com/us/mens-black-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_1.jpg",
+          "alt": "Zhik Men's OFS700 Jacket in black, waterproof and breathable with YKK® water-resistant zippers and large cargo pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_tall_web_1.jpg",
+          "alt": "Open view of Zhik Men's OFS700 Jacket in black, showing interior chest zip pocket with water-resistant lining for secure storage."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_2.jpg",
+          "alt": "Rear view of Zhik Men's OFS700 Jacket in black, showing reinforced rear panel, Reflexite reflectors, and breathable waterproof fabric"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_3.jpg",
+          "alt": "Rear view of Zhik Men's OFS700 Jacket in black with hood down, showing reinforced back panel and Reflexite reflectors for visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_7.jpg",
+          "alt": "Front view of Zhik Men's OFS700 Jacket in black with hood up, showing high collar, waterproof fabric, and Reflexite reflectors for visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-ant_grid_web_4.jpg",
+          "alt": "Front view of Zhik Men's OFS700 Jacket in black with hood down, showing high collar, waterproof fabric."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-m-frd": {
+      "p": "zhik-jkt-0450-m-frd",
+      "sku": "JKT-0450-M-FRD",
+      "name": "Mens Red OFS700 Jacket",
+      "url": "https://zhik.com/us/mens-red-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_1.jpg",
+          "alt": "Zhik Men's OFS700 Jacket in Flame Red, featuring waterproof 2-layer fabric, DWR coating, and Reflexite reflectors for visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_tall_web_1.jpg",
+          "alt": "Open view of Zhik Men's OFS700 Jacket in Flame Red, featuring an interior chest zip pocket with fleece mesh lining for protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_3.jpg",
+          "alt": "Side view of Zhik Men's OFS700 Jacket in Flame Red with hood up, highlighting waterproof construction and breathable 2-layer fabric"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_4.jpg",
+          "alt": "Back of Zhik Men's OFS700 Jacket in Flame Red, highlighting seam-sealed construction, adjustable hood, and high-visibility detailing."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_7.jpg",
+          "alt": "Close-up of cargo pockets on Zhik Men's OFS700 Jacket in Flame Red, highlighting secure storage and fleece-lined hand warmer pockets."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-u-frd_grid_web_8.jpg",
+          "alt": "Zhik Men's OFS700 Jacket in Flame Red, highlighting chest outer pockets with durable water-resistant zippers for secure storage."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0450-w-ant": {
+      "p": "zhik-jkt-0450-w-ant",
+      "sku": "JKT-0450-W-ANT",
+      "name": "Womens Black OFS700 Jacket",
+      "url": "https://zhik.com/us/womens-black-ofs700-jacket.html",
+      "currency": "USD",
+      "price": 394.99,
+      "regularPrice": 394.99,
+      "spec": {
+        "con": "2-layer, lined, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable, face shield",
+        "collar": "high",
+        "cuffs": "PU, inner cuffs",
+        "fit": "generous"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_1.jpg",
+          "alt": "Zhik Women's Black OFS700 Jacket with waterproof 2-layer fabric, breathable mesh lining, and reinforced seams for offshore protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_tall_web_1.jpg",
+          "alt": "Zhik Women's Black OFS700 Jacket with waterproof 2-layer fabric, breathable mesh lining, and reinforced seams for offshore protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_5.jpg",
+          "alt": "Rear view of Zhik Women's Black OFS700 Jacket showing reinforced rear panel and ergonomic fit for durability and comfort in offshore conditions."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_2.jpg",
+          "alt": "Open view of Zhik Women's Black OFS700 Jacket with soft fleece mesh lining, fully taped seams, and internal PU wrist cuffs for water resistance."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_3.jpg",
+          "alt": "Inside view of Zhik Women's Black OFS700 Jacket showing internal waterproof pocket for secure storage in wet conditions."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0450-w-ant_grid_web_6.jpg",
+          "alt": "Side view of Zhik Women's Black OFS700 Jacket with hood on, showing high collar and ergonomic fit for offshore protection."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-ant": {
+      "p": "zhik-jkt-0500-m-ant",
+      "sku": "JKT-0500-M-ANT",
+      "name": "Mens Anthracite CST500 Jacket",
+      "url": "https://zhik.com/us/mens-black-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "spec": {
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_1.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_tall_web_1.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_6.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_2.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_5.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-ant_grid_web_3.jpg",
+          "alt": "Mens Anthracite CST500 Jacket"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-frd": {
+      "p": "zhik-jkt-0500-m-frd",
+      "sku": "JKT-0500-M-FRD",
+      "name": "Mens Flame Red CST500 Jacket",
+      "url": "https://zhik.com/us/mens-flame-red-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_1.jpg",
+          "alt": "Front view of Zhik Men's CST500™ Jacket in Flame Red, featuring a central YKK® Aquaguard zipper and medium-height coastal collar."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_tall_web_1.jpg",
+          "alt": "Side view of model wearing Zhik Men's CST500™ Jacket in Flame Red with zipper open, showing lightweight fit for casual wear."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_5.jpg",
+          "alt": "Close-up side view of Flame Red CST500™ Jacket with hood on, featuring wind and water gusset with 3-point adjustment system."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_2.jpg",
+          "alt": "Front view of model wearing Zhik Men's CST500™ Jacket in Flame Red with zipper open, showing lightweight fit for casual wear."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_3.jpg",
+          "alt": "Back view of Zhik Men's CST500™ Jacket in Flame Red, showcasing the articulated arm panels and signature reinforced hang loop"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-frd_grid_web_4.jpg",
+          "alt": "Close-up of water-tight cargo pocket on CST500™ Jacket in Flame Red, providing secure storage for sailing essentials."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-m-plt": {
+      "p": "zhik-jkt-0500-m-plt",
+      "sku": "JKT-0500-M-PLT",
+      "name": "Mens Platinum CST500 Jacket",
+      "url": "https://zhik.com/us/mens-platinum-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "spec": {
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_1.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_tall_web_1.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_5.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_2.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_3.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-m-plt_grid_web_6.jpg",
+          "alt": "Mens Platinum CST500 Jacket"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0500-w-ant": {
+      "p": "zhik-jkt-0500-w-ant",
+      "sku": "JKT-0500-W-ANT",
+      "name": "Womens Anthracite CST500 Jacket",
+      "url": "https://zhik.com/us/womens-black-cst500-jacket.html",
+      "currency": "USD",
+      "price": 519.99,
+      "regularPrice": 519.99,
+      "spec": {
+        "wp": "15,000 mm",
+        "br": "MVTR 15,000 (unit not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "gusset"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_1.jpg",
+          "alt": "Zhik Women's CST500™ Jacket in anthracite, featuring Aroshell® 3-layer waterproof fabric and a high-performance coastal design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_tall_web_1.jpg",
+          "alt": "Zhik Women's CST500™ Jacket in anthracite, featuring Aroshell® 3-layer waterproof fabric and a high-performance coastal design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_6.jpg",
+          "alt": "Close-up of CST500™ Jacket's head-lock hood in anthracite with wind gusset, 3-point adjustment, and quick-stow pocket storage."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_2.jpg",
+          "alt": "Side view of CST500™ Jacket in anthracite, highlighting articulated arm panels for freedom of movement and streamlined performance fit."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_3.jpg",
+          "alt": "Zhik Women's CST500™ Jacket in anthracite, featuring Aroshell® 3-layer waterproof fabric and a high-performance coastal design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0500-w-ant_grid_web_5.jpg",
+          "alt": "Back view of Zhik Women's CST500™ Jacket in anthracite, showing articulated arm panels and reinforced external hang loop."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-blk": {
+      "p": "zhik-jkt-0600-m-blk",
+      "sku": "JKT-0600-M-BLK",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Black",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-black.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_1.jpg",
+          "alt": "Men's OFS600 Offshore Cruising Jacket in black, front view with hood up, showing storm collar and dual-adjustable hood design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_2.jpg",
+          "alt": "Zhik Men's OFS600 Jacket in black with zipper open and hood down, revealing mesh-lined core and ergonomic fleece-lined collar."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_3.jpg",
+          "alt": "Side close-up of black OFS600 Jacket with hood up, showing laser-cut shoulder reflector and water-resistant fabric construction."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_4.jpg",
+          "alt": "Rear view of Zhik Men's OFS600 Offshore Jacket in black with hood up, showing extended back and reflective detailing."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_5.jpg",
+          "alt": "Close-up of black OFS600 Jacket cargo pocket with hand warmer access, featuring water-resistant zipper and fleece lining."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-blk_grid_web_6.jpg",
+          "alt": "Close-up of black OFS600 Jacket's storm collar from rear, showing fleece lining and articulated design for offshore protection."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-frd": {
+      "p": "zhik-jkt-0600-m-frd",
+      "sku": "JKT-0600-M-FRD",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Flame Red",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_1.jpg",
+          "alt": "Men's OFS600 Offshore Cruising Jacket in flame red, front view with hood up, highlighting storm collar and waterproof design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_2.jpg",
+          "alt": "Rear view of flame red Zhik OFS600 Offshore Jacket with hood up, featuring extended back hem and laser-cut reflectors."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_3.jpg",
+          "alt": "Zhik Men's OFS600 Jacket in flame red with zipper open and hood down, showing breathable mesh core and ergonomic collar."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_4.jpg",
+          "alt": "Side close-up of flame red OFS600 Jacket with hood on, showing shoulder reflector and water-resistant outer fabric."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_5.jpg",
+          "alt": "Side view of Zhik Men's OFS600 Jacket in flame red with hood down, showing articulated fit and ergonomic collar design."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-frd_grid_web_6.jpg",
+          "alt": "Close-up of flame red OFS600 Jacket chest zipper with water-resistant seal and internal placket for added weather protection."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-m-tea": {
+      "p": "zhik-jkt-0600-m-tea",
+      "sku": "JKT-0600-M-TEA",
+      "name": "Mens OFS600 Offshore Cruising Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_1_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_2_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_3_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_4_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_5_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-m-tea_grid_web_6_1.jpg",
+          "alt": "Mens OFS600 Offshore Cruising Jacket - Deep Teal"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-blk": {
+      "p": "zhik-jkt-0600-w-blk",
+      "sku": "JKT-0600-W-BLK",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Black",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-black.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_1.jpg",
+          "alt": "Zhik Women's OFS600 Offshore Sailing Jacket in black, front view with hood down and storm collar up for wind protection."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_2.jpg",
+          "alt": "Zhik Black Women's OFS600 Jacket with chest zip open, revealing mesh-lined core and smooth taffeta-lined arms."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_3.jpg",
+          "alt": "Close-up front view of black Zhik Women's OFS600 Jacket with hood on, showing ergonomic collar and fleece lining."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_4.jpg",
+          "alt": "Side view close-up of black OFS600 Jacket with hood up and laser-cut reflector on shoulder for visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_5.jpg",
+          "alt": "Rear close-up of Zhik black OFS600 Jacket with hood down, collar up, and extended back hem visible."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-blk_grid_web_6.jpg",
+          "alt": "Back view of black Zhik Women's OFS600 Offshore Jacket with adjustable hood up for weather protection."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-frd": {
+      "p": "zhik-jkt-0600-w-frd",
+      "sku": "JKT-0600-W-FRD",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Flame Red",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_1.jpg",
+          "alt": "Zhik Women's OFS600 Offshore Jacket in flame red, front view with storm collar raised and hood stowed."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_2.jpg",
+          "alt": "Rear view of Zhik Women's OFS600 Offshore Jacket in flame red, collar raised, showing ergonomic fit and stowed hood."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_3.jpg",
+          "alt": "Zhik Women's OFS600 Jacket in flame red, side view with hood up and reflective laser-cut detail on shoulder."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_4.jpg",
+          "alt": "Zhik Women's OFS600 Offshore Jacket in flame red, close-up with hood up and medium-height fleece-lined collar."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_5.jpg",
+          "alt": "Zhik Women's OFS600 Offshore Jacket in flame red, showing dual cargo pocket with separate fleece-lined hand warmer section."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-frd_grid_web_6.jpg",
+          "alt": "Zhik Women's OFS600 Jacket in flame red, close-up of Velcro-adjustable wrist closure for a secure weatherproof seal."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0600-w-tea": {
+      "p": "zhik-jkt-0600-w-tea",
+      "sku": "JKT-0600-W-TEA",
+      "name": "Womens OFS600 Offshore Cruising Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 339.99,
+      "regularPrice": 339.99,
+      "spec": {
+        "wp": "15K (unit not stated)",
+        "br": "15K (method not stated)",
+        "con": "2-layer, lined, sealed seams",
+        "hood": "high-visibility",
+        "collar": "fleece-lined, medium height",
+        "fit": "room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_1.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_2.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_3.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_4.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_5.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0600-w-tea_grid_web_6.jpg",
+          "alt": "Womens OFS600 Offshore Cruising Jacket - Deep Teal"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-blk": {
+      "p": "zhik-jkt-0700-m-blk",
+      "sku": "JKT-0700-M-BLK",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Black",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-black.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_1.jpg",
+          "alt": "Zhik Men's OFS700 Jacket in black with storm hood on, visor and 3-point adjustment visible."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_2.jpg",
+          "alt": "Close-up of black OFS700 jacket collar, fleece-lined storm collar and shoulder seam-taping visible."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_3.jpg",
+          "alt": "Side view of black Zhik OFS700 Offshore Jacket highlighting streamlined cut and waterproof construction."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_4.jpg",
+          "alt": "Side view of black Zhik OFS700 Offshore Jacket highlighting streamlined cut and waterproof construction."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_5.jpg",
+          "alt": "Close-up of high-vis yellow storm hood on black Zhik OFS700 Jacket with visor and 3-point adjustment system."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-blk_grid_web_6.jpg",
+          "alt": "Close-up of lower back on black Zhik OFS700 Jacket showing reinforced 450D seat panel and seam-taped construction for durability."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-frd": {
+      "p": "zhik-jkt-0700-m-frd",
+      "sku": "JKT-0700-M-FRD",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Flame Red",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-flame-red.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_1.jpg",
+          "alt": "Zhik OFS700 Jacket in flame red with hood up, showing storm visor and adjustable fit."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_2.jpg",
+          "alt": "Back of flame red OFS700 Offshore Jacket showing high-cut collar and stowable storm hood."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_3.jpg",
+          "alt": "Flame red OFS700 Jacket with storm collar raised and hood stowed, showing waterproof chest zip."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_4.jpg",
+          "alt": "Close-up of flame red OFS700 Jacket with hood on, visor up, and high storm collar for protection."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_5.jpg",
+          "alt": "Right shoulder close-up of flame red OFS700 Jacket with reflective detail and collar up."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-frd_grid_web_6.jpg",
+          "alt": "Side view of flame red OFS700 Jacket showing articulated fit and waterproof breathable design."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-m-tea": {
+      "p": "zhik-jkt-0700-m-tea",
+      "sku": "JKT-0700-M-TEA",
+      "name": "Mens OFS700 Offshore Sailing Jacket - Deep Teal",
+      "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_1.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_2.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_3.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_4.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_5.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-m-tea_grid_web_6.jpg",
+          "alt": "Mens OFS700 Offshore Sailing Jacket - Deep Teal"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-w-blk": {
+      "p": "zhik-jkt-0700-w-blk",
+      "sku": "JKT-0700-W-BLK",
+      "name": "Womens OFS700 Offshore Sailing Jacket - Black",
+      "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-black.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_1.jpg",
+          "alt": "Front view of Women's OFS700 Offshore Sailing Jacket in black with collar up and stowable hood down."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_2.jpg",
+          "alt": "Zhik Women's OFS700 Offshore Jacket in black with front zipper up, Velcro flap visible, hood and collar folded down."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_3.jpg",
+          "alt": "Side view of Women's OFS700 Offshore Sailing Jacket in black with hood up, showing storm-ready fit and visor structure."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_4.jpg",
+          "alt": "Rear view of Zhik Women's OFS700 Jacket in black, collar up with Zhik logo visible and extended back panel."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_5.jpg",
+          "alt": "Close-up of black OFS700 hood front, showing 3-point adjustability and integrated visor for offshore weather protection."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-blk_grid_web_6.jpg",
+          "alt": "Close-up of black OFS700 cargo pocket with water-resistant flap and fleece-lined hand warmer access."
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0700-w-tea": {
+      "p": "zhik-jkt-0700-w-tea",
+      "sku": "JKT-0700-W-TEA",
+      "name": "Womens OFS700 Offshore Sailing Jacket - Deep Teal",
+      "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-deep-teal.html",
+      "currency": "USD",
+      "price": 499.99,
+      "regularPrice": 499.99,
+      "spec": {
+        "wp": "20K (unit not stated)",
+        "br": "20K (method not stated)",
+        "con": "3-layer, fully sealed seams",
+        "shell": "hydrophilic membrane",
+        "hood": "stowable",
+        "collar": "fleece-lined, high",
+        "fit": "articulated, room for layers"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_1.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_2.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_4.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_5.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_6.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0700-w-tea_grid_web_7.jpg",
+          "alt": "Womens OFS700 Offshore Sailing Jacket - Deep Teal"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0860-u-blk": {
+      "p": "zhik-jkt-0860-u-blk",
+      "sku": "JKT-0860-U-BLK",
+      "name": "Black OFS800 Jacket",
+      "url": "https://zhik.com/us/black-ofs800-jacket.html",
+      "currency": "USD",
+      "price": 829.99,
+      "regularPrice": 829.99,
+      "spec": {
+        "wp": "24,000 mm",
+        "br": "RET <5",
+        "con": "3-layer, fully sealed seams",
+        "shell": "eVent membrane",
+        "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+        "collar": "fleece-lined, high",
+        "cuffs": "neoprene, inner cuffs",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_landscape_web_1.jpg",
+          "alt": "Close-up of Zhik OFS800™ Jacket in black, showing Hydrovision™ visor and hood with 3-point adjustment for superior visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_combo_web_1.jpg",
+          "alt": "Zhik OFS800™ Offshore Jacket in black, featuring a high-performance 3-layer waterproof fabric and ergonomic design for extreme conditions"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_tall_web_1.jpg",
+          "alt": "Zhik OFS800™ Jacket in black worn casually with zip undone, showcasing a relaxed fit and breathable high-performance fabric."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_combo_web_2.jpg",
+          "alt": "Side view of Zhik OFS800™ Jacket in black, showing articulated arm panelling and streamlined fit for unrestricted movement."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_combo_web_4.jpg",
+          "alt": "Close-up of Zhik OFS800™ Jacket in black, showing Hydrovision™ visor and hood with 3-point adjustment for superior visibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-blk_combo_web_11.jpg",
+          "alt": "Interior view of Zhik OFS800™ Jacket in black, showing secure internal pockets for stowing essentials during offshore adventures"
+        }
+      ],
+      "checked": "2026-12-05"
+    },
+    "zhik-jkt-0860-u-frd": {
+      "p": "zhik-jkt-0860-u-frd",
+      "sku": "JKT-0860-U-FRD",
+      "name": "Flame Red OFS800 Jacket",
+      "url": "https://zhik.com/us/flame-red-ofs800-jacket.html",
+      "currency": "USD",
+      "price": 829.99,
+      "regularPrice": 829.99,
+      "spec": {
+        "wp": "24,000 mm",
+        "br": "RET <5",
+        "con": "3-layer, fully sealed seams",
+        "shell": "eVent membrane",
+        "hood": "high-visibility, visor or peak, gusset, 3-point adjustment",
+        "collar": "fleece-lined, high",
+        "cuffs": "neoprene, inner cuffs",
+        "fit": "articulated"
+      },
+      "images": [
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_landscape_web_1.jpg",
+          "alt": "Zhik OFS800™ Offshore Jacket in Flame Red, built with eVent® breathable fabric and Hydrovision™ hood for optimal protection."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_combo_web_1.jpg",
+          "alt": "Zhik OFS800™ Offshore Jacket in flame red, featuring a high-performance 3-layer waterproof fabric and ergonomic design for extreme conditions."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_tall_web_1.jpg",
+          "alt": "Front zipper close-up of Zhik OFS800™ Jacket in Flame Red, highlighting YKK® Vislon® zip with protective storm flap for flexibility."
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_grid_web_1.jpg",
+          "alt": "Side view of Zhik OFS800™ Jacket in Flame Red, highlighting ergonomic design and Velcro wrist adjustment with neoprene inner seals"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_grid_web_3.jpg",
+          "alt": "Rear view of Zhik OFS800™ Jacket in Flame Red, highlighting the Hydrovision™ hood with adjustable fit for superior weather protection"
+        },
+        {
+          "url": "https://zhik.com/media/catalog/product/j/k/jkt-0860-u-frd_grid_web_2.jpg",
+          "alt": "Flatlock seam construction with stress point tape on Zhik OFS800™ Jacket in Flame Red, ensuring enhanced durability."
+        }
+      ],
+      "checked": "2026-12-05"
+    }
+  }
+}

@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { suggestion, compareData, visibleRows, ROWS } from '../public/js/research.js';
-const products = JSON.parse(readFileSync(new URL('../data/products.json', import.meta.url)));
-const offers = JSON.parse(readFileSync(new URL('../data/offers.json', import.meta.url)));
+import { suggestion, compareData, visibleRows, ROWS, freshOffers, hasData } from '../public/js/research.js';
+const products = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/products.json', import.meta.url)));
+const offers = JSON.parse(readFileSync(new URL('../data/archive/manual-2026-12/offers.json', import.meta.url)));
 const pair = products.slice(0, 2);
 test('actual checked prices produce a conditional $35 comparison, with dated sources', () => {
   const r = suggestion(pair, 'price', offers);
@@ -45,6 +45,13 @@ test('priority rows move first, remain aligned, and override hidden and identica
   const rows = visibleRows(pair, ['weight', 'weather'], settings, offers).map(r => r.id);
   assert.deepEqual(rows, ['weight', 'wp', 'hood', 'con']);
 });
+test('rows with no data for any compared jacket are hidden, unless they are a priority', () => {
+  const a = { id: 'a', use: 'Offshore sailing', spec: { wp: '24,000 mm', cuffs: 'neoprene' } }, b = { id: 'b', use: 'Inshore sailing', spec: {} };
+  const settings = { rows: ROWS.map(r => r.id), differences: false };
+  assert.deepEqual(visibleRows([a, b], [], settings, []).map(r => r.id), ['use', 'wp', 'hood'], 'price, weight, breathability, fit and others have no data');
+  assert.ok(hasData(a, 'hood', []), 'cuffs count for the hood, collar & cuffs row');
+  assert.deepEqual(visibleRows([a, b], ['weight'], settings, []).map(r => r.id), ['weight', 'use', 'wp', 'hood'], 'a chosen priority stays so its gap can be explained');
+});
 test('ties have no arbitrary winner; fewer than two products asks for another', () => {
   const equal = offers.map(o => ({ ...o, price: 300 }));
   assert.match(suggestion(pair, 'price', equal).text, /tied/);
@@ -64,4 +71,12 @@ test('malformed workspace storage, removed products, and unavailable storage deg
   state.load(); state.set({ priorities: ['weight'] }); state.note('gill-os2', 'in memory');
   assert.deepEqual(state.get().priorities, ['weight']); assert.equal(state.get().notes['gill-os2'], 'in memory');
   delete globalThis.localStorage;
+});
+test('automatic prices older than 30 days are hidden; hand-checked prices are left alone', () => {
+  const auto = { p: 'zhik-ofs600', price: 339.99, regularPrice: 339.99, chk: '2026-12-05', via: 'auto:zhik' };
+  const hand = { p: 'gill-os2', price: 395, chk: '2026-10-15' };
+  const [a1, h1] = freshOffers([auto, hand], new Date('2026-12-20T12:00:00'));
+  assert.equal(a1.price, 339.99); assert.equal(h1, hand);
+  const [a2, h2] = freshOffers([auto, hand], new Date('2027-01-10T12:00:00'));
+  assert.equal(a2.price, null); assert.match(a2.link, /too old/); assert.equal(h2.price, 395); assert.equal(auto.price, 339.99);
 });

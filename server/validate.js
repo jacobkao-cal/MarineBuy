@@ -14,6 +14,15 @@ offers.forEach((o) => {
   if (!/^https:\/\//.test(o.url)) errs.push(`Offer URL not https: ${o.p} ${o.url}`);
   if (o.price != null && !date.test(o.chk || '')) errs.push(`Offer with a price but no valid "chk" date: ${o.p} (never invent or auto-set dates)`);
   if (o.price == null && o.chk) warns.push(`Offer without price has a date: ${o.p}`);
+  // Rows filled by the automatic collector (scripts/collect/) must carry currency and regular price.
+  if (o.via != null) {
+    if (!/^auto:[a-z0-9-]+$/.test(o.via)) errs.push(`Offer "via" must look like auto:<source>: ${o.p}`);
+    if (o.price != null) {
+      if (o.currency !== 'USD') errs.push(`Automatic offer must be in USD: ${o.p}`);
+      if (!(typeof o.regularPrice === 'number' && o.regularPrice >= o.price)) errs.push(`Automatic offer needs a regular price at or above the price: ${o.p}`);
+      if (o.chk && (Date.now() - Date.parse(o.chk)) / 86400000 > 30) warns.push(`Automatic price older than 30 days (the site hides it): ${o.p} checked ${o.chk}`);
+    }
+  }
 });
 products.forEach((p) => { if (!offers.some((o) => o.p === p.id)) errs.push(`Product has no retailer offer: ${p.id}`); });
 sources.forEach((s) => {
@@ -35,7 +44,9 @@ else {
   images.forEach((im) => {
     const k = im.id || im.file;
     if (!ids.has(im.p)) errs.push(`Image for unknown product: ${k}`);
-    if (!im.file || !existsSync(path.join(root, 'public', im.file))) errs.push(`Image file missing: public/${im.file}`);
+    // Collected photos are https links to the brand's own servers; hand-added photos are files in public/.
+    if (/^https?:/.test(im.file || '')) { if (!/^https:\/\//.test(im.file)) errs.push(`Image link not https: ${k}`); }
+    else if (!im.file || !existsSync(path.join(root, 'public', im.file))) errs.push(`Image file missing: public/${im.file}`);
     if (!im.alt) errs.push(`Image missing alt text: ${k}`);
     if (!['front', 'back', 'side', 'detail', 'lifestyle'].includes(im.view)) errs.push(`Image view must be front/back/side/detail/lifestyle: ${k}`);
     if (!['unconfirmed', 'confirmed'].includes(im.rights)) errs.push(`Image rights must be "unconfirmed" or "confirmed": ${k}`);

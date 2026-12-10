@@ -1,6 +1,6 @@
 {
   "CHECKED": "2026-10-15",
-  "RIGHTS": "Photos authorized by the site owner for demo purposes.",
+  "RIGHTS": "Brand photo shown from the brand's own site; rights unconfirmed (demo only).",
   "SPECS": [
     [
       "wp",
@@ -23,14 +23,17 @@
       "Hood"
     ],
     [
+      "collar",
+      "Collar"
+    ],
+    [
+      "cuffs",
+      "Cuffs"
+    ],
+    [
       "fit",
       "Fit"
     ]
   ],
-  "AUTH": {
-    "S-MBY-REVIEW": "Hugo Andreae",
-    "S-PMY-OS2": "Shane Scott",
-    "S-WM-COMMUNITY": "Forum member",
-    "S-SAILNET-FOULIES": "Forum member"
-  }
+  "AUTH": {}
 }

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "zhik",
+    "reader": "zhik-graphql",
+    "brand": "Zhik",
+    "retailer": "Zhik US",
+    "endpoint": "https://zhik.com/graphql",
+    "store": "us",
+    "category": "NDc5Mw==",
+    "categoryName": "Yachting > Waterproof Jackets",
+    "productUrlBase": "https://zhik.com/us/",
+    "minItems": 10
+  }
+]

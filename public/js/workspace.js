@@ -1,6 +1,6 @@
 import * as Likes from './likes.js';
 import * as State from './workspace-state.js';
-import { ROWS, PRIORITIES, FIT_FOCUS, name, checkedOffer, money, rowValue, visibleRows, relevantRows, suggestion } from './research.js';
+import { ROWS, PRIORITIES, FIT_FOCUS, name, checkedOffer, money, rowValue, visibleRows, relevantRows, suggestion, hasData } from './research.js';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const external = (url, label) => /^https?:\/\//.test(url || '') ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}<span class="vh"> (opens in a new tab)</span> ↗</a>` : esc(label);
 let ctx, initialized = false;
@@ -26,7 +26,9 @@ function cell(p, id) {
 }
 function rowsHTML(L) {
   const settings = State.get(), relevant = relevantRows(settings.priorities), rows = visibleRows(L, settings.priorities, settings, ctx.offers);
-  return rows.length ? rows.map(r => `<tr data-row="${r.id}" class="${relevant.includes(r.id) ? 'priority-row' : ''}"><th scope="row">${r.label}${relevant.includes(r.id) ? '<span class="row-match">Your priority</span>' : ''}</th>${L.map(p => `<td>${cell(p, r.id)}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${L.length + 1}" class="table-empty">No visible differences in these rows. Choose more rows or turn off “Show differences only”.</td></tr>`;
+  const empty = ROWS.filter(r => settings.rows.includes(r.id) && !relevant.includes(r.id) && !L.some(p => hasData(p, r.id, ctx.offers)));
+  const note = empty.length ? `<tr><td colspan="${L.length + 1}" class="table-empty">Not shown, because none of these jackets has data for it: ${empty.map(r => r.label).join(', ')}.</td></tr>` : '';
+  return (rows.length ? rows.map(r => `<tr data-row="${r.id}" class="${relevant.includes(r.id) ? 'priority-row' : ''}"><th scope="row">${r.label}${relevant.includes(r.id) ? '<span class="row-match">Your priority</span>' : ''}</th>${L.map(p => `<td>${cell(p, r.id)}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${L.length + 1}" class="table-empty">No visible differences in these rows. Choose more rows or turn off “Show differences only”.</td></tr>`) + note;
 }
 function noteCard(p) {
   return `<div class="note-card"><label for="note-${p.id}"><strong>${esc(name(p))}</strong><span>Why I’m considering this</span></label><textarea id="note-${p.id}" data-note="${p.id}" maxlength="2000" rows="3" placeholder="The details that matter to me…">${esc(State.get().notes[p.id] || '')}</textarea></div>`;

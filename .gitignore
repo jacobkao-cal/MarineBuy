@@ -9,4 +9,7 @@ node_modules/
 dist/
 # Local logs
 *.log
+# Latest collector run report (rebuilt every run)
+data/collected/report.json
+*.draft
 supabase/.temp/

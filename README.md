@@ -1,7 +1,7 @@
 # Marine Buy
 
 Sailing-jacket research and comparison site: search, filters, product pages, private Likes (My Likes), 2–4 product comparison, source-backed feedback posts, and the Marine Buy Score.
-Status: prototype with 5 jackets (see "Known gaps"). Last data check: 2026-10-15.
+Status: prototype. Products are collected automatically each week (currently Zhik only, 46 sailing jackets; see "Automatic product catalog"). The earlier hand-curated 5 jackets are archived in `data/archive/manual-2026-12/`.
 
 ## 1. Open it in VS Code (first time)
 1. Install **Node.js 20.12+** from nodejs.org (the "LTS" button). Install **VS Code** if needed.
@@ -40,6 +40,9 @@ Shortcuts: **Ctrl+Shift+B** (Cmd+Shift+B on Mac) runs the dev server. **Terminal
 | Optional Gemini API code (not used by the static preview) | `server/assistant.js` |
 | GitHub Pages static-site builder | `scripts/build-pages.mjs` |
 | Secrets template (copy to `.env`) | `.env.example` |
+| Automatic product data collector (sources, checks, readers) | `scripts/collect/` |
+| Last good collected data per source | `data/collected/` |
+| Weekly collection job | `.github/workflows/collect.yml` |
 | Browser tests for Likes, comparison, and local profiles/onboarding | `tests/likes.e2e.mjs` |
 | Tests for the retained server-side Gemini endpoint (mocked) | `tests/assistant.test.mjs` |
 | Colours, spacing, layout | `public/css/styles.css` |
@@ -53,7 +56,9 @@ The local server re-reads data files on each request. The GitHub Pages build bun
 ## 3. Everyday jobs
 **Add a product:** add an entry to `products.json` (copy an existing one; leave unknown specs out and they will read "Not provided"), add at least one offer in `offers.json`, then `npm run validate`.
 **Add a review source:** add an entry to `sources.json` (id, platform, title, url, `chk` = the date you actually read it, `rel` = "Exact model…" or "RELATED MODEL: …", a summary in your own words). To include it in the score, add a line in `scoring.json` → `TONE`: `"SOURCE-ID": [reading 1–5, "outlet-key", 1 or 0.6, "reason"]`. Use 1 for editorial reviews, 0.6 for forum posts, and the same outlet key for pieces from one outlet.
-**Update a price:** set `price` and set `chk` to the date you read it on the retailer page. If you cannot verify it, set `price` to `null` and `chk` to `null`.
+**Update a price:** set `price` and set `chk` to the date you read it on the retailer page. If you cannot verify it, set `price` to `null` and `chk` to `null`. Do not hand-edit rows that have `"via": "auto:..."`; the collector owns them.
+
+**Automatic product catalog (collector):** `npm run collect` reads each source in `scripts/collect/sources.json` (today: every jacket in Zhik's US store category "Yachting > Waterproof Jackets", via Zhik's public data feed) and writes the site's products and offers. Collected rows carry `"via": "auto:<source>"`; rows without `via` are hand-written and never touched, so do not hand-edit `auto:` rows. Each jacket is checked before it is used: name, product code, USD price between $30 and $2,000, sale price not above regular price, and no jump of more than 40% from the last good copy (a normal sale is allowed). A jacket that fails keeps its last good data (or is not added if new). If the source cannot be read, or returns fewer than half the jackets it had, the whole run is rejected and the site keeps the last good list. A jacket missing from the feed is kept for 14 days, then removed as discontinued. Intended use comes from Zhik's range names (INS/CST/OFS). Specifications go through a normalization step shared by all brands (`scripts/collect/normalize.mjs`) that turns the brand's own feature list and product text into standard values: waterproofing in mm (only where the brand states mm), breathability as RET or MVTR (kept apart), construction as 2-, 2.5- or 3-layer plus lining and seams, membrane, and fixed terms for hood, collar, cuffs and fit; weight in grams only from an explicit statement. Nothing is guessed; anything not stated reads "Not provided". The spec source is linked once per product. Up to 6 brand photos per jacket go into `images.json` as https links to the brand's own servers (not copied), with Zhik's descriptions as alt text and `rights: "unconfirmed"` (demo only; get permission before a public launch). Results go to `data/collected/report.json`; the site hides automatic prices older than 30 days. The GitHub job `collect.yml` runs this every Monday, runs `npm test`, saves passing data and opens a `data-collector` issue if anything was held back. To add a brand: add a source to `sources.json` and, for a new kind of site, a reader in `scripts/collect/readers/`. Only use sources that allow automated reading; Gill, Musto, Helly Hansen and West Marine's own sites block it (Fisheries Supply was tested as a workable source for Gill, Musto and Helly Hansen).
 **Add a photo:** put the file in `public/images/<brand>/`, then add a record to the `images.json` array: `id, p` (product id), `file`, `view` (front/back/side/detail/lifestyle), `alt`, `src`, `by`, `rights`, `rightsNote`, `hosting`. Array order is gallery order; the first photo for a product is its main photo. Existing project photos are authorized by the site owner for demo purposes. For new photos, record permissions accurately and leave `"rights": "unconfirmed"` until authorization is established. Photos with 2+ records get a swipeable carousel on the home card and a gallery with thumbnails on the product page; clicking any photo (or the Enlarge button, or Enter on a focused carousel) opens a full-screen viewer.
 **Add a YouTube review:** only after opening the video and confirming it covers that exact model. Entry fields: `id, p, title, channel, url, videoId, rel, checked`.
 **Change colours:** edit the `:root` variables at the top of `styles.css`.
@@ -64,7 +69,7 @@ Visitors tap **Like** (heart) on any jacket; the header shows **My Likes (N)**. 
 
 **Profile Hub and My gear:** after onboarding, a short welcome offers Explore jackets or My profile. `#/profile` is the Profile Hub: Overview, My sailing, Size & fit, My preferences, My Likes (links to the workspace), My gear and Settings, each editable on its own with Save and Cancel; leaving with unsaved changes asks first. Saved priorities start the My Likes research only when that research hasn't been changed there; otherwise the hub offers an explicit "Use my saved priorities" button. My gear is a private, user-entered list of items the profile owns (catalog jacket or custom item, size, optional month, retailer, fit and notes), stored under `marinebuy:gear:<profileId>` and removed when the profile is deleted. "I own this" on a product page prefills Add gear and never changes Likes; retailer clicks are never treated as purchases.
 
-**Checks:** `npm test` validates curated data, checks research/storage, local profile storage, and the server-side Gemini endpoint using a mocked model, and builds/verifies the Pages artifact. With the local server running, `npm run test:e2e` drives headless Google Chrome through Likes, comparison, local profile creation/sign-in/onboarding/deletion, unit conversion, keyboard, reduced motion and the 375px layout (no extra packages; set `CHROME=/path/to/chrome` if Chrome is elsewhere).
+**Checks:** `npm test` validates curated data, checks research/storage, local profile storage, and the server-side Gemini endpoint using a mocked model, and builds/verifies the Pages artifact. With the local server running on the archived example data (`DATA_DIR=data/archive/manual-2026-12 npm run dev`), `npm run test:e2e` drives headless Google Chrome through Likes, comparison, local profile creation/sign-in/onboarding/deletion, unit conversion, keyboard, reduced motion and the 375px layout (no extra packages; set `CHROME=/path/to/chrome` if Chrome is elsewhere).
 
 API (local server): `/data/catalog.json`, `/api/catalog`, `/api/products`, `/api/products/gill-os2`, `/api/health`. The static Pages preview does not use Gemini endpoints.
 
@@ -80,9 +85,9 @@ The Express Gemini endpoint and its tests remain in the repository for possible 
 Install the **Claude Code** extension, open this folder, and ask for changes in plain language, for example "add a source for the Musto BR2 from this URL". `CLAUDE.md` holds the project's honesty rules so the assistant follows them. After any change: `npm run validate`, then check the site in the browser.
 
 ## 5. Known gaps (honest list)
-- Only Gill OS2 and Zhik OFS600 have enough independent feedback for a score. Musto, Helly Hansen and West Marine are "Not rated yet".
-- Verified prices: Gill $395, Musto $430, Helly Hansen $295 (read 2026-10-15). Zhik and West Marine prices are unverified.
-- Zhik and West Marine product pages could not be machine-read; their links are as supplied and unverified.
+- Collected jackets have no reviews, scores, weights or fit evidence yet, so they read "Not rated yet" and "Not provided". Their specifications come only from Zhik's own feature list and product text (Zhik publishes no weights), and some Zhik colours of the same jacket list different features. The archived hand-curated data still has these for the original 5 jackets.
+- Only one brand (Zhik) is collected so far.
+- Each colour is its own product, as Zhik lists them.
 - The unidentified Amazon listing (B0GYR1JLG8) was removed from the demo on 2026-10-16; its records are kept in `data/archive/` (not loaded by the site).
 - The existing 25 photos are authorized for demo purposes. Only the five main photos have a recorded source URL; the gallery photos' original URLs were not recorded.
 - Most sources (all except the Motor Boat & Yachting review) were read from search excerpts only. No Reddit thread or YouTube video has been verified.
