@@ -24,9 +24,12 @@ test('GitHub Pages build is self-contained, uses static catalog data, and exclud
   assert.match(app, /data\/catalog\.json/);
   assert.doesNotMatch(app, /\/api\/catalog|\/api\/research-chat/);
   assert.equal(new URL('data/catalog.json', 'https://jacobkao-cal.github.io/MarineBuy/').pathname, '/MarineBuy/data/catalog.json');
-  assert.match(workspace, /not AI/);
-  assert.doesNotMatch(workspace, /Google Gemini|AI RESEARCH ASSISTANT|\/api\/research-chat/);
+  // AI chat ships in the static build; it answers on-device and only calls the Gemini route when a server offers it.
+  assert.match(workspace, /Chat\.html\(\)/);
+  const chat = readFileSync(path.join(output, 'js', 'chat.js'), 'utf8');
+  assert.match(chat, /api\/research-chat\/status/); assert.match(chat, /reply\(text, profile/);
+  assert.doesNotMatch(chat, /GEMINI_API_KEY|AIza/);
   assert.equal(existsSync(path.join(output, 'js', 'assistant.js')), false);
-  assert.deepEqual(allScripts.sort(), ['accounts.js', 'app.js', 'cloud.js', 'cloud-map.js', 'config.js', 'gear.js', 'likes.js', 'profile-hub.js', 'research.js', 'score.js', 'workspace-state.js', 'workspace.js'].sort());
+  assert.deepEqual(allScripts.sort(), ['accounts.js', 'app.js', 'chat.js', 'chat-engine.js', 'cloud.js', 'cloud-map.js', 'config.js', 'gear.js', 'likes.js', 'profile-hub.js', 'research.js', 'score.js', 'workspace-state.js', 'workspace.js'].sort());
   assert.equal(existsSync(path.join(output, '.nojekyll')), true);
 });
