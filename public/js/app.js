@@ -7,12 +7,12 @@ import * as Hub from './profile-hub.js';
 import * as Gear from './gear.js';
 import { start as startCloud } from './cloud.js';
 import { freshOffers, provided } from './research.js';
-let PRODUCTS=[],OFFERS=[],IMAGES=[],SOURCES=[],VIDEOS=[],WP={},TONE={},SPECS=[],AUTH={},RIGHTS='',CHECKED='';
+let SIZECHARTS=[],PRODUCTS=[],OFFERS=[],IMAGES=[],SOURCES=[],VIDEOS=[],WP={},TONE={},SPECS=[],AUTH={},RIGHTS='',CHECKED='';
 const score=id=>computeScore(id,{SOURCES,WP,TONE});
 async function init(){let c;
   try{const r=await fetch(new URL('data/catalog.json',document.baseURI));if(!r.ok)throw new Error(`Catalog request failed (${r.status})`);c=await r.json()}
   catch(e){document.querySelector('#app').innerHTML='<div class="empty">Could not load jacket research. Try refreshing the page.</div>';return}
-  ({products:PRODUCTS,offers:OFFERS,images:IMAGES,sources:SOURCES,videos:VIDEOS}=c);OFFERS=freshOffers(OFFERS);({WP,TONE}=c.scoring);({SPECS,AUTH,RIGHTS,CHECKED}=c.meta);Hub.configure({catalog:()=>({products:PRODUCTS,images:IMAGES})});
+  ({products:PRODUCTS,offers:OFFERS,images:IMAGES,sources:SOURCES,videos:VIDEOS}=c);SIZECHARTS=c.sizeCharts||[];OFFERS=freshOffers(OFFERS);({WP,TONE}=c.scoring);({SPECS,AUTH,RIGHTS,CHECKED}=c.meta);Hub.configure({catalog:()=>({products:PRODUCTS,images:IMAGES})});
   const profileId=Accounts.current()?.id||null;Likes.useScope(profileId);Workspace.useProfileScope(profileId,id=>!!P(id));startLikes();render();
 }
 Accounts.configure({onScopeChange:profileId=>{
@@ -43,7 +43,7 @@ function onLike(b){const id=b.dataset.like,p=P(id);if(!p)return;const was=Likes.
  if(!was&&!on){live(`My Likes is full (${Likes.MAX_LIKES} jackets). Remove some to add more.`);return}
  document.querySelectorAll(`[data-like="${CSS.escape(id)}"]`).forEach(x=>{x.classList.remove("pop");if(on){void x.offsetWidth;x.classList.add("pop")}});
  live(`${pname(p)} ${on?"added to":"removed from"} My Likes. ${Likes.count()} saved.`)}
-function renderLikes(s){Workspace.mount({products:PRODUCTS,offers:OFFERS,videos:VIDEOS,route:s,url,photo,gallery,likeBtn,sourceBlock:id=>srcBlock2(id,true),fmtD,live,heart:HEART,confirmClear:()=>confirmClear,setFocus:s=>pendingFocus=s})}
+function renderLikes(s){Workspace.mount({products:PRODUCTS,offers:OFFERS,videos:VIDEOS,sizeCharts:SIZECHARTS,route:s,url,photo,gallery,likeBtn,sourceBlock:id=>srcBlock2(id,true),fmtD,live,heart:HEART,confirmClear:()=>confirmClear,setFocus:s=>pendingFocus=s})}
 function rerenderLikes(target){Workspace.refresh(target)}
 const ini=n=>n.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).map(w=>w[0]).slice(0,2).join('').toUpperCase()||'?';
 function rvf(k,b){b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));(b.closest('.research-product')||document).querySelectorAll('.rv').forEach(r=>{r.hidden=!(k==='all'||r.dataset[k]==='1')})}

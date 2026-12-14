@@ -1,6 +1,6 @@
 # Marine Buy: project rules (read before changing anything)
 
-Sailing-jacket research and comparison site. Stack: static front end (public/) + small Express API (server/) + JSON data (data/). Optional real accounts via Supabase (email one-time code; see docs/backend-plan.md). No checkout yet, no used listings or chatbot.
+Sailing-jacket research and comparison site. Stack: static front end (public/) + small Express API (server/) + JSON data (data/). Optional real accounts via Supabase (email one-time code; see docs/backend-plan.md). No checkout yet, no used listings. An AI chat on My Likes recommends from recorded data only.
 
 ## Honesty rules (never break)
 - Never invent sources, quotes, review counts, video IDs, prices, ratings or product claims. If unverified: price reads "Check price at retailer", specs read "Not provided", empty states stay honest.
@@ -19,8 +19,9 @@ Sailing-jacket research and comparison site. Stack: static front end (public/) +
 - public/images/site/: lifestyle artwork only (not product photos); provenance and rights in docs/site-art.md.
 - public/js/cloud.js: Supabase sign-in and sync (off when public/js/config.js is empty); public/js/cloud-map.js: browser <-> database row mapping. supabase/migrations/: schema + row-level security, tested offline by tests/db.test.mjs. Only the anon key may appear in public/; the service_role key never.
 - server/index.js: API. server/validate.js: data checks.
-- data/fit-evidence.json, data/size-charts.json: fit evidence and official size charts (server-side context for the AI assistant).
-- server/assistant.js: retained Gemini endpoint (POST /api/research-chat), SYSTEM_INSTRUCTION, allowlist validation. The public frontend currently uses rules-based guidance only; do not reconnect Gemini without an explicit request and a separately hosted backend. GEMINI_API_KEY stays server-side in .env (never commit, never log, never send to the browser). Keep model output plain text; links only from stored records; only allowlisted UI actions.
+- data/fit-evidence.json, data/size-charts.json: fit evidence and official size charts (used by the AI chat and the Gemini assistant). Size charts record their source URL and checked date; never add a size or measurement that a source does not state.
+- public/js/chat.js + chat-engine.js: "Ask Marine Buy AI" chat on My Likes (right column). It calls POST /api/research-chat when the server has a Gemini key; otherwise (GitHub Pages) the on-device engine answers from recorded specs and prices only (tests/chat.test.mjs).
+- server/assistant.js: retained Gemini endpoint (POST /api/research-chat), SYSTEM_INSTRUCTION, allowlist validation. The My Likes chat (public/js/chat.js) calls it only when the server reports a configured key; on GitHub Pages the chat uses the on-device engine. Do not host a public Gemini backend without an explicit request. GEMINI_API_KEY stays server-side in .env (never commit, never log, never send to the browser). Keep model output plain text; links only from stored records; only allowlisted UI actions.
 
 ## Workflow
 1. Edit data or code. 2. `npm run validate`. 3. `npm run dev`, open http://localhost:3000 and check desktop + a 375px-wide window. 4. Report what was and was not verified.
