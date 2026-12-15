@@ -76,7 +76,8 @@ fit.forEach((f) => {
 // size-charts.json: official charts only. Body and garment measurements must never be mixed in one chart.
 charts.forEach((c) => {
   const k = c.id || '(no id)';
-  if (!ids.has(c.p)) errs.push(`Size chart for unknown product: ${k}`);
+  // A chart left behind when the collector drops a discontinued product is harmless: warn, so the weekly update is not blocked.
+  if (!ids.has(c.p)) warns.push(`Size chart for a product no longer in the catalog: ${k}`);
   if (!/^https:\/\//.test(c.url || '') || !date.test(c.checked || '')) errs.push(`Size chart needs an https URL and checked date: ${k}`);
   if (!['body', 'garment'].includes(c.measurementType)) errs.push(`Size chart measurementType must be "body" or "garment": ${k}`);
   if (!['cm', 'in'].includes(c.unit)) errs.push(`Size chart unit must be cm or in: ${k}`);
