@@ -4,8 +4,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { reply, understand, newProfile, profileFromAccount, sizeFor } from '../public/js/chat-engine.js';
 
-const J = (f) => JSON.parse(readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
-const products = J('products'), offers = J('offers'), sizeCharts = J('size-charts');
+// Products and prices are frozen copies of the 2026-12-05 catalog (tests/fixtures/chat-*.json), so the weekly
+// collector's new prices or products never break these tests. Size charts are curated, so the live file is used.
+const J = (f) => JSON.parse(readFileSync(new URL(f, import.meta.url)));
+const products = J('./fixtures/chat-products.json'), offers = J('./fixtures/chat-offers.json'), sizeCharts = J('../data/size-charts.json');
 const pick = (...re) => re.map((r) => products.find((p) => r.test(p.name)));
 const list = pick(/^Black OFS800/, /^Mens Anthracite CST500/, /^Mens Black INS100/);
 const ask = (msg, prof = newProfile(), L = list) => reply(msg, prof, { products: L, catalog: products, offers, sizeCharts });
