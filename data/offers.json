@@ -2,45 +2,45 @@
   {
     "p": "zhik-jkt-0860-u-blk",
     "ret": "Zhik US",
-    "price": 829.99,
+    "price": 580.99,
     "regularPrice": 829.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/black-ofs800-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0860-u-frd",
     "ret": "Zhik US",
-    "price": 829.99,
+    "price": 580.99,
     "regularPrice": 829.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/flame-red-ofs800-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0500-m-ant",
     "ret": "Zhik US",
-    "price": 519.99,
+    "price": 389.99,
     "regularPrice": 519.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-black-cst500-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0110-m-blk",
     "ret": "Zhik US",
-    "price": 194.99,
+    "price": 97.5,
     "regularPrice": 194.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-black-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -49,9 +49,9 @@
     "price": 349.99,
     "regularPrice": 349.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-black-ins300-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -62,18 +62,18 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/mens-black-ofs700-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0500-m-frd",
     "ret": "Zhik US",
-    "price": 519.99,
+    "price": 389.99,
     "regularPrice": 519.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-flame-red-cst500-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -84,7 +84,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/mens-flame-red-ins200-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -93,9 +93,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -104,9 +104,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -115,9 +115,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins300-inshore-active-jacket-stone.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -126,9 +126,9 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -137,9 +137,9 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -148,20 +148,20 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ins400-inshore-performance-jacket-stone.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0110-m-nvy",
     "ret": "Zhik US",
-    "price": 194.99,
+    "price": 116.99,
     "regularPrice": 194.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-navy-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -170,9 +170,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -181,9 +181,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -192,9 +192,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs600-offshore-cruising-jacket-flame-red.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -203,9 +203,9 @@
     "price": 499.99,
     "regularPrice": 499.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -214,9 +214,9 @@
     "price": 499.99,
     "regularPrice": 499.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -225,31 +225,31 @@
     "price": 499.99,
     "regularPrice": 499.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-ofs700-offshore-sailing-jacket-flame-red.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0500-m-plt",
     "ret": "Zhik US",
-    "price": 519.99,
+    "price": 389.99,
     "regularPrice": 519.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-platinum-cst500-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0110-m-plt",
     "ret": "Zhik US",
-    "price": 194.99,
+    "price": 116.99,
     "regularPrice": 194.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/mens-platinum-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -260,7 +260,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/mens-platinum-ins200-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -271,29 +271,40 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/mens-red-ofs700-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
+    "via": "auto:zhik"
+  },
+  {
+    "p": "zhik-jkt-0920-u-frd",
+    "ret": "Zhik US",
+    "price": 874.99,
+    "regularPrice": 1249.99,
+    "currency": "USD",
+    "chk": "2026-12-21",
+    "url": "https://zhik.com/us/isotakx-jacket.html",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0500-w-ant",
     "ret": "Zhik US",
-    "price": 519.99,
+    "price": 389.99,
     "regularPrice": 519.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-black-cst500-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
     "p": "zhik-jkt-0110-w-blk",
     "ret": "Zhik US",
-    "price": 194.99,
+    "price": 97.5,
     "regularPrice": 194.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-black-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -304,7 +315,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-black-ins200-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -315,7 +326,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-black-ofs700-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -326,7 +337,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-flame-red-ins200-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -335,9 +346,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -346,9 +357,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -357,9 +368,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins300-inshore-active-jacket-stone.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -368,9 +379,9 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -379,9 +390,9 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -390,9 +401,9 @@
     "price": 329.99,
     "regularPrice": 329.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ins400-inshore-performance-jacket-stone.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -403,7 +414,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-navy-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -412,9 +423,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -423,9 +434,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -434,9 +445,9 @@
     "price": 339.99,
     "regularPrice": 339.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ofs600-offshore-cruising-jacket-flame-red.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -445,9 +456,9 @@
     "price": 499.99,
     "regularPrice": 499.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -456,9 +467,9 @@
     "price": 499.99,
     "regularPrice": 499.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/womens-ofs700-offshore-sailing-jacket-deep-teal.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -469,7 +480,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-platinum-ins100-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -480,7 +491,7 @@
     "currency": "USD",
     "chk": "2026-12-05",
     "url": "https://zhik.com/us/womens-platinum-ins200-jacket.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-05 (not listed since 2026-12-21)",
     "via": "auto:zhik"
   },
   {
@@ -489,9 +500,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-black.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   },
   {
@@ -500,9 +511,9 @@
     "price": 219.99,
     "regularPrice": 219.99,
     "currency": "USD",
-    "chk": "2026-12-05",
+    "chk": "2026-12-21",
     "url": "https://zhik.com/us/youth-ins300-inshore-active-jacket-stone.html",
-    "link": "Read automatically from the Zhik US data feed on 2026-12-05",
+    "link": "Read automatically from the Zhik US data feed on 2026-12-21",
     "via": "auto:zhik"
   }
 ]

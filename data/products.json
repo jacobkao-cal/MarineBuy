@@ -428,6 +428,21 @@
     "via": "auto:zhik"
   },
   {
+    "id": "zhik-jkt-0920-u-frd",
+    "brand": "Zhik",
+    "name": "OFS900 Jacket",
+    "tier": "Offshore",
+    "use": "Offshore sailing",
+    "specSrc": "https://zhik.com/us/isotakx-jacket.html",
+    "spec": {
+      "con": "3-layer, fully sealed seams",
+      "hood": "visor or peak",
+      "cuffs": "wrist seals"
+    },
+    "sku": "JKT-0920-U-FRD",
+    "via": "auto:zhik"
+  },
+  {
     "id": "zhik-jkt-0500-w-ant",
     "brand": "Zhik",
     "name": "Womens Anthracite CST500 Jacket",
